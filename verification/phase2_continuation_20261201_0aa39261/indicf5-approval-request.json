@@ -1,0 +1,29 @@
+{
+  "status": "PENDING OWNER RESPONSE",
+  "request_kind": "New exact weight download and isolated CPU tensor-only compatibility test; not inference",
+  "repo": "ai4bharat/IndicF5",
+  "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "path": "model.safetensors",
+  "bytes": 1402789408,
+  "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "proposed_scope": [
+    "Exact official payload only after explicit authorization and normal authenticated access",
+    "Full checksum before any safetensors read",
+    "Private namespace-isolated CPU strict learned-state/key/shape compatibility using retained reviewed source and MIT mel-only candidate"
+  ],
+  "outside_scope": [
+    "Speech or decoder generation",
+    "GPU/CUDA",
+    "Reference voice data",
+    "Production activation",
+    "Additional model/component downloads",
+    "Any unapproved license acceptance"
+  ],
+  "resource_estimate_ram_gib": "4–6 planning estimate, not measured model peak",
+  "current_host_ram_kib": 8134096,
+  "home_free_bytes": 972455936,
+  "temporary_volume_free_bytes": 10648584192,
+  "intended_storage": "Dedicated mode-0700 private temporary directory, subject to authorization; no deletion of retained dependencies to make room",
+  "download_started": false,
+  "rights_policy": "Official MIT commercial-use statement retained; upstream provenance and exact component questions #43/#48 remain independently unresolved"
+}

@@ -23,7 +23,9 @@
       "Actual payload digest and strict learned tensor loading",
       "Real trained decoder waveform/sample-rate validation",
       "GPU/inference and listening acceptance where mandatory"
-    ]
+    ],
+    "official_commercial_intent_evidence": "verification/phase2_rights_followup_20261201/indicf5_publisher_statement_and_runtime_gates.md",
+    "trained_payload_download_authorization": "PENDING; no authorization inferred from source-only or autonomous continuation request"
   },
   "native_wan": {
     "status": "BLOCKED",
@@ -47,27 +49,31 @@
     "evidence": "verification/phase2_blocker_resolution_20261201/ltx-authoritative-integrity.json"
   },
   "current_host": {
-    "boot_id": "dffed6d4-599a-433b-97dd-77f3bc9fefe7",
+    "boot_id": "0aa39261-596a-4fdc-95bd-05af676f7a92",
     "namespace_filesystem_network_lifecycle": "PASS",
-    "reason_for_revalidation": "Replacement Cloud Shell VM; bwrap missing and restored from official Ubuntu packages",
+    "reason_for_revalidation": "Actual Cloud Shell connection loss and replacement VM; boot changed and /usr/bin/bwrap missing",
     "runtime_files_verified": 29964,
     "distributions_verified": 79,
     "host_abi_files_verified": 14,
     "gated_source_files_verified": 9,
-    "model_source_reimported": false
+    "model_source_reimported": false,
+    "evidence": "verification/phase2_continuation_20261201_0aa39261/new-host-summary.json",
+    "source_digest": "b164ef5072c53e6053443332930f574d833470dd436d42c16a2c4d27e77448d2"
   },
   "new_model_calls": 0,
   "six_new_unit_test_results": "Recovered prior PASS; not rerun",
   "private_task_root": "~/redpad-phase2-private-20261122",
-  "active_recovery_receipt": "host-recovery-20261201/current-binding.json",
+  "active_recovery_receipt": "host-recovery-20261201-0aa39261/current-binding.json",
   "completed_model_free_receipt": "f5-candidate/acceptance/completed.json",
   "completed_model_free_manifest": "f5-candidate/runtime-manifest.json",
   "next_actions_no_repeat": [
-    "Verify latest feature HEAD and read this progress ledger",
-    "Reuse existing completed F5/source/dependency receipts; do not resubmit them",
-    "Reuse current boot host-check/current-binding receipts; revalidate only after actual host change",
-    "Resolve exact LTX owner access and read only pinned pointer metadata",
-    "Run native Wan import only after an authorized compliant CUDA host passes the security gate"
+    "Verify remote feature HEAD and this latest continuation; preserve all 17 accepted profiles.",
+    "Reuse host-recovery-20261201-0aa39261 host-check and current-binding for this exact boot; do not rerun if unchanged.",
+    "Do not repeat completed IndicF5 source startup, dependencies, six tests, nine LTX tests or eleven earlier consistency checks.",
+    "LTX publisher metadata is resolved; do not reread pointer or download weights automatically.",
+    "If owner has an existing Studio Lab account, recover that login, verify free GPU and full isolation before any CUDA/publisher import; no new-account or billing flow.",
+    "Await explicit exact trained IndicF5 payload/CPU compatibility authorization; evaluate complete provenance/component rights independently before commercial or generative activation.",
+    "Native Wan remains blocked until an eligible authorized secure CUDA host exists."
   ],
   "main_render_production_unchanged": true,
   "deadline_20261130": "Full mandatory acceptance not achieved; no retroactive completion claim",
@@ -82,12 +88,40 @@
     "remaining": "Resolve exact-repository access in the connected HF account or receive publisher-authenticated digest; metadata-only read thereafter, no weights"
   },
   "latest_continuation": {
-    "source_checkpoint": "b831d78deba9caa6f36d1907d41e72763ef85b07",
-    "evidence_root": "verification/phase2_blocker_resolution_20261201",
-    "focused_cpu_tests_passed": 9,
+    "source_checkpoint": "af812f098933be6c33616a4cf0c3ecca8d28f753",
+    "evidence_root": "verification/phase2_continuation_20261201_0aa39261",
+    "completed_operation": "Recovered actual replacement private CPU host and revalidated retained source/runtime binding; no model source startup repeated",
+    "new_unit_tests": 0,
     "new_model_calls": 0,
     "model_free_acceptance_unchanged": "17/18",
-    "new_phase_started": false,
-    "runtime_receipt_policy": "Historical source-bound receipts preserved; any changed Studio source must receive normal exact source_digest binding validation before a future launch. No old approval relabeled for new source."
-  }
+    "phase3_started": false,
+    "local_execution_environment": "Became unavailable after safe host evidence export; preservation continued using GitHub connector",
+    "pending_owner_answers": [
+      "Existing Amazon SageMaker Studio Lab account/login availability",
+      "Explicit exact IndicF5 payload download and isolated CPU tensor-only compatibility authorization"
+    ]
+  },
+  "previous_hosts": [
+    {
+      "boot_id": "dffed6d4-599a-433b-97dd-77f3bc9fefe7",
+      "namespace_filesystem_network_lifecycle": "PASS",
+      "reason_for_revalidation": "Replacement Cloud Shell VM; bwrap missing and restored from official Ubuntu packages",
+      "runtime_files_verified": 29964,
+      "distributions_verified": 79,
+      "host_abi_files_verified": 14,
+      "gated_source_files_verified": 9,
+      "model_source_reimported": false
+    }
+  ],
+  "previous_continuations": [
+    {
+      "source_checkpoint": "b831d78deba9caa6f36d1907d41e72763ef85b07",
+      "evidence_root": "verification/phase2_blocker_resolution_20261201",
+      "focused_cpu_tests_passed": 9,
+      "new_model_calls": 0,
+      "model_free_acceptance_unchanged": "17/18",
+      "new_phase_started": false,
+      "runtime_receipt_policy": "Historical source-bound receipts preserved; any changed Studio source must receive normal exact source_digest binding validation before a future launch. No old approval relabeled for new source."
+    }
+  ]
 }

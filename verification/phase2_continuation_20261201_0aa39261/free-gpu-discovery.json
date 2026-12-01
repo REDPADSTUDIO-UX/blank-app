@@ -1,0 +1,36 @@
+{
+  "checked_on": "2026-12-01",
+  "source_checkpoint": "af812f098933be6c33616a4cf0c3ecca8d28f753",
+  "status": "NO NEW ELIGIBLE AUTHORIZED CUDA HOST VERIFIED",
+  "already_failed_hosts": "No Colab/Kaggle namespace probe repeated on unchanged environments",
+  "aws_studio_lab": {
+    "official_site": "https://studiolab.sagemaker.aws/",
+    "official_login": "https://studiolab.sagemaker.aws/login",
+    "source": "https://docs.aws.amazon.com/sagemaker/latest/dg/studio-lab-overview.html",
+    "official_new_customer_status": "Closed to new customers; existing customers can continue",
+    "observed_ui": "Signed out; official existing-account login opened normally",
+    "owner_existing_account": "PENDING OWNER ANSWER",
+    "published_gpu_limit_hours_per_day": 4,
+    "actual_gpu_allocated": false,
+    "namespace_support": "NOT TESTED; no authorized runtime accessed",
+    "billing_activated": false,
+    "account_created": false
+  },
+  "github": "Existing authorized connector and branch recovered; prior no-self-hosted-runner evidence retained; no new runner configured",
+  "cloud_shell": "Private CPU workspace recovered on a new boot; security and retained binding PASS; NVIDIA device absent",
+  "kaggle": "Signed-in private draft accessible; session stopped and original 2026-11-03 environment unchanged; probe not rerun",
+  "colab": "Signed-in recent REDPAD notebooks accessible; no claim of an eligible connected isolated GPU",
+  "hugging_face": "Existing approved source/access context preserved; LTX digest research not repeated",
+  "render": "Read-only list succeeded this session; all three feature-branch services autoDeploy=no and autoDeployTrigger=off",
+  "local_execution_workspace": "Unavailable after receipt export; GitHub connector used for durable checkpoint",
+  "restrictions_preserved": {
+    "paid_services": false,
+    "new_billing": false,
+    "new_accounts": false,
+    "new_cloud_resources": false,
+    "model_weight_downloads": false,
+    "gpu_execution": false,
+    "security_bypass": false,
+    "phase3": false
+  }
+}
