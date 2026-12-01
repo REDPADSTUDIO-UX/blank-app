@@ -1,0 +1,13 @@
+{
+  "review_date": "2026-12-01",
+  "remote_head_before_recovery": "86d48b3e19a12f18c0807a5476440dd995fc73a6",
+  "uncommitted_work_recovered": true,
+  "actual_test_receipts_recovered": true,
+  "new_test_submissions": 0,
+  "new_downloads_during_recovery": 0,
+  "prior_deadline": "2026-11-30",
+  "deadline_result": "Full Phase 2 mandatory acceptance not complete; no retrospective completion claim",
+  "live_service_recovery": "IN PROGRESS",
+  "phase2": "BLOCKED",
+  "phase3_started": false
+}

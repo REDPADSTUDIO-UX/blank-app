@@ -1,0 +1,12 @@
+{
+  "boot_unchanged": true,
+  "old_16_untouched": true,
+  "new_runtime_root": "/home/rbpritam04/redpad-phase2-private-20261122/f5-runtime",
+  "new_runtime_manifest_sha256": "7bdacb633635200af46b7ff9d6398f95ea3ebe3ce7035bee800e3ea7158ea907",
+  "private_free_disk_bytes": 983285760,
+  "new_dependency_wheel_count": 32,
+  "new_dependency_bytes": 136525915,
+  "model_weights_downloaded": false,
+  "gpu": false,
+  "model_inference": false
+}

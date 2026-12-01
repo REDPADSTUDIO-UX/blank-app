@@ -1,0 +1,44 @@
+{
+  "status": "PASS_SOURCE_FRONTEND_ONLY",
+  "source_sha256": "f72f28273af28cd3f31c660ff7d18136e250e29f1c3b3d3c29440d3bca08a619",
+  "fixture": "New authored zero/near-zero/odd-length CPU signals, not speech",
+  "sample_rate": 24000,
+  "n_fft": 1024,
+  "hop_length": 256,
+  "mel_channels": 100,
+  "frame_contract": "floor(samples / 256) + 1, center=True; reflection requires samples>512",
+  "exact_f5_log_floor": 1e-05,
+  "vocos_feature_log_floor": 1e-07,
+  "frontends_interchangeable": false,
+  "cases": [
+    {
+      "samples": 1024,
+      "amplitude": 0,
+      "frames": 5,
+      "exact_f5_reference_max_error": 0,
+      "vocos_feature_extractor_difference": 4.605170249938965
+    },
+    {
+      "samples": 4097,
+      "amplitude": 1e-09,
+      "frames": 17,
+      "exact_f5_reference_max_error": 0,
+      "vocos_feature_extractor_difference": 4.605170249938965
+    },
+    {
+      "samples": 8193,
+      "amplitude": 0.03,
+      "frames": 33,
+      "exact_f5_reference_max_error": 0,
+      "vocos_feature_extractor_difference": 1.6956310272216797
+    }
+  ],
+  "short_input_rejected": true,
+  "all_83_vocoder_metadata_shapes_match": true,
+  "actual_mel_buffer_shapes_checked": true,
+  "weights_loaded": false,
+  "trained_decoder_waveform_verified": false,
+  "model_inference": false,
+  "full_indicf5_runtime_accepted": false,
+  "production_candidate_activated": false
+}

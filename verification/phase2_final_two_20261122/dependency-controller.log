@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/rbpritam04/redpad-phase2-private-20261122/f5_candidate_install.py", line 84, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/rbpritam04/redpad-phase2-private-20261122/f5_candidate_install.py", line 74, in main
+    m=names[name];assert m.isfile() and m.size<10000
+      ~~~~~^^^^^^
+KeyError: 'jieba-0.42.1/LICENSE'
+RP_F5_NEW_DEPS_STAGED {"new_wheels": 32, "bytes": 136525915, "jieba_source_review_required": true, "existing_runtime_modified": false}

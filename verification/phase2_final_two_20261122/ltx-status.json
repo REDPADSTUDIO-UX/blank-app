@@ -1,0 +1,13 @@
+{
+  "status": "BLOCKED",
+  "installation_gate": "CLOSED",
+  "revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+  "path": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+  "bytes": 995778752,
+  "authoritative_sha256": null,
+  "authenticated_artifact_page_error": "403 Access to model Lightricks/LTX-2.5 is restricted and you are not in the authorized list.",
+  "discussion_113_publisher_reply_observed": false,
+  "access_terms_accepted": false,
+  "checkpoint_downloaded": false,
+  "owner_action": "Publisher response with exact digest, or owner obtains access after independently reviewing the publisher terms; do not infer authorization from IndicF5 access."
+}

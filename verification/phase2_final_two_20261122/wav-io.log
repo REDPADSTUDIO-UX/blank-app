@@ -1,0 +1,3 @@
+/redpad/runtime/lib/python3.11/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+  warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+{"status": "PASS_AUTHORED_WAV_IO_ONLY", "sample_rate": 24000, "frames": 4800, "channels": 1, "width": 2, "torchaudio_default_backend_load": "PASS", "pydub_wav_without_ffmpeg": "PASS", "reference_and_native_wav_guards": "PASS", "max_pcm16_roundtrip_error": 3.045611083507538e-05, "fixture_sha256": "2bf0ac04c0e7781225520526d234387397abbd49211f17ac275ad61ceac8fdee", "real_speech_generated": false, "trained_vocoder_executed": false, "model_inference": false, "gpu": false}

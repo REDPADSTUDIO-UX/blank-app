@@ -1,0 +1,19 @@
+{
+  "status": "BLOCKED",
+  "eligible_secure_cuda_host_found": false,
+  "private_cloudshell": "Existing CPU-only host recovered, same kernel; no NVIDIA device",
+  "kaggle": "Authenticated notebook recovered; prior unshare EPERM preserved, environment pinned to original 2026-11-03; no material namespace change observed; no retest",
+  "colab": "Existing signed-in session reopened; no material namespace change established; no failed isolation probe repeated",
+  "github_self_hosted_inventory": "Authenticated owner settings page: There are no runners configured. Normal sign-in/reload completed; no runner created.",
+  "minimum_import_test_host": {
+    "os": "Private x86_64 Linux with supported user/mount/PID/network namespaces and writable UID map support",
+    "isolation": "Current approved Bubblewrap contract; read-only exact runtime/source/host-ABI files; private files excluded; network isolated; cancellation/controller-loss descendant cleanup",
+    "gpu": "Real NVIDIA CUDA device plus driver compatible with chosen pinned CUDA runtime; no full checkpoints required for import-only acceptance",
+    "runtime": "Original pinned native Wan source; exact CUDA dependency lock (historical 2.7.1+cu126 lock is distinct from CPU diagnostic lock); all resolved ABI files pinned",
+    "resources": "Host RAM/disk must fit the measured exact dependency closure; no GPU VRAM minimum for the import-only path has been measured",
+    "not_established": "A purchased 32GB or 80GB card does not itself establish source, kernel, precision, licensing or inference acceptance"
+  },
+  "weights_downloaded": false,
+  "cuda_import_attempted": false,
+  "paid_resources_started": false
+}

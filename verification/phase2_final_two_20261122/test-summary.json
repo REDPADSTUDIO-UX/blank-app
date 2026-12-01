@@ -1,0 +1,18 @@
+{
+  "recovered_new_unit_tests": 6,
+  "passed": 6,
+  "failed": 0,
+  "test_log": "new-contract-tests.log",
+  "tests_rerun_during_20261201_recovery": false,
+  "actual_new_cpu_source_startup": "PASS",
+  "actual_candidate_binding": "PASS",
+  "meta_state_keys": 447,
+  "matched_keys": 447,
+  "new_frontend_cases": 3,
+  "short_input_rejection": "PASS",
+  "wav_io": "PASS_AUTHORED_SIGNAL_ONLY",
+  "timeout_cancel_controller_loss": "PASS",
+  "prior_16_acceptance_retests": false,
+  "trained_checkpoint_or_speech_inference": false,
+  "phase3_started": false
+}
