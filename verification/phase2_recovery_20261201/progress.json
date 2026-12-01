@@ -71,9 +71,9 @@
     "Reuse host-recovery-20261201-0aa39261 host-check and current-binding for this exact boot; do not rerun if unchanged.",
     "Do not repeat completed IndicF5 source startup, dependencies, six tests, nine LTX tests or eleven earlier consistency checks.",
     "LTX publisher metadata is resolved; do not reread pointer or download weights automatically.",
-    "If owner has an existing Studio Lab account, recover that login, verify free GPU and full isolation before any CUDA/publisher import; no new-account or billing flow.",
     "Await explicit exact trained IndicF5 payload/CPU compatibility authorization; evaluate complete provenance/component rights independently before commercial or generative activation.",
-    "Native Wan remains blocked until an eligible authorized secure CUDA host exists."
+    "Native Wan remains blocked until an eligible authorized secure CUDA host exists.",
+    "Owner confirmed no SageMaker Studio Lab account. Do not request its login again or attempt new registration; keep native Wan host gate closed until another genuinely authorized eligible CUDA host exists."
   ],
   "main_render_production_unchanged": true,
   "deadline_20261130": "Full mandatory acceptance not achieved; no retroactive completion claim",
@@ -136,6 +136,9 @@
     "model_free_pass_preserved": "17/18",
     "new_model_calls": 0,
     "new_model_weight_downloads": 0,
-    "phase3_started": false
+    "phase3_started": false,
+    "studio_lab_owner_existing_account": false,
+    "studio_lab_route_status": "BLOCKED no existing account; new registration closed",
+    "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   }
 }

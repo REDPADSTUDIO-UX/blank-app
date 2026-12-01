@@ -9,12 +9,14 @@
     "source": "https://docs.aws.amazon.com/sagemaker/latest/dg/studio-lab-overview.html",
     "official_new_customer_status": "Closed to new customers; existing customers can continue",
     "observed_ui": "Signed out; official existing-account login opened normally",
-    "owner_existing_account": "PENDING OWNER ANSWER",
+    "owner_existing_account": false,
     "published_gpu_limit_hours_per_day": 4,
     "actual_gpu_allocated": false,
     "namespace_support": "NOT TESTED; no authorized runtime accessed",
     "billing_activated": false,
-    "account_created": false
+    "account_created": false,
+    "owner_reply": "Owner explicitly confirmed no SageMaker Studio Lab account",
+    "route_status": "BLOCKED: no existing account; new registration closed"
   },
   "github": "Existing authorized connector and branch recovered; prior no-self-hosted-runner evidence retained; no new runner configured",
   "cloud_shell": "Private CPU workspace recovered on a new boot; security and retained binding PASS; NVIDIA device absent",

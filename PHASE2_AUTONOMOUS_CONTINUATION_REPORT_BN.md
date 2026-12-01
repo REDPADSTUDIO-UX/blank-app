@@ -94,3 +94,5 @@ Remote checkpoint `3fb9cf0a0475ae5c67ec3376a17df71deb7e1c41`-এ আগের �
 Live Cloud Shell boot এখনও `0aa39261-596a-4fdc-95bd-05af676f7a92`; completed binding receipt একই boot-এর এবং `PASS_RESTORED_CURRENT_BINDING`। Trained IndicF5 payload এখনও অনুপস্থিত। একই boot-এর security suite, model-free startup, installation বা পুরোনো ৬/৯টি test এবং ১১টি consistency check resubmit করা হয়নি। AWS Studio Lab এখনও official sign-in form-এ; existing-account authentication ও specific trained-payload authorization PENDING। পুনরায় generic resume request-কে model download অনুমোদন ধরা হয়নি।
 
 [Exact interruption recovery receipt](verification/phase2_continuation_20261201_0aa39261/interruption-resume-verification.json)। একই accepted baseline ও full Phase 2 BLOCKED verdict বহাল।
+
+Owner follow-up: মালিক নিশ্চিত করেছেন SageMaker Studio Lab account নেই। নতুন registration বন্ধ থাকায় এই route এখন BLOCKED; আবার login চাইতে বা account তৈরি করতে হবে না। IndicF5-এর নির্দিষ্ট trained payload ও CPU tensor-only পরীক্ষার আলাদা অনুমোদন এখনও PENDING।

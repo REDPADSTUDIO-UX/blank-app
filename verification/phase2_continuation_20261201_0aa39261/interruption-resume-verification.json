@@ -39,8 +39,10 @@
     "observed_url": "https://studiolab.sagemaker.aws/login",
     "observed_state": "Sign in form; no authenticated project",
     "new_registration": "Closed to new customers as displayed",
-    "owner_action": "Existing-account login or confirmation no account exists",
-    "gpu_or_namespace_probe_submitted": false
+    "owner_action": "No further login request: owner confirmed no existing account and new registration is closed",
+    "gpu_or_namespace_probe_submitted": false,
+    "owner_existing_account": false,
+    "route_status": "CLOSED_UNAVAILABLE_ACCOUNT"
   },
   "indicf5_authorization": "Existing exact source/model-free work retained. Trained payload request remains PENDING; no approval inferred from resume instruction.",
   "previous_accepted_profiles_preserved": 17,
