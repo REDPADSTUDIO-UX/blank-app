@@ -322,7 +322,7 @@
       "secure_binding": "PASS exact profile/dependency/file/ABI validation, isolated source startup and timeout/cancel/controller-loss cleanup",
       "dependency_closure": "PASS separate 79-distribution CPU candidate; old 45-distribution runtime untouched; 32 new official wheels plus reviewed isolated Jieba build and explicit vocos 0.1.0+redpad.mel1 fork",
       "artifact_integrity": "PASS 9 exact selected source hashes; full future model weights NOT VERIFIED",
-      "licensing": "BLOCKED — pip Vocos requires noncommercial Encodec; publisher commercial checkpoint/codec clarification pending",
+      "licensing": "MIT source-only diagnostic fork excludes Encodec; no checkpoint/voice/commercial full-stack rights acceptance or production activation. Original upstream pip route not promoted.",
       "gpu_kernel": "NOT TESTED in this session",
       "actual_model_inference": "NOT PERFORMED in this session",
       "historical_evidence": "../runtime_phase2_exact_20261121/publisher-options.json",

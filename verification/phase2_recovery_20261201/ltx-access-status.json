@@ -1,0 +1,16 @@
+{
+  "status": "BLOCKED",
+  "exact_artifact_http_status_after_owner_access_confirmation": 403,
+  "root_page_still_shows": "Agree and Access",
+  "authoritative_sha256": null,
+  "installation_gate": "CLOSED",
+  "owner_says_access_already_granted": true,
+  "new_license_or_contact_sharing_accepted_by_agent": false,
+  "remaining": "Resolve exact-repository access in the connected HF account or receive publisher-authenticated digest; metadata-only read thereafter, no weights",
+  "checked_on": "2026-12-01",
+  "exact_revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+  "exact_path": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+  "expected_bytes": 995778752,
+  "weights_downloaded": false,
+  "contact_sharing_notice": "HF email and username would be shared with Lightricks; marketing/targeted ads notice observed; no agreement accepted by agent"
+}

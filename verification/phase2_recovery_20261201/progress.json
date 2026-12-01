@@ -1,0 +1,70 @@
+{
+  "schema": "phase2-resume-v1",
+  "review_date": "2026-12-01",
+  "source_checkpoint": "cb4398f5b0d20ab127dddcba4e3b0aa6dd11170c",
+  "phase": 2,
+  "full_phase2": "BLOCKED",
+  "phase3_started": false,
+  "gpu_purchase_approved": false,
+  "model_free_startup_secure_binding_pass": 17,
+  "profiles_total": 18,
+  "accepted_16_preserved": true,
+  "indicf5": {
+    "model_free_candidate": "PASS",
+    "new_current_host_binding": "PASS",
+    "full_trained_runtime": "BLOCKED",
+    "production_activation": false,
+    "payload_downloaded": false,
+    "required_artifact": "ai4bharat/IndicF5@fb652a96e508091045890dae5bb99fe511facbcf/model.safetensors",
+    "required_artifact_bytes": 1402789408,
+    "sha256_from_authorized_pointer_metadata": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "remaining": [
+      "Appropriate trained checkpoint payload/rights authorization",
+      "Actual payload digest and strict learned tensor loading",
+      "Real trained decoder waveform/sample-rate validation",
+      "GPU/inference and listening acceptance where mandatory"
+    ]
+  },
+  "native_wan": {
+    "status": "BLOCKED",
+    "eligible_authorized_cuda_host_found": false,
+    "github_self_hosted_runners_configured": 0,
+    "cloudshell_has_gpu": false,
+    "unchanged_kaggle_colab_failures_repeated": false
+  },
+  "ltx": {
+    "status": "BLOCKED",
+    "exact_artifact_http_status_after_owner_access_confirmation": 403,
+    "root_page_still_shows": "Agree and Access",
+    "authoritative_sha256": null,
+    "installation_gate": "CLOSED",
+    "owner_says_access_already_granted": true,
+    "new_license_or_contact_sharing_accepted_by_agent": false,
+    "remaining": "Resolve exact-repository access in the connected HF account or receive publisher-authenticated digest; metadata-only read thereafter, no weights"
+  },
+  "current_host": {
+    "boot_id": "dffed6d4-599a-433b-97dd-77f3bc9fefe7",
+    "namespace_filesystem_network_lifecycle": "PASS",
+    "reason_for_revalidation": "Replacement Cloud Shell VM; bwrap missing and restored from official Ubuntu packages",
+    "runtime_files_verified": 29964,
+    "distributions_verified": 79,
+    "host_abi_files_verified": 14,
+    "gated_source_files_verified": 9,
+    "model_source_reimported": false
+  },
+  "new_model_calls": 0,
+  "six_new_unit_test_results": "Recovered prior PASS; not rerun",
+  "private_task_root": "~/redpad-phase2-private-20261122",
+  "active_recovery_receipt": "host-recovery-20261201/current-binding.json",
+  "completed_model_free_receipt": "f5-candidate/acceptance/completed.json",
+  "completed_model_free_manifest": "f5-candidate/runtime-manifest.json",
+  "next_actions_no_repeat": [
+    "Verify latest feature HEAD and read this progress ledger",
+    "Reuse existing completed F5/source/dependency receipts; do not resubmit them",
+    "Reuse current boot host-check/current-binding receipts; revalidate only after actual host change",
+    "Resolve exact LTX owner access and read only pinned pointer metadata",
+    "Run native Wan import only after an authorized compliant CUDA host passes the security gate"
+  ],
+  "main_render_production_unchanged": true,
+  "deadline_20261130": "Full mandatory acceptance not achieved; no retroactive completion claim"
+}

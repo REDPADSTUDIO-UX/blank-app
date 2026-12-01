@@ -40,3 +40,19 @@ LTX exact auxiliary: `Lightricks/LTX-2.5@49b093a39c19169a8a81721dcc541e07e945232
 Private task directory: `~/redpad-phase2-private-20261122`। `f5-candidate/acceptance/completed.json` এবং `f5-candidate/runtime-manifest.json` আগে উদ্ধার করুন; successful source call/build/tests submit করবেন না। Full manifest ও gated source private host-এ retained; GitHub-এ safe hashes, public recipes ও lightweight logs আছে।
 
 ১৭/১৮ কেবল model-free layer। সমস্ত applicable profile-এর artifact rights, GPU kernel/ABI, authorized model load/inference, technical QC ও independent artistic review সম্পন্ন না হলে full Phase 2 acceptance নয়। Dashboard, 21-agent registry, main, Render services এবং production data পরিবর্তন হয়নি; Phase 3 শুরু হয়নি।
+
+## ১ ডিসেম্বরের প্রকৃত connection recovery
+
+উদ্ধার করা কাজ `cb4398f5b0d20ab127dddcba4e3b0aa6dd11170c` feature commit-এ push ও remote verify করা হয়েছে। পরে connection interruption-এর শেষ জমা দেওয়া operation-এর result পড়ে দেখা হয়েছে; duplicate submission বা পুনরায় commit করা হয়নি।
+
+Cloud Shell স্বাভাবিক reconnect-এর পরে replacement VM দিয়েছে। Persistent home-এ পুরোনো 44 wheel, নতুন 33 dependency wheel, source, manifests ও completed receipts অক্ষত ছিল। Missing Bubblewrap শুধু নতুন VM-এর official Ubuntu host package হিসেবে restore হয়েছে; model/runtime dependency installation আবার হয়নি। নতুন boot-এ user/mount/PID/network namespace, private-file/read-only boundary, network denial, timeout/cancel/controller-loss ও cleanup PASS। এরপর **29,964 runtime file, 79 distributions, 14 host ABI file ও 9 gated source file** বর্তমান binding-এ যাচাই হয়েছে। Source/model আবার import বা infer করা হয়নি। Raw kernel log ও restored-binding receipt `verification/phase2_recovery_20261201/`-এ।
+
+GitHub connector এবং authenticated runner settings, Hugging Face, Kaggle private notebook, signed-in Colab recent list ও Render read-only access উদ্ধার হয়েছে। GitHub-এ **There are no runners configured**। Cloud Shell-এ NVIDIA device নেই। Kaggle-এর stopped notebook একই original `2026-11-03` environment-এ pinned; quota badge চলমান secure GPU প্রমাণ নয়। পুরোনো failed Kaggle/Colab isolation পরীক্ষা আবার চালানো হয়নি।
+
+LTX #113-এ একটি নতুন community reply শুধু expected byte size সমর্থন করেছে; এটি publisher-verified SHA-256 দেয়নি। IndicF5 #48 এবং Wan #3-এ publisher উত্তর দেখা যায়নি। কোনো নতুন post পাঠানো হয়নি।
+
+Owner access আগে দিয়েছেন বলেছেন; তার পরে exact pinned LTX artifact আবার পড়ার চেষ্টাতেও **403 / not in the authorized list**, আর root model page-এ **Agree and Access** দেখা গেছে। এটি connected account-এর access অমিল—শুধু login সফল হওয়া বা size মিলে যাওয়া checksum verification নয়। নতুন terms/contact-sharing agreement agent গ্রহণ করেনি; weight download-ও হয়নি। Owner-কে একই account ও exact repository access নিশ্চিত করতে হবে, অথবা publisher-কে authoritative digest দিতে হবে। তারপর কেবল ছোট pinned metadata pointer পড়া যাবে।
+
+**Final verdict: full Phase 2 BLOCKED; 17/18 model-free startup/binding evidence preserved।** Native Wan-এর compliant CUDA host, IndicF5-এর trained payload/rights ও actual waveform acceptance, LTX-এর authoritative integrity এবং অন্যান্য applicable GPU/real-output/independent-review gates বাকি। 30 November deadline-এ পূর্ণ গ্রহণযোগ্যতা অর্জিত হয়েছে বলে দাবি করা হয়নি।
+
+পরবর্তী session প্রথমে `verification/phase2_recovery_20261201/progress.json` এবং private `host-recovery-20261201/current-binding.json` পড়বে। সফল startup, installation, wave test বা একই boot-এর host canary আবার submit করবে না।

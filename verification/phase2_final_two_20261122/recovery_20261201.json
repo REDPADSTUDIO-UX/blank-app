@@ -7,7 +7,11 @@
   "new_downloads_during_recovery": 0,
   "prior_deadline": "2026-11-30",
   "deadline_result": "Full Phase 2 mandatory acceptance not complete; no retrospective completion claim",
-  "live_service_recovery": "IN PROGRESS",
+  "live_service_recovery": "Recovered authenticated services; replacement private CPU host gate and full cached F5 runtime/source integrity PASS",
   "phase2": "BLOCKED",
-  "phase3_started": false
+  "phase3_started": false,
+  "preserved_checkpoint": "cb4398f5b0d20ab127dddcba4e3b0aa6dd11170c",
+  "new_model_inference_calls": 0,
+  "model_free_source_tests_repeated": false,
+  "current_binding_receipt": "verification/phase2_recovery_20261201/current-binding.json"
 }
