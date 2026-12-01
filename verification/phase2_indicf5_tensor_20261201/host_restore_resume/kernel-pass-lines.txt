@@ -1,0 +1,16 @@
+PASS A private read and enumeration
+PASS B read-only input
+PASS C writable output boundary
+PASS D network namespace and host loopback denied
+PASS E timeout
+PASS E cancel
+PASS E controller_loss
+PASS F synthetic launch boundary: native_local_worker
+PASS A private read and enumeration
+PASS B read-only input
+PASS C writable output boundary
+PASS D network namespace and host loopback denied
+PASS E timeout
+PASS E cancel
+PASS E controller_loss
+PASS F synthetic launch boundary: shared_model_worker

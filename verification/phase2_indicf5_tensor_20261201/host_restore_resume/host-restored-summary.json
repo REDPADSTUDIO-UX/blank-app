@@ -1,0 +1,97 @@
+{
+  "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "host-check.json": {
+    "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+    "exit_code": 0,
+    "kernel_contract": "PASS",
+    "log_sha256": "4a8132b661316d47b7c5021cf4910940c885c576835db2caf3c5dd3d33f7e45f",
+    "old_profiles_retested": false,
+    "reason": "Actual replacement VM, missing host isolation executable",
+    "model_inference": false,
+    "gpu_device_present": false,
+    "gated_source_reimported": false,
+    "dependency_wheel_downloads": 0
+  },
+  "current-binding.json": {
+    "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+    "status": "PASS_RESTORED_CURRENT_BINDING",
+    "profile": "indicf5",
+    "runtime_files": 29964,
+    "distributions": 79,
+    "host_abi_files": 14,
+    "source_files": 9,
+    "source_digest": "b164ef5072c53e6053443332930f574d833470dd436d42c16a2c4d27e77448d2",
+    "kernel_receipt_sha256": "9f1db39f35d9cf69d0d19863a2fb1142ce7996ed63155a82e2bd54433239b5d0",
+    "model_source_reimported": false,
+    "model_inference": false,
+    "gpu": false,
+    "production_activation": false
+  },
+  "isolation-package-security.json": {
+    "official_source": "https://security.ubuntu.com/ubuntu/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+    "expected_sha256": "2461f1beee9cb04c8942739fe1a2b37e7b7c2a3d518f0779dc75f9245baa3094",
+    "expected_bytes": 50436,
+    "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+    "status": "BLOCKED",
+    "error_type": "CalledProcessError"
+  },
+  "security-source-head.json": {
+    "official_source": "https://security.ubuntu.com/ubuntu/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+    "method": "HEAD",
+    "force_ipv4": true,
+    "exit_code": 28,
+    "stdout": "",
+    "stderr": "curl: (28) Connection timed out after 20002 milliseconds\n"
+  },
+  "isolation-package-aarnet.json": {
+    "official_source": "https://mirror.aarnet.edu.au/pub/ubuntu/archive/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+    "mirror_listing": "https://launchpad.net/ubuntu/+archivemirrors",
+    "expected_sha256": "2461f1beee9cb04c8942739fe1a2b37e7b7c2a3d518f0779dc75f9245baa3094",
+    "expected_bytes": 50436,
+    "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "Selecting previously unselected package bubblewrap.\n(Reading database ... 119622 files and directories currently installed.)\nPreparing to unpack .../bubblewrap_0.9.0-1ubuntu0.3_amd64.deb ...\nUnpacking bubblewrap (0.9.0-1ubuntu0.3) ...\nSetting up bubblewrap (0.9.0-1ubuntu0.3) ...\nProcessing triggers for man-db (2.12.0-4build2) ...\n"
+  },
+  "secure-binding-after-mirror.log": "RP_NEW_HOST_RESULT {\"boot_id\": \"3013a3ee-634a-4a40-b38b-6aed00dd85a2\", \"exit_code\": 0, \"kernel_contract\": \"PASS\", \"log_sha256\": \"4a8132b661316d47b7c5021cf4910940c885c576835db2caf3c5dd3d33f7e45f\", \"old_profiles_retested\": false, \"reason\": \"Actual replacement VM, missing host isolation executable\", \"model_inference\": false, \"gpu_device_present\": false, \"gated_source_reimported\": false, \"dependency_wheel_downloads\": 0}\nRP_CURRENT_BINDING_PASS {\"boot_id\": \"3013a3ee-634a-4a40-b38b-6aed00dd85a2\", \"status\": \"PASS_RESTORED_CURRENT_BINDING\", \"profile\": \"indicf5\", \"runtime_files\": 29964, \"distributions\": 79, \"host_abi_files\": 14, \"source_files\": 9, \"source_digest\": \"b164ef5072c53e6053443332930f574d833470dd436d42c16a2c4d27e77448d2\", \"kernel_receipt_sha256\": \"9f1db39f35d9cf69d0d19863a2fb1142ce7996ed63155a82e2bd54433239b5d0\", \"model_source_reimported\": false, \"model_inference\": false, \"gpu\": false, \"production_activation\": false}\n",
+  "private_storage": {
+    "directory": "/tmp/redpad-indicf5-verify-w6q9oxm5",
+    "mode": "0o700",
+    "owner_matches": true,
+    "free_bytes": 10634448896,
+    "home_free_bytes": 971935744,
+    "no_upload_restriction_bypassed": true
+  },
+  "scripts_verified": {
+    "phase2_f5_authorized_tensor_runner.py": "35145f644a4899618b70c5796cc32b80140ab6a4a78eb6696cf462b45cc56b97",
+    "phase2_f5_tensor_verification.py": "6663f9b0931aad79063ea09c73ed85fbfd78b99f118c033cd15bb84373a6104d",
+    "expected_metadata_sha256": "609671dba375700e9d8ba878819995ff61b33dc035dc2222de9bd9d21d030101"
+  },
+  "checkpoint_download_started": false,
+  "tensor_worker_started": false,
+  "hf_authentication_required": true,
+  "credentials_saved": false,
+  "kernel_log_summary": {
+    "pass_lines": [
+      "PASS A private read and enumeration",
+      "PASS B read-only input",
+      "PASS C writable output boundary",
+      "PASS D network namespace and host loopback denied",
+      "PASS E timeout",
+      "PASS E cancel",
+      "PASS E controller_loss",
+      "PASS F synthetic launch boundary: native_local_worker",
+      "PASS A private read and enumeration",
+      "PASS B read-only input",
+      "PASS C writable output boundary",
+      "PASS D network namespace and host loopback denied",
+      "PASS E timeout",
+      "PASS E cancel",
+      "PASS E controller_loss",
+      "PASS F synthetic launch boundary: shared_model_worker"
+    ],
+    "original_log_sha256": "4a8132b661316d47b7c5021cf4910940c885c576835db2caf3c5dd3d33f7e45f",
+    "private_full_log": "host-recovery-20261201-3013a3ee/kernel.log",
+    "redacted_full_bytes": 39607
+  }
+}

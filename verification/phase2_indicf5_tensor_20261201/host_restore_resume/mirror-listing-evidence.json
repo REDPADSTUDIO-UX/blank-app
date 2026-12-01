@@ -1,0 +1,11 @@
+{
+  "observed_on": "2026-12-01",
+  "official_index": "https://launchpad.net/ubuntu/+archivemirrors",
+  "page_heading": "Official Archive Mirrors for Ubuntu",
+  "publisher_label": "AARNet Pty Ltd",
+  "mirror_entry": "https://launchpad.net/ubuntu/+mirror/mirror.aarnet.edu.au-archive",
+  "https_base": "https://mirror.aarnet.edu.au/pub/ubuntu/archive/",
+  "visible_status": "Up to date",
+  "package_identity_unchanged": true,
+  "captured_from": "Authenticated browser visible DOM; public mirror list does not require login"
+}

@@ -1,0 +1,70 @@
+{
+  "task": "Exact approved IndicF5 checkpoint CPU tensor-only verification",
+  "date": "2026-12-01",
+  "base_commit": "6f3d6ba0e4ecbd7b14fabb19272114d2071d6795",
+  "branch": "feature/video-music-editing-studio",
+  "status": "BLOCKED_BEFORE_DOWNLOAD_AND_TENSOR_EXECUTION",
+  "artifact": {
+    "approved": true,
+    "authorization": "Explicit owner instruction 2026-12-01",
+    "repo": "ai4bharat/IndicF5",
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "file": "model.safetensors",
+    "bytes": 1402789408,
+    "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "scope": "download and isolated CPU tensor-only verification",
+    "speech_generation": false,
+    "gpu": false,
+    "production_activation": false
+  },
+  "browser_repository_access": "CONFIRMED_AT_PINNED_FILE",
+  "browser_expected_payload_sha256_visible": true,
+  "cloud_shell_download_auth": "HTTP_401_GatedRepoError",
+  "model_download_started": false,
+  "actual_payload_sha256": "NOT_TESTED",
+  "cpu_tensor_loading": "NOT_TESTED",
+  "expected_tensor_groups": {
+    "ema_model": 364,
+    "vocoder": 83
+  },
+  "model_free_profiles_pass_preserved": 17,
+  "total_model_free_profiles": 18,
+  "current_host_boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "current_host_binding": "BLOCKED_MISSING_BUBBLEWRAP",
+  "cpu_format_tests": {
+    "distinct_tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "rerun_in_continuation": false,
+    "receipt": "cpu-format-tests.log"
+  },
+  "new_cpu_resume_guard_tests": {
+    "distinct_tests": 3,
+    "passed": 3,
+    "failed": 0,
+    "receipt": "cpu-resume-tests.log"
+  },
+  "actual_model_tensor_tests": 0,
+  "new_model_inference": false,
+  "speech_generation": false,
+  "gpu_used": false,
+  "production_activation": false,
+  "phase3_started": false,
+  "commercial_provenance_cleared": false,
+  "independent_listening_review": "NOT_PERFORMED_NOT_AUTHORIZED",
+  "blockers": [
+    "Replacement Cloud Shell VM has no /usr/bin/bwrap; normal apt update timed out after 120 seconds.",
+    "Official Ubuntu HTTPS package transfer failed with TLS handshake timeout; no package was installed.",
+    "HF browser session can access exact file, but normal Cloud Shell cached-auth metadata request returned HTTP 401.",
+    "Cloud Shell Upload only accepts home-directory destinations; 972083200 free bytes cannot fit 1402789408-byte payload. /tmp has space."
+  ],
+  "next_operations": [
+    "Recover current VM and read private task receipts before submitting any action.",
+    "Restore official verified Bubblewrap only after connectivity changes; preserve failed attempts, use a new recovery-attempt receipt.",
+    "Run existing kernel boundary and retained runtime validation only for the replacement boot, not accepted profile startup tests.",
+    "Complete HF authentication through a private hidden terminal input after current security gate passes; never send credentials in chat or save them.",
+    "Run the staged exact-file runner once using current-boot receipt directory; no download when verified file exists.",
+    "Recover cpu-attempt.json and output if already reserved; do not resubmit a tensor worker blindly.",
+    "Require full exact payload SHA before safetensors parsing/Torch import; verify all 447 CPU tensors without constructing a model."
+  ]
+}
