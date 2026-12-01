@@ -86,3 +86,11 @@ Existing ২১-agent registry বা responsibilities পরিবর্তন 
 Local execution workspace পরে unavailable হয়েছে; তার আগে private receipts-এর exact export উদ্ধার হয়েছিল। GitHub connector দিয়ে safe checkpoint সংরক্ষণ করা হয়েছে; failed local execution tool-কে model/host failure বলা হয়নি। নতুন checkpoint থেকে `verification/phase2_recovery_20261201/progress.json` পড়ে নতুন boot-specific receipts reuse করতে হবে। একই boot-এর host suite বা binding আবার submit করবেন না।
 
 **Final verdict: Phase 2 BLOCKED; ১৭/১৮ model-free acceptance preserved; Phase 3 শুরু হয়নি।** Paid services, billing, GPU purchase, model downloads, production data, main, Render deployment/restart/migration বা YouTube publishing পরিবর্তন হয়নি।
+
+## Interruption পরবর্তী উদ্ধার যাচাই
+
+Remote checkpoint `3fb9cf0a0475ae5c67ec3376a17df71deb7e1c41`-এ আগের আটটি evidence/ledger file সংরক্ষণ সফল হয়েছিল। Local execution workspace ফিরে আসার পরে পূর্বে অসম্পূর্ণ archive decode ও transport verification সম্পন্ন হয়েছে। Archive SHA256, Git blob SHA1, uncompressed JSON SHA256, raw kernel log SHA256, raw host/binding boot identity, source digest এবং দুই worker-এর actual PASS record—সাতটি check মিলেছে। এটি saved evidence recovery; kernel/model tests আবার চালানো নয়।
+
+Live Cloud Shell boot এখনও `0aa39261-596a-4fdc-95bd-05af676f7a92`; completed binding receipt একই boot-এর এবং `PASS_RESTORED_CURRENT_BINDING`। Trained IndicF5 payload এখনও অনুপস্থিত। একই boot-এর security suite, model-free startup, installation বা পুরোনো ৬/৯টি test এবং ১১টি consistency check resubmit করা হয়নি। AWS Studio Lab এখনও official sign-in form-এ; existing-account authentication ও specific trained-payload authorization PENDING। পুনরায় generic resume request-কে model download অনুমোদন ধরা হয়নি।
+
+[Exact interruption recovery receipt](verification/phase2_continuation_20261201_0aa39261/interruption-resume-verification.json)। একই accepted baseline ও full Phase 2 BLOCKED verdict বহাল।

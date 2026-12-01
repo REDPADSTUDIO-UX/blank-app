@@ -123,5 +123,19 @@
       "new_phase_started": false,
       "runtime_receipt_policy": "Historical source-bound receipts preserved; any changed Studio source must receive normal exact source_digest binding validation before a future launch. No old approval relabeled for new source."
     }
-  ]
+  ],
+  "latest_interruption_resume": {
+    "source_checkpoint": "3fb9cf0a0475ae5c67ec3376a17df71deb7e1c41",
+    "prior_save_succeeded": true,
+    "evidence": "verification/phase2_continuation_20261201_0aa39261/interruption-resume-verification.json",
+    "safe_archive_decoded_and_verified": true,
+    "archive_integrity_checks": 7,
+    "model_or_kernel_tests_resubmitted": false,
+    "same_boot": true,
+    "local_execution_environment": "Recovered and feature branch fast-forwarded; previous safe compressed evidence decoded successfully",
+    "model_free_pass_preserved": "17/18",
+    "new_model_calls": 0,
+    "new_model_weight_downloads": 0,
+    "phase3_started": false
+  }
 }
