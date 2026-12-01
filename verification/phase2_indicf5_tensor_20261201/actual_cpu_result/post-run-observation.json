@@ -1,0 +1,12 @@
+{
+  "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "payload_bytes": 1402789408,
+  "payload_mode": "0o400",
+  "private_directory_mode": "0o700",
+  "live_verification_process_ids": [],
+  "cached_hf_auth_file_present": false,
+  "cpu_worker_exit_observed": true,
+  "hash_repeated": false,
+  "tensor_test_repeated": false,
+  "tmp_free_bytes": 9230667776
+}

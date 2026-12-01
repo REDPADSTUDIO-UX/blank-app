@@ -1,0 +1,27 @@
+{
+  "status": "PASS_TENSOR_ONLY",
+  "repo": "ai4bharat/IndicF5",
+  "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "file": "model.safetensors",
+  "expected_bytes": 1402789408,
+  "expected_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "model_inference": false,
+  "speech_generation": false,
+  "gpu_used": false,
+  "production_activation": false,
+  "credential_saved": false,
+  "commercial_provenance_cleared": false,
+  "payload_bytes": 1402789408,
+  "actual_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "tensor_count": 447,
+  "groups": {
+    "ema_model": 364,
+    "vocoder": 83
+  },
+  "all_keys_shapes_dtypes_match": true,
+  "all_values_finite": true,
+  "cpu_worker_wall_seconds": 13.874897216000136,
+  "worker_peak_rss_kib": 1680356,
+  "observed_supervisor_peak_rss_kib": 1684176,
+  "total_wall_seconds": 692.16466941
+}

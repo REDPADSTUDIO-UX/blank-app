@@ -1,0 +1,71 @@
+{
+  "artifact": "IndicF5 exact trained checkpoint CPU tensor-only verification",
+  "scope": "Metadata, execution receipts and per-tensor shape/dtype/finite flags only; no tensor values/weights/gated source/credentials",
+  "source_export_gzip_sha256": "d51141fc2fb07489bfa10f855cc0d03d0a7bfed2d1af7f7f4553105c42d85530",
+  "files": {
+    "runtime-identity.json": {
+      "bytes": 2216,
+      "sha256": "9eea77493f041ff20c1189c73377e8522babd19b3c921222bae60250bf493b62"
+    },
+    "tensor-verification.json": {
+      "bytes": 104556,
+      "sha256": "d26fadf0a6d45b97e18d90709f0aec48092de9958adf15c04d9bc3ce2f145ab8"
+    },
+    "render-safety.json": {
+      "bytes": 792,
+      "sha256": "4b285d50dc0cd0bf759ba86a54f7d92251d3c1dc5eded0e9b6e712ea8dd5da56"
+    },
+    "owner-authorization.json": {
+      "bytes": 451,
+      "sha256": "f017e8d6ec09a26e86be7970aa9bd9777ab5866f5bcab5cc2929a604a26b8d7f"
+    },
+    "session.json": {
+      "bytes": 118,
+      "sha256": "6e0ef5a5a28dba842e74cab800fdd4bcab9ac80149f1962bbbb862d6a105259f"
+    },
+    "post-run-observation.json": {
+      "bytes": 357,
+      "sha256": "7b50cf80e30bec095fa88093ffae95064ad98f95468204f941b2652c06eec7b2"
+    },
+    "cpu-attempt.json": {
+      "bytes": 99,
+      "sha256": "cb08e8225eaa153d3a96916b0691d697fe1d1a352d3c044fbf99bda79d69219f"
+    },
+    "authenticated-access.json": {
+      "bytes": 213,
+      "sha256": "faf8e09221f5b933d07c8d9dfaa6a24185ae192a79a5cc8d36c30b53ce8455da"
+    },
+    "safe-actual-tensor-export.json.gz.b64": {
+      "bytes": 7017,
+      "sha256": "aad320a22a6870617d5346fc50886c0ad8b58e2fe82bca5c1f9569692b695cd8"
+    },
+    "verification-scripts.json": {
+      "bytes": 318,
+      "sha256": "ef1fbafb4db642c909b73b9db929b0a00f2537291cb4aed319b9e584704702a4"
+    },
+    "completed.json": {
+      "bytes": 859,
+      "sha256": "7da1c7a15cbda504034ab606fc4de0729cf953a1c69c2b778a56313fb6d3fbf5"
+    },
+    "receipt-validation.json": {
+      "bytes": 597,
+      "sha256": "faba81a8bcfe0203519b693bd157927cc07029e3dd1550f4b2de79239135b946"
+    },
+    "private-receipt-hashes.json": {
+      "bytes": 553,
+      "sha256": "6b14951020a96ba83884c3e918215b4131800dd13d3b3f8826d413a0d5016c9f"
+    },
+    "progress.json": {
+      "bytes": 897,
+      "sha256": "c18e12301024f532baf975bbafec253d00402d8941e574f710184aae7c3179b1"
+    },
+    "progress-before-actual-results.json": {
+      "bytes": 4989,
+      "sha256": "82152bded6bfc0423a16f1d7205431612e2e9855a0a355e3e8f02d054b35256b"
+    },
+    "cpu-worker.log": {
+      "bytes": 730,
+      "sha256": "afcb09fa69a6adaf75ac08fee14e8a1c9b8ec53c3a46b47e199658c48b16f832"
+    }
+  }
+}

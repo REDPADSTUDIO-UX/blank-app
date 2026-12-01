@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "base_commit": "6f3d6ba0e4ecbd7b14fabb19272114d2071d6795",
   "branch": "feature/video-music-editing-studio",
-  "status": "SECURITY_AND_STORAGE_PASS_AWAITING_PRIVATE_HF_AUTHENTICATION",
+  "status": "PASS_ACTUAL_CPU_TENSOR_ONLY",
   "artifact": {
     "approved": true,
     "authorization": "Explicit owner instruction 2026-12-01",
@@ -19,10 +19,10 @@
   },
   "browser_repository_access": "CONFIRMED_AT_PINNED_FILE",
   "browser_expected_payload_sha256_visible": true,
-  "cloud_shell_download_auth": "HTTP_401_GatedRepoError",
-  "model_download_started": false,
-  "actual_payload_sha256": "NOT_TESTED",
-  "cpu_tensor_loading": "NOT_TESTED",
+  "cloud_shell_download_auth": "PASS_OWNER_PRIVATE_READ_AUTHENTICATION",
+  "model_download_started": true,
+  "actual_payload_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "cpu_tensor_loading": "PASS_TENSOR_ONLY",
   "expected_tensor_groups": {
     "ema_model": 364,
     "vocoder": 83
@@ -44,7 +44,7 @@
     "failed": 0,
     "receipt": "cpu-resume-tests.log"
   },
-  "actual_model_tensor_tests": 0,
+  "actual_model_tensor_tests": 1,
   "new_model_inference": false,
   "speech_generation": false,
   "gpu_used": false,
@@ -52,17 +52,14 @@
   "phase3_started": false,
   "commercial_provenance_cleared": false,
   "independent_listening_review": "NOT_PERFORMED_NOT_AUTHORIZED",
-  "blockers": [
-    "Cloud Shell has no cached HF read authentication. Earlier normal authorized access request was HTTP 401. Private hidden owner authentication is necessary before exact checkpoint download."
-  ],
+  "blockers": [],
   "next_operations": [
-    "Recover this boot-bound binding and private session.json; do not rerun successful host or old 11 tests.",
-    "Complete owner HF read authentication only in prepared hidden Cloud Shell input; no token in chat, argv, GitHub or saved credential files.",
-    "Allow existing exact-file bounded runner to download approved model into registered private /tmp folder, then check full SHA and all 447 trained CPU tensors.",
-    "If controller already ran, recover private progress/completed/cpu-attempt/output before any resubmission.",
-    "Keep strict trained-model loading, waveform, commercial provenance and Phase 2 acceptance separate from tensor-only results."
+    "Treat this exact checkpoint CPU tensor-only task as VERIFIED COMPLETE; recover completed.json, per-tensor records and source receipt hashes.",
+    "Do not rerun the completed download, full model SHA, CPU tensor job, current-boot host tests or prior 11 software tests without an actual new integrity/regression reason.",
+    "Keep commercial provenance/full trained runtime/speech/independent listening gates closed pending their own rights, resources and explicit applicable authorization.",
+    "Continue only separately authorized Phase 2 tasks; no Phase 3 or production promotion."
   ],
-  "resume_base_commit": "b9a719cc600511fd5279a82f026bb5a060e133fb",
+  "resume_base_commit": "d46aad11bec1b327ee88835fd57e1f120bdc6a06",
   "current_host_receipt": "host_restore_resume/current-binding.json",
   "current_kernel_receipt": "host_restore_resume/host-check.json",
   "private_storage": {
@@ -71,7 +68,9 @@
     "owner_matches": true,
     "free_bytes": 10634448896,
     "home_free_bytes": 971935744,
-    "no_upload_restriction_bypassed": true
+    "no_upload_restriction_bypassed": true,
+    "payload_mode": "0o400",
+    "free_bytes_after_download": 9230667776
   },
   "reviewed_verifier_hashes": {
     "phase2_f5_authorized_tensor_runner.py": "35145f644a4899618b70c5796cc32b80140ab6a4a78eb6696cf462b45cc56b97",
@@ -105,6 +104,38 @@
   },
   "verification_controller_submitted": true,
   "private_authentication_prompt_observed": "Hugging Face read token (hidden input):",
-  "checkpoint_download_started": false,
-  "tensor_worker_started": false
+  "checkpoint_download_started": true,
+  "tensor_worker_started": true,
+  "authentication_handoff_resolved": true,
+  "download_completed": true,
+  "actual_payload_size_bytes": 1402789408,
+  "trained_cpu_tensors_loaded": 447,
+  "trained_tensor_groups": {
+    "ema_model": 364,
+    "vocoder": 83
+  },
+  "actual_receipts": "actual_cpu_result/",
+  "task_blockers": [],
+  "full_phase2_completion": false,
+  "metrics": {
+    "cpu_worker_wall_seconds": 13.874897216000136,
+    "verifier_wall_seconds": 12.580280685999696,
+    "worker_peak_rss_kib": 1680356,
+    "supervisor_observed_peak_rss_kib": 1684176,
+    "torch_version": "2.7.1+cpu",
+    "controller_total_wall_seconds_including_integrity_checks_and_owner_input_wait": 692.16466941,
+    "separate_download_duration_recorded": false
+  },
+  "credential_safety": {
+    "credential_saved": false,
+    "cached_hf_auth_file_present_after_run": false,
+    "credential_in_chat_or_git": false,
+    "live_verification_process_ids_after_completion": []
+  },
+  "phase2_remaining_gates": [
+    "Native Wan needs an eligible authorized secure CUDA host and actual pinned startup/binding acceptance.",
+    "IndicF5 full trained-model strict state binding, decoder waveform/sample-rate and listening acceptance have not been performed; tensor-only approval does not authorize speech.",
+    "Commercial checkpoint/component provenance remains separate and uncleared.",
+    "All other original mandatory Phase 2 GPU/real-output/independent-acceptance requirements remain applicable; model-free baseline stays 17/18."
+  ]
 }
