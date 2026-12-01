@@ -20,7 +20,7 @@ LTX_SLOTS={'transformer':'diffusion_models/ltx-2.5-22b-distilled-transformer-bf1
  'duration_head':'model_patches/ltx-2.5-duration-head-bf16.safetensors'}
 LTX_AUXILIARY={'repo':'Lightricks/LTX-2.5','revision':'49b093a39c19169a8a81721dcc541e07e945232f',
  'path':'latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors',
- 'sha256':None,'bytes':995778752,'download_approved':False,'license_approved':False,
+ 'sha256':'eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8','bytes':995778752,'download_approved':False,'license_approved':False,
  'purpose':'Official two-stage distilled spatial upsampler; not the optional temporal upsampler or DFR detailing LoRA'}
 
 
@@ -55,7 +55,7 @@ def component_inventory(profile_id,folder):
                        'actual_bytes':size,'size_matches':present and size==item['bytes'],
                        'expected_sha256':item['sha256'],'hash_verified':False})
     extras=[]
-    if profile_id=='ltx25':extras=['spatial upsampler: same pinned LTX-2.5 repository layout per official card; exact artifact SHA/size and approval still unresolved',
+    if profile_id=='ltx25':extras=['spatial upsampler: publisher SHA/size verified from authenticated pinned pointer; local payload verification and owner download/license approval still required',
                                 'local tokenizer/config components required by split text encoder']
     elif profile_id=='wan_animate2':extras=['YAML T5 checkpoint + tokenizer, VAE checkpoint, CLIP checkpoint + tokenizer; exact revisions/hashes and safe .pth loaders unreviewed']
     elif profile_id=='indic_speak':extras=['pinned local inference code, SNAC/Vocos/config/tokenizer/speaker catalogue; safe best.pt loading review']
@@ -227,7 +227,7 @@ def prepare_specialist(staged,store,spec):
                 'arguments':{'prompt':r['prompt'],'seed':r['seed'],'width':spec['width'],'height':spec['height'],'num_frames':spec['frames'],'frame_rate':spec['fps'],'enhance_prompt':False},
                 'image_conditioning':r['image_reference'],'precision_policy':'selected BF16 split only; no quantized substitute; version-specific quantization options require separate validation'}
         if any(v not in {f['path'] for f in p['selected_weight_files']} for v in LTX_SLOTS.values()):raise AgentError('Pinned LTX split component recipe changed.')
-        blockers=['Spatial upsampler belongs to pinned LTX-2.5 repository layout per card, but exact file SHA/size, recipe inclusion and owner download/license approval unresolved.',
+        blockers=['Spatial upsampler publisher SHA/size verified from authenticated pinned pointer; complete approved local recipe, actual payload verification and owner download/license approval remain required.',
                   'Packed text encoder includes tokenizer/config assets; actual embedded metadata and BF16 runtime/package loading remain weight/runtime gates.']
     elif pid=='indicf5':
         from .voice_native_contracts import require_reference_consent,inspect_f5_reference,F5_DIT,F5_MEL

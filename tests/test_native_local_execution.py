@@ -278,14 +278,18 @@ class NativeLocalTests(unittest.TestCase):
     def test_ltx_auxiliary_requires_publisher_pin_and_exact_receipt(self):
         from redpad_pipeline.native_local_bundle import LTX_AUXILIARY,verify_ltx_auxiliary
         name=LTX_AUXILIARY['path']
-        synthetic={'bytes':LTX_AUXILIARY['bytes'],'sha256':'a'*64}
-        with self.assertRaisesRegex(AgentError,'SHA256 unverified'):
-            verify_ltx_auxiliary({name:synthetic})
-        with patch('redpad_pipeline.native_local_bundle.LTX_AUXILIARY',{**LTX_AUXILIARY,'sha256':'a'*64}):
-            verify_ltx_auxiliary({name:synthetic})
-            for mismatched in ({**synthetic,'sha256':'b'*64},{**synthetic,'bytes':synthetic['bytes']-1},None):
-                with self.subTest(mismatched=mismatched),self.assertRaisesRegex(AgentError,'differs'):
-                    verify_ltx_auxiliary({name:mismatched})
+        receipt={'bytes':LTX_AUXILIARY['bytes'],'sha256':LTX_AUXILIARY['sha256']}
+        # Metadata guard only: no payload exists or is read in this test.
+        verify_ltx_auxiliary({name:receipt})
+        for mismatched in ({**receipt,'sha256':'b'*64},{**receipt,'bytes':receipt['bytes']-1},None):
+            with self.subTest(mismatched=mismatched),self.assertRaisesRegex(AgentError,'differs'):
+                verify_ltx_auxiliary({name:mismatched})
+        with self.assertRaisesRegex(AgentError,'differs'):
+            verify_ltx_auxiliary({})
+        for missing in (None,'','not-a-digest'):
+            with self.subTest(missing=missing),patch('redpad_pipeline.native_local_bundle.LTX_AUXILIARY',{**LTX_AUXILIARY,'sha256':missing}):
+                with self.assertRaisesRegex(AgentError,'SHA256 unverified'):
+                    verify_ltx_auxiliary({name:receipt})
 
     def test_stable_audio_native_dispatch_uses_the_existing_audio_entrypoint(self):
         from redpad_pipeline.native_local_worker import legacy

@@ -20,7 +20,7 @@ INTERFACES={
    'blocker':'Native fixed-class offline worker implemented at pinned source; exact auxiliary origin/hash approval, safe weights-only loading compatibility, installed dependencies and real MPI/GPU validation pending. No old Animate substitution.'},
  'ltx25':{'documented_local_entry':'ltx_pipelines.distilled',
    'inputs':['transformer-path','text-encoder-path','video-vae-path','audio-vae-path','spatial-upsampler-path'],
-   'blocker':'Pinned split BF16 offline worker implemented; packed TE includes tokenizer/config assets. Official spatial upsampler SHA/size and owner component/license approval still blocked; actual local loading/GPU output unverified. No older LTX or repack.'},
+   'blocker':'Pinned split BF16 offline worker implemented; packed TE includes tokenizer/config assets. Official spatial upsampler publisher SHA/size verified; owner component/license approval, local payload verification and actual GPU output remain pending. No older LTX or repack.'},
  'indic_speak':{'documented_local_entry':'selected inference.TTS.__call__ with reviewed offline constructor',
    'inputs':['local directory','text','speaker'],
    'blocker':'Exact source binding implemented; complete approved local bundle, SNAC dependency/terms and actual BF16/audio validation pending.'},

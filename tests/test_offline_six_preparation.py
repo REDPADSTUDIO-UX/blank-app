@@ -251,7 +251,8 @@ class OfflineSixTests(unittest.TestCase):
         from redpad_pipeline.offline_specialist_preparation import LTX_AUXILIARY
         self.assertEqual(LTX_AUXILIARY['repo'],'Lightricks/LTX-2.5')
         self.assertEqual(LTX_AUXILIARY['revision'],'49b093a39c19169a8a81721dcc541e07e945232f')
-        self.assertIn('spatial',LTX_AUXILIARY['path']);self.assertIsNone(LTX_AUXILIARY['sha256'])
+        self.assertIn('spatial',LTX_AUXILIARY['path'])
+        self.assertEqual(LTX_AUXILIARY['sha256'],'eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8')
         self.assertEqual(LTX_AUXILIARY['bytes'],995778752)
         self.assertFalse(LTX_AUXILIARY['download_approved']);self.assertFalse(LTX_AUXILIARY['license_approved'])
 

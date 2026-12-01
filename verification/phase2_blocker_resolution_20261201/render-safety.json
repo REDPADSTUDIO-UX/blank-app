@@ -1,0 +1,30 @@
+{
+  "checked_on": "2026-12-01",
+  "workspace_id": "tea-dbfic56c6qcc739r52i0",
+  "read_only": true,
+  "services": [
+    {
+      "id": "srv-dbhfgfijnfac739sjpm0",
+      "repo": "https://github.com/REDPADSTUDIO-UX/blank-app",
+      "branch": "feature/video-music-editing-studio",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off"
+    },
+    {
+      "id": "srv-dbhf5vp42hec73ca7bag",
+      "repo": "https://github.com/REDPADSTUDIO-UX/blank-app",
+      "branch": "feature/video-music-editing-studio",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off"
+    },
+    {
+      "id": "srv-dbfiesvb9u1s73d2qblg",
+      "repo": "https://github.com/REDPADSTUDIO-UX/blank-app",
+      "branch": "feature/video-music-editing-studio",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off"
+    }
+  ],
+  "render_changes": false,
+  "safe_to_push": true
+}

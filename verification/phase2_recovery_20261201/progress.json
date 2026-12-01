@@ -33,14 +33,18 @@
     "unchanged_kaggle_colab_failures_repeated": false
   },
   "ltx": {
-    "status": "BLOCKED",
-    "exact_artifact_http_status_after_owner_access_confirmation": 403,
-    "root_page_still_shows": "Agree and Access",
-    "authoritative_sha256": null,
-    "installation_gate": "CLOSED",
-    "owner_says_access_already_granted": true,
-    "new_license_or_contact_sharing_accepted_by_agent": false,
-    "remaining": "Resolve exact-repository access in the connected HF account or receive publisher-authenticated digest; metadata-only read thereafter, no weights"
+    "status": "PUBLISHER METADATA VERIFIED",
+    "repository_access": "VERIFIED",
+    "authoritative_sha256": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+    "revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+    "path": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+    "bytes": 995778752,
+    "installation_gate": "CLOSED_PENDING_COMPLETE_BUNDLE_AND_EXPLICIT_COMPONENT_APPROVAL",
+    "payload_downloaded": false,
+    "payload_verified": false,
+    "agreement_accepted_by_agent": false,
+    "owner_confirmed_access": true,
+    "evidence": "verification/phase2_blocker_resolution_20261201/ltx-authoritative-integrity.json"
   },
   "current_host": {
     "boot_id": "dffed6d4-599a-433b-97dd-77f3bc9fefe7",
@@ -66,5 +70,24 @@
     "Run native Wan import only after an authorized compliant CUDA host passes the security gate"
   ],
   "main_render_production_unchanged": true,
-  "deadline_20261130": "Full mandatory acceptance not achieved; no retroactive completion claim"
+  "deadline_20261130": "Full mandatory acceptance not achieved; no retroactive completion claim",
+  "ltx_previous_checkpoint_observation": {
+    "status": "BLOCKED",
+    "exact_artifact_http_status_after_owner_access_confirmation": 403,
+    "root_page_still_shows": "Agree and Access",
+    "authoritative_sha256": null,
+    "installation_gate": "CLOSED",
+    "owner_says_access_already_granted": true,
+    "new_license_or_contact_sharing_accepted_by_agent": false,
+    "remaining": "Resolve exact-repository access in the connected HF account or receive publisher-authenticated digest; metadata-only read thereafter, no weights"
+  },
+  "latest_continuation": {
+    "source_checkpoint": "b831d78deba9caa6f36d1907d41e72763ef85b07",
+    "evidence_root": "verification/phase2_blocker_resolution_20261201",
+    "focused_cpu_tests_passed": 9,
+    "new_model_calls": 0,
+    "model_free_acceptance_unchanged": "17/18",
+    "new_phase_started": false,
+    "runtime_receipt_policy": "Historical source-bound receipts preserved; any changed Studio source must receive normal exact source_digest binding validation before a future launch. No old approval relabeled for new source."
+  }
 }
