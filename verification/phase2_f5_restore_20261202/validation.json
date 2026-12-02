@@ -1,0 +1,10 @@
+{
+  "restore_script_sha256": "df064a3c40a6e79548cf6ba6885ec87f71e51cb1ec1faae2137dee5e29a64120",
+  "python_syntax": "PASS",
+  "actual_cloud_shell_preflight": "PASS",
+  "full_current_runtime_manifest_revalidated": "PASS_AFTER_STORAGE_CHANGE",
+  "new_decoder_calls": 0,
+  "accepted_tests_repeated": 0,
+  "new_software_test_suite_runs": 0,
+  "old_447_test_repeated": false
+}

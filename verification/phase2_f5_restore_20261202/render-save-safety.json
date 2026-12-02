@@ -1,0 +1,25 @@
+{
+  "checked_on": "2026-12-02",
+  "workspace": "tea-dbfic56c6qcc739r52i0",
+  "services": [
+    {
+      "id": "srv-dbhfgfijnfac739sjpm0",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previews": "off"
+    },
+    {
+      "id": "srv-dbhf5vp42hec73ca7bag",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previews": "off"
+    },
+    {
+      "id": "srv-dbfiesvb9u1s73d2qblg",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previews": "off"
+    }
+  ],
+  "mutations": 0
+}
