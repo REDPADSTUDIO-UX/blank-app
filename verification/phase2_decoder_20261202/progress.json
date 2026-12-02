@@ -1,0 +1,30 @@
+{
+  "phase": 2,
+  "base_commit": "c308aceffa82d0bccb6f5003f28f956221ffb02f",
+  "branch": "feature/video-music-editing-studio",
+  "task": "One approved synthetic IndicF5 trained Vocos decoder CPU forward",
+  "status": "BLOCKED_BEFORE_RESERVATION_AND_FORWARD",
+  "forward_calls_consumed": 0,
+  "forward_calls_reserved": 0,
+  "approved_ceiling": 1,
+  "remaining_unreserved": 1,
+  "current_boot": "2e9fdb21-112b-4893-a858-832bd56568ee",
+  "checkpoint_available": false,
+  "new_downloads_authorized": false,
+  "trained_forward_completed": false,
+  "new_independent_policy_tests": 5,
+  "new_policy_tests_passed": 5,
+  "model_free_baseline": {
+    "pass": 17,
+    "profiles": 18
+  },
+  "phase2_complete": false,
+  "phase3_started": false,
+  "next_steps": [
+    "Do not submit a decoder or create a reservation until exact approved local checkpoint exists and all integrity, runtime and applicable rights gates pass.",
+    "No new download permitted by this authorization; an actually retained approved copy or separately changed owner download restriction is required.",
+    "Recover any reservation/result before any future launch; do not reset authorization or consume another call after an interrupted reservation.",
+    "Reuse old 447-tensor PASS and prior accepted regression/kernel receipts; do not repeat them.",
+    "Keep synthetic decoder technical checks separate from genuine speech, commercial provenance and artistic acceptance."
+  ]
+}

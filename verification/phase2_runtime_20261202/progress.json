@@ -55,5 +55,6 @@
     "IndicF5 trained load/waveform requires an actually available authorized checkpoint; no new download permitted by current task.",
     "See bounded-decoder-test-scope.json for exact separate future research-inference authorization; it does not grant commercial/production authority.",
     "Check publisher #43/#48 only for actual new replies; no duplicate posts."
-  ]
+  ],
+  "latest_decoder_checkpoint": "verification/phase2_decoder_20261202/progress.json"
 }

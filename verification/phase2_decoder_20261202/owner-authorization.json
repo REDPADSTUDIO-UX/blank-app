@@ -1,0 +1,34 @@
+{
+  "id": "indicf5-decoder-20261202-owner-v1",
+  "approved": true,
+  "authorized_on": "2026-12-02",
+  "authority": "Owner explicit bounded IndicF5 decoder test user instruction",
+  "scope": {
+    "repo": "ai4bharat/IndicF5",
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "file": "model.safetensors",
+    "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "bytes": 1402789408,
+    "mel_shape": [
+      1,
+      100,
+      97
+    ],
+    "sample_rate": 24000,
+    "channels": 1,
+    "max_output_seconds": 2,
+    "device": "cpu",
+    "dtype": "float32",
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "memory_bytes": 4294967296,
+    "max_forward_calls": 1,
+    "automatic_retries": 0,
+    "new_checkpoint_downloads": false,
+    "real_voices": false,
+    "voice_cloning": false,
+    "gpu": false,
+    "network": false
+  },
+  "approval_does_not_waive_prerequisites": true
+}

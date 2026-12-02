@@ -1,5 +1,5 @@
 {
-  "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+  "status": "OWNER_APPROVED_EXECUTION_GATED_NOT_EXECUTED",
   "request": "ONE bounded research-only trained Vocos decoder CPU forward; no speech/voice cloning",
   "model": "ai4bharat/IndicF5",
   "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
@@ -29,5 +29,7 @@
   "current_checkpoint_cache_missing": true,
   "download_reauthorization_requested": false,
   "approval_alone_does_not_establish_runtime_eligibility": true,
-  "speech_quality_or_human_acceptance": "NOT ESTABLISHED by synthetic mel diagnostic"
+  "speech_quality_or_human_acceptance": "NOT ESTABLISHED by synthetic mel diagnostic",
+  "owner_approval_reference": "verification/phase2_decoder_20261202/owner-authorization.json",
+  "actual_forward_calls": 0
 }
