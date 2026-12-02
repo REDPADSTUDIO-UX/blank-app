@@ -124,9 +124,29 @@ def build_selected_f5(torch,cfm_class,dit_class,vocoder,root,state_loader):
             self.ema_model=cfm_class(transformer=dit_class(**F5_DIT,text_num_embeds=size,mel_dim=100),mel_spec_kwargs=dict(F5_MEL),odeint_kwargs={'method':'euler'},vocab_char_map=vocab)
     model=LocalINF5()
     state=checked_tensor_state(torch,state_loader(str(root/'model.safetensors'),device='cpu'),maximum=400_000_000)
+    # strict=True checks keys/shapes, but does not prevent dtype conversion.
+    # This exact selected checkpoint is FP32; never silently cast another variant.
+    if any(getattr(value,'dtype',None)!=torch.float32 for value in state.values()):
+        raise AgentError('Exact selected IndicF5 FP32 tensors required; no implicit precision conversion.')
     state=selected_f5_state(state)
     model.load_state_dict(state,strict=True)
     return model.to(dtype=torch.float32,device='cuda').eval()
+
+
+def require_f5_mel_runtime(versions=None):
+    """Model-free dependency guard, not checkpoint rights or launch approval.
+    Exact file integrity remains enforced by the existing runtime binding.
+    """
+    if versions is None:
+        from importlib.metadata import version,PackageNotFoundError
+        versions={}
+        for name in ('vocos','encodec'):
+            try:versions[name]=version(name)
+            except PackageNotFoundError:pass
+    if versions.get('vocos')!='0.1.0+redpad.mel1':
+        raise AgentError('Reviewed mel-only Vocos runtime required; no stock codec dependency fallback.')
+    if 'encodec' in versions:
+        raise AgentError('Encodec is outside the selected IndicF5 mel-only runtime contract.')
 
 
 def selected_f5_state(state):
@@ -161,6 +181,7 @@ def f5_modules(source):
 def run(job):
     from .voice_native_contracts import require_voice_job,validate_voice_request
     require_voice_job(job)  # Before any heavy imports, source execution or weight access.
+    if job['profile']=='indicf5':require_f5_mel_runtime()
     import torch
     import soundfile as sf
     import numpy as np

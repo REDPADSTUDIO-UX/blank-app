@@ -1,0 +1,713 @@
+{
+  "inspection": "Installed immutable package METADATA only; no package imports",
+  "distributions": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "audioread",
+      "version": "3.1.0",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "license_expression": null,
+      "license_first_line": "MPL-2.0",
+      "license_text_sha256": "09962c1dc23fac80a0e5a88b2eb7051b74a6443a568ca2a045a4ec2fb82aeee5",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ]
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "license_expression": "MIT-0",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": []
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.3",
+      "license_expression": null,
+      "license_first_line": "BSD 3-Clause License",
+      "license_text_sha256": "d3d2ca388bb40cfcabd217c061836db0275982a0efb18023a34e5cf845f4b193",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "license_expression": null,
+      "license_first_line": "Copyright (c) 2015, matplotlib project",
+      "license_text_sha256": "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "decorator",
+      "version": "5.3.2",
+      "license_expression": null,
+      "license_first_line": "BSD-2-Clause",
+      "license_text_sha256": "248dd895a2f89e28813b4c8c0a7d21806a35699102e4f6e32f47784b82730428",
+      "license_classifiers": []
+    },
+    {
+      "name": "einops",
+      "version": "0.8.1",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "filelock",
+      "version": "4.2.4",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "fonttools",
+      "version": "4.68.0",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": []
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "license_expression": "Apache-2.0",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "license_expression": null,
+      "license_first_line": "BSD-3-Clause",
+      "license_text_sha256": "118dbcd2d5c9f9b296a9ede9fcc469c5840f7b98ad2c88461055bf2ceda38037",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "1.31.0",
+      "license_expression": null,
+      "license_first_line": "Apache-2.0",
+      "license_text_sha256": "2af71558e438db0b73a20beab92dc278a94e1bbe974c00c1a33e3ab62d53a608",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "jieba",
+      "version": "0.42.1",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "license_expression": null,
+      "license_first_line": "=========================",
+      "license_text_sha256": "529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "lazy-loader",
+      "version": "0.6",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "librosa",
+      "version": "0.11.0",
+      "license_expression": null,
+      "license_first_line": "ISC",
+      "license_text_sha256": "d8d62d58d661d5ddeff06fdf1ebc08968da4743e369c74cef96eff0241eaea05",
+      "license_classifiers": [
+        "License :: OSI Approved :: ISC License (ISCL)"
+      ]
+    },
+    {
+      "name": "llvmlite",
+      "version": "0.50.0",
+      "license_expression": "BSD-2-Clause AND Apache-2.0 WITH LLVM-exception",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "license_expression": null,
+      "license_first_line": "License agreement for matplotlib versions 1.3.0 and later",
+      "license_text_sha256": "11b43b00dc032aba34426bfb8f93d48714076cbad3753cacec31b9d0f522aa2f",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ]
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "license_expression": null,
+      "license_first_line": "BSD",
+      "license_text_sha256": "49d9777da612e1f4e9269fa9f93ea324a66f9dcc7722ad812de124ef3f266d93",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "msgpack",
+      "version": "1.2.4",
+      "license_expression": "Apache-2.0",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "narwhals",
+      "version": "2.29.0",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "numba",
+      "version": "0.68.1",
+      "license_expression": null,
+      "license_first_line": "BSD",
+      "license_text_sha256": "49d9777da612e1f4e9269fa9f93ea324a66f9dcc7722ad812de124ef3f266d93",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.6",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "license_expression": "MIT-CMU",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pip",
+      "version": "26.3",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.14.8",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pooch",
+      "version": "1.9.0",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pydub",
+      "version": "0.25.1",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "license_expression": "BSD-2-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "pypinyin",
+      "version": "0.53.0",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "regex",
+      "version": "2026.11.19",
+      "license_expression": "Apache-2.0 AND CNRI-Python",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "license_expression": null,
+      "license_first_line": "Apache-2.0",
+      "license_text_sha256": "2af71558e438db0b73a20beab92dc278a94e1bbe974c00c1a33e3ab62d53a608",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.9.1",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1",
+      "license_expression": null,
+      "license_first_line": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.",
+      "license_text_sha256": "f5322e8eb7c9d0155475f23c903dc68d59a62ff146eb0d41acef061cd7fef874",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.0",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "license_expression": null,
+      "license_first_line": "ISC License",
+      "license_text_sha256": "216cb0412b464c1dbcef25d177237a9fb56d6eac94ddb6ca068c9f091a08eeff",
+      "license_classifiers": [
+        "License :: OSI Approved :: ISC License (ISCL)"
+      ]
+    },
+    {
+      "name": "snac",
+      "version": "1.2.1",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "soundfile",
+      "version": "0.14.0",
+      "license_expression": null,
+      "license_first_line": "BSD 3-Clause License",
+      "license_text_sha256": "4e552d1df242cd8fc0e5bffeee215434f9a38f1bf6ffd834b11dc00c29c5eb3f",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "soxr",
+      "version": "1.1.0",
+      "license_expression": "LGPL-2.1-or-later",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "license_expression": null,
+      "license_first_line": "BSD",
+      "license_text_sha256": "49d9777da612e1f4e9269fa9f93ea324a66f9dcc7722ad812de124ef3f266d93",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "license_expression": "BSD-3-Clause",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "torch",
+      "version": "2.7.1+cpu",
+      "license_expression": null,
+      "license_first_line": "BSD-3-Clause",
+      "license_text_sha256": "118dbcd2d5c9f9b296a9ede9fcc469c5840f7b98ad2c88461055bf2ceda38037",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "torchaudio",
+      "version": "2.7.1+cpu",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "torchdiffeq",
+      "version": "0.2.4",
+      "license_expression": null,
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "license_expression": null,
+      "license_first_line": "MPL-2.0 AND MIT",
+      "license_text_sha256": "497716e0cebf8fb1944bbac349083f8ba656e10320c3f9811a955fc8786d0cc1",
+      "license_classifiers": []
+    },
+    {
+      "name": "transformers",
+      "version": "5.22.2",
+      "license_expression": null,
+      "license_first_line": "Apache 2.0 License",
+      "license_text_sha256": "075e5377ffe49ea3415840cb784d85a27084d48632eff977f849c2892e766840",
+      "license_classifiers": []
+    },
+    {
+      "name": "typer",
+      "version": "0.29.2",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license_expression": "PSF-2.0",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "license_expression": null,
+      "license_first_line": "Apache-2.0",
+      "license_text_sha256": "2af71558e438db0b73a20beab92dc278a94e1bbe974c00c1a33e3ab62d53a608",
+      "license_classifiers": []
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "license_expression": "MIT",
+      "license_first_line": null,
+      "license_text_sha256": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "vocos",
+      "version": "0.1.0+redpad.mel1",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": []
+    },
+    {
+      "name": "x-transformers",
+      "version": "1.31.14",
+      "license_expression": null,
+      "license_first_line": "MIT",
+      "license_text_sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    }
+  ],
+  "count": 79,
+  "encodec_present": false,
+  "legal_signoff": false,
+  "notice_and_transitive_binary_obligations": "Separate review; package license metadata does not license pretrained weights"
+}

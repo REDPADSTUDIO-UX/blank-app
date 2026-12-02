@@ -1,0 +1,49 @@
+{
+  "checked_on": "2026-12-02",
+  "status": "BLOCKED_NO_ELIGIBLE_AUTHORIZED_PRIVATE_CUDA_HOST_FOUND",
+  "cloud_shell": {
+    "access": "RECONNECTED",
+    "boot": "2e9fdb21-112b-4893-a858-832bd56568ee",
+    "secure_cpu_kernel": "PASS",
+    "nvidia_device": false,
+    "retained_f5_runtime": "CPU-only"
+  },
+  "github_runners": {
+    "url": "https://github.com/REDPADSTUDIO-UX/blank-app/settings/actions/runners",
+    "observed": "There are no runners configured",
+    "created": false
+  },
+  "kaggle": {
+    "access": "Authenticated existing notebook",
+    "session": "Stopped",
+    "accelerator_selected": "GPU T4 x2; selection is not allocation proof",
+    "environment": "Pin to original environment (2026-11-03)",
+    "prior_error": "unshare: unshare failed: Operation not permitted",
+    "material_capability_change_observed": false,
+    "probe_repeated": false,
+    "gpu_session_started": false
+  },
+  "colab": {
+    "access": "Existing home accessible",
+    "eligible_private_cuda_verified": false,
+    "known_failed_isolation_repeated": false,
+    "gpu_availability_not_inferred_from_home": true
+  },
+  "hugging_face": {
+    "access": "Authenticated rb440 profile and existing discussions",
+    "eligible_private_cuda_host_verified": false,
+    "new_resources_created": false
+  },
+  "sagemaker_used": false,
+  "cuda_import_attempted": false,
+  "weights_downloaded": false,
+  "paid_resources": false,
+  "universal_claim_about_all_free_hosts": false,
+  "minimum_host": [
+    "Private x86_64 Linux, working user/mount/PID/network namespaces and approved Bubblewrap isolation.",
+    "Real NVIDIA device/driver and exact pinned Wan CUDA dependency/ABI lock; CPU-only lock does not qualify.",
+    "Read-only complete source/runtime/ABI manifests, private-file denial, offline child and approved GPU device allowlist.",
+    "Bounded supervisor timeout, cancel, controller loss and descendant cleanup.",
+    "Measured RAM/disk for dependencies; no full weights for import-only test. Minimum import-only VRAM has not been measured."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-12-02",
+  "model": {
+    "repo": "ai4bharat/IndicF5",
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "declared_license": "MIT",
+    "commercial_intent_source": "https://huggingface.co/ai4bharat/IndicF5/discussions/34",
+    "provenance_source": "https://huggingface.co/ai4bharat/IndicF5/discussions/43",
+    "provenance_reply_observed": false,
+    "codec_source": "https://huggingface.co/ai4bharat/IndicF5/discussions/48",
+    "codec_reply_observed": false
+  },
+  "mel_candidate": {
+    "vocos_version": "0.1.0+redpad.mel1",
+    "code_license": "MIT, original Charactr attribution retained",
+    "encodec_dependency": false,
+    "model_weight_rights_separate": true
+  },
+  "encodec": {
+    "exact_package_source": "https://pypi.org/project/encodec/0.1.1/",
+    "exact_package_license": "CC-BY-NC-4.0",
+    "current_main_source": "https://github.com/facebookresearch/encodec/blob/main/LICENSE",
+    "current_main_code_license": "MIT",
+    "current_main_does_not_clear_old_package_or_weights": true,
+    "activated": false
+  },
+  "installed_metadata": {
+    "count": 79,
+    "missing_license_field": [
+      "snac 1.2.1"
+    ],
+    "snac_used_by_f5_route": false,
+    "snac_primary_source": "https://pypi.org/project/snac/1.2.1/",
+    "soxr_license": "LGPL-2.1-or-later",
+    "notice_and_bundled_binary_obligations_separate": true
+  },
+  "new_publisher_posts": 0,
+  "commercial_provenance_cleared": false,
+  "production_authority": false
+}

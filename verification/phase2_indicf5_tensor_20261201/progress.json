@@ -137,5 +137,12 @@
     "IndicF5 full trained-model strict state binding, decoder waveform/sample-rate and listening acceptance have not been performed; tensor-only approval does not authorize speech.",
     "Commercial checkpoint/component provenance remains separate and uncleared.",
     "All other original mandatory Phase 2 GPU/real-output/independent-acceptance requirements remain applicable; model-free baseline stays 17/18."
-  ]
+  ],
+  "latest_phase2_runtime_continuation": "verification/phase2_runtime_20261202/progress.json",
+  "checkpoint_cache_observation_20261202": {
+    "replacement_vm_boot": "2e9fdb21-112b-4893-a858-832bd56568ee",
+    "current_file_present": false,
+    "download_repeated": false,
+    "historical_cpu_tensor_task_still_complete": true
+  }
 }

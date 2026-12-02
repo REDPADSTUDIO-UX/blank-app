@@ -169,6 +169,7 @@ class SelectedVoiceTests(unittest.TestCase):
             def to(self,**kw):calls.append(('to',kw));return self
             def eval(self):return self
         class Tensor:
+            dtype='UNIT FP32'
             def numel(self):return 1
         fake=types.SimpleNamespace(nn=types.SimpleNamespace(Module=Module),Tensor=Tensor,float32='UNIT FP32',isfinite=lambda _:types.SimpleNamespace(all=lambda:True))
         def cfm(**kw):calls.append(('cfm',kw));return object()
