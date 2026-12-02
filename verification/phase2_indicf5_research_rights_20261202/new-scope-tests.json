@@ -1,0 +1,12 @@
+{
+  "command": "python -m unittest tests.test_phase2_f5_research_scope -v",
+  "exit_code": 0,
+  "distinct_tests": 4,
+  "passed": 4,
+  "failed": 0,
+  "output": "test_changed_payload_cannot_reuse_old_digest_receipt (tests.test_phase2_f5_research_scope.ResearchScopeTests.test_changed_payload_cannot_reuse_old_digest_receipt) ... ok\ntest_ema_voice_retry_and_scope_drift_rejected (tests.test_phase2_f5_research_scope.ResearchScopeTests.test_ema_voice_retry_and_scope_drift_rejected) ... ok\ntest_research_does_not_require_or_grant_production (tests.test_phase2_f5_research_scope.ResearchScopeTests.test_research_does_not_require_or_grant_production) ... ok\ntest_symlink_payload_rejected (tests.test_phase2_f5_research_scope.ResearchScopeTests.test_symlink_payload_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.003s\n\nOK\n",
+  "torch_imported": false,
+  "model_weights_loaded": false,
+  "model_forward_calls": 0,
+  "historical_tests_repeated": false
+}

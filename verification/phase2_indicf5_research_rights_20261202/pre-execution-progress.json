@@ -1,0 +1,16 @@
+{
+  "base_commit": "3473ed927f5a33bfbf05507bcf8e4811991388b2",
+  "research_gate": "SCOPED_EVIDENCE_SUFFICIENT",
+  "commercial_gate": "BLOCKED",
+  "status": "PREPARED_NOT_RESERVED_NOT_EXECUTED",
+  "model_forward_used": 0,
+  "model_forward_reserved": 0,
+  "remaining_calls": 1,
+  "new_scope_unit_tests": 4,
+  "new_scope_unit_tests_passed": 4,
+  "old_tests_repeated": false,
+  "new_model_download": false,
+  "model_rehashed": false,
+  "production_source_changed": false,
+  "phase3_started": false
+}

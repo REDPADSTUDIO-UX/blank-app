@@ -1,0 +1,100 @@
+{
+  "review_id": "indicf5-synthetic-decoder-research-rights-v1",
+  "reviewed_on": "2026-12-02",
+  "base_commit": "3473ed927f5a33bfbf05507bcf8e4811991388b2",
+  "research_test_decision": "SUFFICIENT_FOR_ONE_SCOPED_NONCOMMERCIAL_DECODER_DIAGNOSTIC",
+  "commercial_production_cleared": false,
+  "scope": {
+    "model_revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "payload_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "vocoder_tensors_only": 83,
+    "ema_tensors": 0,
+    "max_forward_calls": 1,
+    "synthetic_mel_shape": [
+      1,
+      100,
+      97
+    ],
+    "commercial_use": false,
+    "real_voice": false
+  },
+  "review_basis": [
+    {
+      "source": "https://huggingface.co/ai4bharat/IndicF5/blob/fb652a96e508091045890dae5bb99fe511facbcf/README.md",
+      "method": "Authenticated exact-revision browser source",
+      "finding": "Published model release states MIT; voice-consent restriction observed. No voice is cloned in this diagnostic."
+    },
+    {
+      "source": "https://huggingface.co/ai4bharat/IndicF5/discussions/34",
+      "method": "Official publisher discussion",
+      "finding": "AI4Bharat org representative explicitly affirms MIT model release and commercial intent, beyond metadata alone. Reliance here limited to isolated noncommercial decoder evaluation; not full commercial provenance clearance."
+    },
+    {
+      "source": "https://huggingface.co/charactr/vocos-mel-24khz",
+      "method": "Official model card and existing pinned source review",
+      "finding": "Official mel-vocoder distribution is marked MIT and documents synthetic mel decode. Its prose specifically licenses code; not treated alone as proof of embedded tensor training lineage."
+    },
+    {
+      "source": "verification/phase2_final_three_20261122/vocos-source-review.json",
+      "method": "Reused exact official 0.1.0 wheel hashes/license and reviewed fork",
+      "finding": "MIT Charactr notice retained. Exact installed vocos==0.1.0+redpad.mel1 excludes Encodec source, loader, dependency and weights."
+    },
+    {
+      "source": "verification/phase2_runtime_20261202/dependency-license-inventory.json",
+      "method": "Existing exact installed runtime inventory reused",
+      "finding": "Torch/torchaudio BSD, NumPy mixed permissive notices, safetensors Apache, Vocos MIT. Diagnostic uses no soxr, SNAC, TTS/reference-audio frontend or external codec weights. Remaining notice/transitive redistribution duties are not certified as commercially complete."
+    },
+    {
+      "source": "verification/phase2_f5_restore_20261202/actual_restore_result/recovered-private-receipts.json",
+      "method": "Existing actual authenticated payload provenance and full SHA receipt",
+      "finding": "Exact immutable official IndicF5 artifact identified, containing the approved 83 vocoder tensors. No new checkpoint download or hash is needed when file identity remains unchanged."
+    }
+  ],
+  "explicit_limits": [
+    "This is an evidence-based scope-specific permission assessment, not proof of complete training-data rights or an unconditional legal/commercial guarantee.",
+    "Exact embedded decoder publication provenance is ai4bharat/IndicF5 at pinned revision and actual SHA. Byte equality to a separately published Charactr checkpoint and its upstream training history are NOT established or claimed.",
+    "The broad publisher MIT release statement is sufficient evidence for this narrow no-voice/no-EMA/no-redistribution diagnostic; unanswered commercial provenance questions are not silently converted into a ban on every separate research operation.",
+    "Research scope does not automatically make any NC component permissible; no NC Encodec code/weights are activated. No outside model or reference recording is used.",
+    "No production route/model winner/voice-quality approval; no redistribution of checkpoint, gated source or synthetic waveform through Git."
+  ],
+  "discussions": {
+    "34": {
+      "org_reply_observed": true
+    },
+    "43": {
+      "publisher_reply_observed": false,
+      "subject": "F5 model pretraining commercial provenance",
+      "effect_on_test": "Not used as a direct blocker for a decoder-only test excluding all 364 EMA tensors; commercial question remains unresolved."
+    },
+    "48": {
+      "publisher_reply_observed": false,
+      "method": "Authenticated official page reloaded today",
+      "subject": "Commercial codec stack and exact frontend compatibility",
+      "effect_on_test": "Commercial integration and full frontend/voice acceptance remain blocked. The one synthetic decoder evaluation is evaluated separately."
+    }
+  },
+  "policy_unchanged": true,
+  "new_license_acceptance": false,
+  "owner_approval_reused": "indicf5-decoder-20261202-owner-v1",
+  "new_publisher_posts": 0,
+  "approved_scope_limits": {
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "memory_bytes": 4294967296,
+    "output_max_seconds": 2,
+    "sample_rate": 24000,
+    "channels": 1,
+    "automatic_retries": 0
+  },
+  "supersedes_only_prior_scoped_research_assessment": "verification/phase2_f5_restore_20261202/actual_restore_result/rights-gate-review.json",
+  "prior_reports_and_commercial_blockers_preserved": true,
+  "read_only_pinned_source_inspection": {
+    "publisher_model_py_sha256": "64ae04ffd86ba942de8342229a2883a915b54d74e21717b0cee2b13782df4c60",
+    "utils_infer_sha256": "8caa6090a0d2ea6a81d17152977b045d4aeca74e16e5c3adf751c2e99ef806b7",
+    "utils_infer_vocos_reference": "charactr/vocos-mel-24khz",
+    "imports_encodec_in_selected_source_files": false,
+    "publisher_model_py_executed": false,
+    "external_vocos_checkpoint_downloaded": false,
+    "not_proof_of_byte_equality_to_upstream_checkpoint": true
+  }
+}
