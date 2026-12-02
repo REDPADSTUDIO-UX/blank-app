@@ -1,0 +1,10 @@
+{
+  "pid": 3014,
+  "boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+  "wall_seconds_limit": 180,
+  "cpu_seconds_limit": 120,
+  "memory_bytes_limit": 4294967296,
+  "gpu_devices_bound": [],
+  "network": "unshared",
+  "private_source_bound": false
+}

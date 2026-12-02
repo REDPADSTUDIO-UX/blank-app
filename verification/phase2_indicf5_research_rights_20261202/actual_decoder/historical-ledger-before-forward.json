@@ -1,0 +1,12 @@
+{
+  "authorization_id": "indicf5-decoder-20261202-owner-v1",
+  "authorization_sha256": "e3286ddfb50c5089ecba595e1f1196bd9dead41598f76f9e58c62b9287f93c68",
+  "approved_forward_ceiling": 1,
+  "reservations": [],
+  "actual_forward_calls": 0,
+  "remaining_unreserved_calls": 1,
+  "zero_automatic_retries": true,
+  "new_download_authorization": false,
+  "historical_tensor_job_not_a_decoder_forward": true,
+  "reservation_directory": "~/redpad-phase2-private-20261122/f5-decoder-bounded-20261202"
+}

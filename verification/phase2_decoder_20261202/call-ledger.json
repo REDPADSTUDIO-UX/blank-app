@@ -2,11 +2,28 @@
   "authorization_id": "indicf5-decoder-20261202-owner-v1",
   "authorization_sha256": "e3286ddfb50c5089ecba595e1f1196bd9dead41598f76f9e58c62b9287f93c68",
   "approved_forward_ceiling": 1,
-  "reservations": [],
-  "actual_forward_calls": 0,
-  "remaining_unreserved_calls": 1,
+  "reservations": [
+    {
+      "authorization_id": "indicf5-decoder-20261202-owner-v1",
+      "authorization_sha256": "e3286ddfb50c5089ecba595e1f1196bd9dead41598f76f9e58c62b9287f93c68",
+      "status": "RESERVED",
+      "max_forward_calls": 1,
+      "reserved_calls": 1,
+      "actual_forward_result": "NOT_ESTABLISHED",
+      "production_authority": false,
+      "completion_status": "PASS_SYNTHETIC_DECODER",
+      "actual_forward_calls": 1,
+      "evidence": "verification/phase2_indicf5_research_rights_20261202/actual_decoder/reservation.json",
+      "completion_evidence": "verification/phase2_indicf5_research_rights_20261202/actual_decoder/completion.json"
+    }
+  ],
+  "actual_forward_calls": 1,
+  "remaining_unreserved_calls": 0,
   "zero_automatic_retries": true,
   "new_download_authorization": false,
   "historical_tensor_job_not_a_decoder_forward": true,
-  "reservation_directory": "~/redpad-phase2-private-20261122/f5-decoder-bounded-20261202"
+  "reservation_directory": "~/redpad-phase2-private-20261122/f5-decoder-bounded-20261202",
+  "final_status": "ONE_APPROVED_FORWARD_COMPLETED_BUDGET_EXHAUSTED",
+  "rights_review": "verification/phase2_indicf5_research_rights_20261202/research-rights-review-v1.json",
+  "previous_ledger_sha256": "07ac5efa3304ea250e5856af31c188191c8beaf4808517a91f2845af64dabf13"
 }

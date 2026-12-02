@@ -36,5 +36,14 @@
   },
   "new_publisher_posts": 0,
   "commercial_provenance_cleared": false,
-  "production_authority": false
+  "production_authority": false,
+  "scoped_noncommercial_decoder_review": {
+    "evidence": "verification/phase2_indicf5_research_rights_20261202/research-rights-review-v1.json",
+    "decision": "SUFFICIENT_FOR_ONE_COMPLETED_SYNTHETIC_CPU_DIAGNOSTIC",
+    "actual_forward_calls": 1,
+    "remaining_calls": 0,
+    "no_ema_no_reference_voice_no_encodec": true,
+    "commercial_provenance_still_not_cleared": true,
+    "no_publisher_reply_invented": true
+  }
 }

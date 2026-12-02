@@ -1,0 +1,9 @@
+{
+  "authorization_id": "indicf5-decoder-20261202-owner-v1",
+  "authorization_sha256": "e3286ddfb50c5089ecba595e1f1196bd9dead41598f76f9e58c62b9287f93c68",
+  "status": "RESERVED",
+  "max_forward_calls": 1,
+  "reserved_calls": 1,
+  "actual_forward_result": "NOT_ESTABLISHED",
+  "production_authority": false
+}
