@@ -1,0 +1,52 @@
+{
+  "restore_result": {
+    "status": "RESTORED_VERIFIED",
+    "repo": "ai4bharat/IndicF5",
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "expected_bytes": 1402789408,
+    "expected_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "persistent_path": "/home/rbpritam04/redpad-phase2-private-20261122/model-store/indicf5-fb652a96e508091045890dae5bb99fe511facbcf/model.safetensors",
+    "boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+    "current_runtime_manifest": "PASS",
+    "source_binding": "PASS",
+    "credential_saved": false,
+    "model_weights_loaded": false,
+    "forward_calls": 0,
+    "tensor_benchmark_repeated": false,
+    "home_free_bytes": 268713984,
+    "rights_for_decoder": "UNRESOLVED_NOT_EXECUTED",
+    "actual_bytes": 1402789408,
+    "actual_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c"
+  },
+  "authenticated_metadata": {
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "bytes": 1402789408,
+    "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "credential_saved": false
+  },
+  "download_attempt": {
+    "status": "COMPLETED_VERIFIED",
+    "forward_reserved": false,
+    "credential_saved": false
+  },
+  "recovery_stat": {
+    "bytes": 1402789408,
+    "file_mode": "0o400",
+    "directory_mode": "0o700",
+    "symlink": false,
+    "uid_is_current_user": true,
+    "hardlink_count": 1,
+    "mtime_ns": 1796199655652485626,
+    "inode": 167205
+  },
+  "boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+  "approved_restore_script_sha256": "df064a3c40a6e79548cf6ba6885ec87f71e51cb1ec1faae2137dee5e29a64120",
+  "decoder_reservation_present": false,
+  "decoder_completion_present": false,
+  "actual_decoder_calls": 0,
+  "historical_tensor_verification_repeated": false,
+  "recovered_existing_full_file_sha_receipt": true,
+  "new_hash_pass_repeated": false,
+  "new_download_request_submitted": false,
+  "cached_hf_token_present": false
+}
