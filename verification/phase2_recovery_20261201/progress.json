@@ -142,13 +142,24 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "c6956e31e2bbec2a729375263bd7d7e0591ea375",
-    "evidence_root": "verification/phase2_completion_20261203",
-    "progress": "verification/phase2_completion_20261203/progress.json",
-    "report": "PHASE2_COMPLETE_EXECUTION_RESULTS_BN.md",
-    "resume_policy": "Follow this current pointer rather than obsolete historical December 1 permission/host/root fields; preserve those original evidence records. The containing feature commit is the new save checkpoint.",
+    "base_commit": "0056f658cd24f08d6a96294a26c4e274308fc486",
+    "progress": "verification/phase2_research_completion_20261203/progress.json",
+    "report": "PHASE2_RESEARCH_COMPLETION_RESULTS_BN.md",
     "model_free_acceptance": "17/18 preserved",
-    "tts_authorization": "One separate job conditionally approved; no reservation or execution yet. Old decoder 1/1 consumed.",
+    "tts_research_authorization": "Conditionally approved; scoped research rights eligible, actual CUDA/reference/resource gates blocked. TTS0/1, old decoder1/1 consumed.",
+    "research_vs_commercial": "Separate; missing commercial clearance alone does not block this scoped research assessment.",
     "phase3_started": false
-  }
+  },
+  "verified_continuation_history": [
+    {
+      "base_commit": "c6956e31e2bbec2a729375263bd7d7e0591ea375",
+      "evidence_root": "verification/phase2_completion_20261203",
+      "progress": "verification/phase2_completion_20261203/progress.json",
+      "report": "PHASE2_COMPLETE_EXECUTION_RESULTS_BN.md",
+      "resume_policy": "Follow this current pointer rather than obsolete historical December 1 permission/host/root fields; preserve those original evidence records. The containing feature commit is the new save checkpoint.",
+      "model_free_acceptance": "17/18 preserved",
+      "tts_authorization": "One separate job conditionally approved; no reservation or execution yet. Old decoder 1/1 consumed.",
+      "phase3_started": false
+    }
+  ]
 }

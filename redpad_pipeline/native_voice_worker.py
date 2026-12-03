@@ -110,18 +110,25 @@ def build_selected_speak(tts_class,torch,model_class,tokenizer_class,snac_class,
     return tts
 
 
+def selected_f5_ema(cfm_class,dit_class,vocab):
+    """One exact constructor for native CUDA loading and CPU no-forward acceptance."""
+    from .voice_native_contracts import F5_DIT,F5_MEL
+    return cfm_class(transformer=dit_class(**F5_DIT,text_num_embeds=len(vocab),mel_dim=100),
+        mel_spec_kwargs=dict(F5_MEL),odeint_kwargs={'method':'euler'},vocab_char_map=vocab)
+
+
 def build_selected_f5(torch,cfm_class,dit_class,vocoder,root,state_loader):
     """Exact INF5Model attribute/key layout, FP32; never calls unsafe model.py.
     Selected HF wrapper safetensors must strictly match ema_model + vocoder.
     Their real key/shape compatibility is explicitly NOT verified by fake tests.
     """
-    from .voice_native_contracts import f5_vocab,F5_DIT,F5_MEL
+    from .voice_native_contracts import f5_vocab
     root=Path(root);vocab,size=f5_vocab(root/'checkpoints/vocab.txt')
     if not (root/'model.safetensors').is_file():raise AgentError('Selected IndicF5 safetensors missing; no generic F5 checkpoint.')
     class LocalINF5(torch.nn.Module):
         def __init__(self):
             super().__init__();self.vocoder=vocoder
-            self.ema_model=cfm_class(transformer=dit_class(**F5_DIT,text_num_embeds=size,mel_dim=100),mel_spec_kwargs=dict(F5_MEL),odeint_kwargs={'method':'euler'},vocab_char_map=vocab)
+            self.ema_model=selected_f5_ema(cfm_class,dit_class,vocab)
     model=LocalINF5()
     state=checked_tensor_state(torch,state_loader(str(root/'model.safetensors'),device='cpu'),maximum=400_000_000)
     # strict=True checks keys/shapes, but does not prevent dtype conversion.

@@ -1,0 +1,63 @@
+{
+  "review_id": "indicf5-phase2-research-eligibility-20261203-v2",
+  "base_commit": "0056f658cd24f08d6a96294a26c4e274308fc486",
+  "owner_policy_clarification": "Current owner Research Completion Master Prompt sections 1/3/6 authorizes a scope-limited distinction; no blanket waiver.",
+  "model": {
+    "repo": "ai4bharat/IndicF5",
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c"
+  },
+  "research_execution_eligibility": {
+    "decision": "ELIGIBLE_SCOPED_PUBLISHER_MIT_RESEARCH",
+    "operations": [
+      "cpu_ema_strict_load_no_forward",
+      "one_private_bengali_tts_cuda_with_task_scoped_consent"
+    ],
+    "basis": "Scoped reliance on the publisher's explicit MIT model release and org representative's permission statement, reviewed pinned local source and permissively licensed selected runtime. This is not an assertion of independently verified training lineage.",
+    "boundaries": [
+      "Private noncommercial evaluation only; no model/audio/source redistribution, publication, paid API, production or commercial activation.",
+      "CPU strict-load uses zero forward, zero decoder entries and no reference voice. A new one-attempt compatibility receipt is separate from inference ledgers.",
+      "TTS still requires the unchanged one-job proposal, actual secure CUDA host, exact runtime/checkpoint/source, genuine task-scoped voice consent and bounded execution. No reservation while missing.",
+      "Do not infer NC permission merely from the word research or the operator being a company. No known NC component is authorized; Encodec remains excluded. Contrary applicable license evidence closes this scoped decision."
+    ],
+    "component_basis": {
+      "EMA": {
+        "source": "https://huggingface.co/ai4bharat/IndicF5/discussions/34",
+        "permission": "Publisher states model MIT. The unanswered initialization question is not affirmative evidence that this exact selected EMA has an NC license.",
+        "independent_lineage_verified": false
+      },
+      "Vocos": {
+        "source": "https://huggingface.co/ai4bharat/IndicF5/tree/fb652a96e508091045890dae5bb99fe511facbcf",
+        "permission": "Selected embedded state distributed within the publisher MIT model artifact; reviewed MIT mel-only Vocos code, no separately substituted pretrained vocoder or Encodec.",
+        "upstream_byte_identity_verified": false
+      },
+      "runtime": {
+        "evidence": "verification/phase2_runtime_20261202/dependency-license-inventory.json",
+        "permission": "Exact reviewed CPU lock retained. Torch/torchaudio BSD; safetensors Apache; Vocos/x-transformers/torchdiffeq MIT; NumPy/SciPy and other source notices retained. Private evaluation does not imply complete commercial binary distribution sign-off.",
+        "encodec_present": false,
+        "unused_SNAC_rights_not_inferred": true,
+        "LGPL_audio_notices_and_distribution_review": "Retained; do not represent installed metadata as complete redistribution compliance."
+      }
+    }
+  },
+  "commercial_production_clearance": {
+    "cleared": false,
+    "status": "BLOCKED_PENDING_COMPLETE_PROVENANCE_AND_DISTRIBUTION_REVIEW",
+    "pending": [
+      "EMA upstream initialization and basis/scope for MIT grant (#43).",
+      "Exact embedded Vocos initialization/checkpoint lineage and MIT commercial coverage (#48).",
+      "Full transitive binary notices/linkage/distribution obligations and actual actor/production permissions."
+    ],
+    "publisher_followup_already_posted": "https://huggingface.co/ai4bharat/IndicF5/discussions/48#6b1121f1b884cd8b0292318f",
+    "duplicate_post_sent": false
+  },
+  "observed_discussions": {
+    "34": "Org MIT/commercial-intent statement observed again",
+    "43": "No publisher answer observed",
+    "48": "Authenticated page reloaded; only original question and our existing follow-up, no publisher answer"
+  },
+  "legal_characterization": "Evidence-based permission assessment for a tightly scoped experiment, not a guarantee of training-data lineage or commercial clearance.",
+  "new_terms_accepted": false,
+  "production_approved": false,
+  "phase3_started": false
+}

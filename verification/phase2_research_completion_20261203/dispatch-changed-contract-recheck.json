@@ -1,0 +1,11 @@
+{
+  "distinct_additional_tests": 0,
+  "reason": "Strict boolean human-consent check changed",
+  "result": {
+    "chunk_id": "549fdf",
+    "wall_time_seconds": 0.132920604,
+    "exit_code": 0,
+    "original_token_count": 66,
+    "output": "test_exact_prompt_seed_model_and_consent_required (tests.test_phase2_f5_tts_dispatch.ResearchDispatchTests.test_exact_prompt_seed_model_and_consent_required) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nOK\n"
+  }
+}

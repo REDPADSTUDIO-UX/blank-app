@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-12-03",
+  "services": [
+    {
+      "id": "srv-dbhfgfijnfac739sjpm0",
+      "branch": "feature/video-music-editing-studio",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previews": "off"
+    },
+    {
+      "id": "srv-dbhf5vp42hec73ca7bag",
+      "branch": "feature/video-music-editing-studio",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previews": "off"
+    },
+    {
+      "id": "srv-dbfiesvb9u1s73d2qblg",
+      "branch": "feature/video-music-editing-studio",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previews": "off"
+    }
+  ],
+  "read_only": true,
+  "changes_or_deployments_requested": 0
+}
