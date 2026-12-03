@@ -94,3 +94,11 @@ class BengaliTTSPreparationTests(unittest.TestCase):
             with self.assertRaises(AgentError):pcm_voice_metrics(p)
             alias=Path(tmp)/'alias.wav';alias.symlink_to(p)
             with self.assertRaises(AgentError):pcm_voice_metrics(alias)
+
+    def test_qc_oversized_file_rejected_before_wave_or_hash_read(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)/'oversized-authored-fixture.wav'
+            with p.open('wb') as f:f.truncate(2*1024*1024+1)
+            with patch('redpad_pipeline.voice_native_contracts.wave.open',side_effect=AssertionError('Must reject before reading')):
+                with self.assertRaises(AgentError):pcm_voice_metrics(p)

@@ -45,5 +45,6 @@
     "no_ema_no_reference_voice_no_encodec": true,
     "commercial_provenance_still_not_cleared": true,
     "no_publisher_reply_invented": true
-  }
+  },
+  "latest_commercial_assessment": "verification/phase2_final_tts_20261203/commercial-rights-assessment.json"
 }

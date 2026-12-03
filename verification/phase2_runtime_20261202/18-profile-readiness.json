@@ -355,7 +355,25 @@
       "new_software_tests": "7 focused PASS; not inference",
       "actual_decoder_evidence": "verification/phase2_indicf5_research_rights_20261202/actual_decoder/completion.json",
       "research_rights_evidence": "verification/phase2_indicf5_research_rights_20261202/research-rights-review-v1.json",
-      "new_scope_tests": "4 distinct focused PASS, no old suite rerun; real single decoder forward is separate evidence."
+      "new_scope_tests": "4 distinct focused PASS, no old suite rerun; real single decoder forward is separate evidence.",
+      "bengali_tts_preparation": {
+        "status": "PASS_MODEL_INDEPENDENT_ONLY",
+        "evidence": "verification/phase2_final_tts_20261203/progress.json",
+        "tokenizer_preflight": "2545 vocabulary; 1 batch; 111 known tokens; OOV 0",
+        "new_tests": 14,
+        "reference_voice_present": false,
+        "trained_tts_run": false,
+        "human_review": "NOT_PERFORMED",
+        "proposal": "verification/phase2_final_tts_20261203/bounded-bengali-tts-proposal.json"
+      },
+      "new_public_source_binding": {
+        "source_sha256": "8fd7c7557b099c409d35ed82322f1da1734d90136657f480194bcd70d0c838d8",
+        "runtime_files": 29964,
+        "distributions": 79,
+        "boot": "7a54553b-745e-4630-aad1-bdff34609878",
+        "production_approval_or_activation": false,
+        "note": "New bundle digest must be approved/bound before any future real Studio launch; no old digest bypass."
+      }
     },
     "indic_parler": {
       "repo": "ai4bharat/indic-parler-tts",

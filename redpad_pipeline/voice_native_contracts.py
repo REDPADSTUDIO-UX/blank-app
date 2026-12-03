@@ -146,7 +146,8 @@ def prepare_f5_text(vocab,text,reference_transcript,*,tokenize,chunk_text,refere
 def pcm_voice_metrics(path):
     """Bounded PCM output measurements, never listening/identity approval."""
     p=Path(path)
-    if p.is_symlink() or not p.is_file():raise AgentError('Regular local audio output required.')
+    if p.is_symlink() or not p.is_file() or not 0<p.stat().st_size<=2*1024*1024:
+        raise AgentError('Bounded regular local audio output required.')
     try:
         with wave.open(str(p),'rb') as stream:
             frames=stream.getnframes()
@@ -164,6 +165,42 @@ def pcm_voice_metrics(path):
       'dc_offset':sum(values)/frames/32768,'near_zero_fraction':sum(abs(x)<=32 for x in values)/frames,
       'samples_at_pcm_rail':sum(abs(x)>=32767 for x in values),'wav_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),
       'listening_reviewed':False,'speaker_verified':False,'artistic_accepted':False,'audio_rewritten':False}
+
+
+def f5_evidence_sidecars(output,request,declared=None):
+    """Hash-bind text/QC traces at worker return and independent supervisor read."""
+    from .native_local_bundle import local_path
+    root=Path(output)
+    expected={
+      'text_preparation':'text-preparation.json',
+      'audio_qc':'audio-qc.json',
+    }
+    if declared is not None and (not isinstance(declared,dict) or set(declared)!=set(expected)):
+        raise AgentError('Both exact IndicF5 text/QC evidence receipts required.')
+    result={};values={}
+    for name,filename in expected.items():
+        path=local_path(root,filename)
+        if not 0<path.stat().st_size<=512*1024:raise AgentError('Bounded IndicF5 evidence receipt required.')
+        raw=path.read_bytes();sha=hashlib.sha256(raw).hexdigest()
+        if declared is not None and declared[name]!={'path':filename,'sha256':sha}:
+            raise AgentError('IndicF5 text/QC receipt changed after worker return.')
+        try:values[name]=json.loads(raw)
+        except (ValueError,UnicodeError):raise AgentError('Invalid IndicF5 evidence JSON.') from None
+        if not isinstance(values[name],dict):raise AgentError('IndicF5 evidence object required.')
+        result[name]={'path':filename,'sha256':sha}
+    trace=values['text_preparation'];qc=values['audio_qc']
+    sha=lambda text:hashlib.sha256(text.encode('utf-8')).hexdigest()
+    if (trace.get('original_target_sha256')!=sha(request['text'])
+        or trace.get('normalized_target_sha256')!=sha(unicodedata.normalize('NFC',request['text']))
+        or trace.get('consent_transcript_sha256')!=sha(request['reference_transcript'])
+        or trace.get('unknown_token_fallback_used') is not False
+        or trace.get('pronunciation_or_artistic_quality_verified') is not False):
+        raise AgentError('IndicF5 original text/consent trace differs or claims artistic approval.')
+    wav=local_path(root,'voice.wav')
+    if (not 0<wav.stat().st_size<=2*1024*1024 or qc.get('wav_sha256')!=hashlib.sha256(wav.read_bytes()).hexdigest()
+        or any(qc.get(k) is not False for k in ('listening_reviewed','speaker_verified','artistic_accepted','audio_rewritten'))):
+        raise AgentError('IndicF5 QC/audio identity differs or contains automatic human/artist approval.')
+    return result
 
 def require_voice_job(job):
     """Future execution authority is independent of source review and engineering."""

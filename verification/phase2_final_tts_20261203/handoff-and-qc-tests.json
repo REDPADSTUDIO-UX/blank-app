@@ -1,0 +1,17 @@
+{
+  "handoff_tests": {
+    "command": "python -m unittest tests.test_f5_trace_handoff -v",
+    "distinct_tests": 3,
+    "passed": 3,
+    "output": "test_audio_tampering_and_automatic_acceptance_are_rejected (tests.test_f5_trace_handoff.TraceHandoffTests.test_audio_tampering_and_automatic_acceptance_are_rejected) ... ok\ntest_modified_missing_or_escaped_sidecars_cannot_cross_handoff (tests.test_f5_trace_handoff.TraceHandoffTests.test_modified_missing_or_escaped_sidecars_cannot_cross_handoff) ... ok\ntest_original_identity_and_both_receipts_preserved (tests.test_f5_trace_handoff.TraceHandoffTests.test_original_identity_and_both_receipts_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.005s\n\nOK\n"
+  },
+  "bounded_qc_test": {
+    "command": "python -m unittest tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_qc_oversized_file_rejected_before_wave_or_hash_read -v",
+    "distinct_tests": 1,
+    "passed": 1,
+    "output": "test_qc_oversized_file_rejected_before_wave_or_hash_read (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_qc_oversized_file_rejected_before_wave_or_hash_read) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.068s\n\nOK\n"
+  },
+  "total_distinct_new_tests_this_session": 14,
+  "old_10_passed_preparation_tests_not_rerun": true,
+  "no_model_or_voice_generated": true
+}

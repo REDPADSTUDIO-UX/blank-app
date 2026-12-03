@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-12-03",
+  "status": "BLOCKED_NO_EXISTING_ELIGIBLE_AUTHORIZED_PRIVATE_CUDA_HOST_FOUND",
+  "private_cloud_shell": {
+    "reconnected": true,
+    "boot": "7a54553b-745e-4630-aad1-bdff34609878",
+    "actual_kernel_isolation": "PASS_NEW_BOOT",
+    "NVIDIA_devices": [],
+    "CPU_runtime": "Existing pinned 79-distribution CPU candidate; not a CUDA runtime"
+  },
+  "github_runners": {
+    "authenticated_browser_read": true,
+    "observed": "There are no runners configured",
+    "new_runner_created": false
+  },
+  "kaggle": {
+    "access": "Existing authenticated notebook",
+    "status": "Session stopped",
+    "environment": "Pin to original environment (2026-11-03)",
+    "accelerator_selection": "GPU T4 x2 (not proof of allocation)",
+    "historical_error": "unshare: unshare failed: Operation not permitted",
+    "material_change_observed": false,
+    "old_probe_repeated": false,
+    "GPU_started": false
+  },
+  "colab": {
+    "existing_home_accessible": true,
+    "GPU_allocation_or_kernel_support_inferred_from_home": false,
+    "old_isolation_failure_repeated": false,
+    "GPU_started": false
+  },
+  "hugging_face": {
+    "authenticated_account": "rb440",
+    "existing_usable_private_CUDA_resource_observed": false,
+    "official_free_ZeroGPU_option": "Current docs describe up to two free personal ZeroGPU Spaces in good standing; Gradio/PyTorch 2.8+ dynamic GPU API, not automatically an approved private shell or exact Wan runtime.",
+    "official_source": "https://huggingface.co/docs/hub/main/spaces-zerogpu",
+    "namespaces_and_offline_GPU_worker_verified": false,
+    "new_space_created": false,
+    "new_resource_approval_needed_before_creation": true,
+    "not_a_universal_claim_that_ZeroGPU_can_never_work": true
+  },
+  "Native_Wan_CUDA_import_attempts": 0,
+  "weights_downloaded": 0,
+  "paid_operations": 0,
+  "sagemaker_used": false,
+  "minimum_compliant_environment": [
+    "Private x86_64 Linux with actual NVIDIA driver/devices and working user, mount, PID and network namespaces.",
+    "Approved Bubblewrap read-only source/runtime/host-ABI/device allowlist; no private credentials/files visible to worker.",
+    "Exact native Wan publisher revision and CUDA dependency/ABI lock validated before import; CPU or changed versions cannot substitute.",
+    "Secure supervisor wall bounds, cancellation, controller-loss and descendant cleanup.",
+    "Adequate measured host RAM/disk for the pinned CUDA wheels; no full model weights required for import-only test. Import-only minimum VRAM is not measured and is distinct from video-generation VRAM."
+  ]
+}

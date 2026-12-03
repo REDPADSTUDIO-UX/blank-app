@@ -154,6 +154,12 @@ def main(path):
         begin['raw_float_artifact']={'path':float_path.name,'sha256':digest_file(float_path)}
         begin['voice_settings']=job['call']
         begin['voice_transformations']={'text':'NFC; original retained in request','audio':'native dtype/raw values retained; PCM16 WAV; no loudness/silence rewriting','reference':'original PCM and transcript hashes; punctuation suffix for F5 only'}
+        if job['profile']=='indicf5':
+            from .voice_native_contracts import f5_evidence_sidecars
+            begin['f5_preflight_artifacts']=f5_evidence_sidecars(out,job['request'])
+            begin['voice_transformations']={'text':'Exact hash-linked NFC/punctuation/token trace; no unknown-to-space fallback',
+              'audio':'Original raw values retained; publisher in-memory reference RMS normalization/output restoration and chunk crossfade disclosed in text-preparation.json',
+              'reference':'Original file and consent transcript hashes retained; adapted model text separately hashed'}
     if artifact.suffix=='.wav':
         import wave
         with wave.open(str(artifact),'rb') as w:

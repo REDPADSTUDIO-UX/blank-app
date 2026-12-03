@@ -362,6 +362,10 @@ class NativeExecution:
                 if pid in ('indic_speak','indicf5'):
                     from .native_voice_worker import validate_wav
                     result['technical_validation']=validate_wav(artifact,24000)
+                if pid=='indicf5':
+                    from .voice_native_contracts import f5_evidence_sidecars
+                    if 'f5_preflight_artifacts' not in result:raise AgentError('IndicF5 text/QC evidence receipts missing.')
+                    f5_evidence_sidecars(output,stage['plan']['request'],result['f5_preflight_artifacts'])
                 result.update(profile=pid,stage_id=stage['id'],prepared_id=data['prepared_id'],install_id=data['install_id'],model_revision=install['revision'])
                 # Reject stale task/source/rights/consent changes that occurred during work.
                 PreparedRequests(self.store).get(data['prepared_id']);self.installs.get(data['install_id'])
@@ -371,6 +375,8 @@ class NativeExecution:
                 result['artifact']='output/'+result['artifact']
                 if result.get('raw_float_artifact'):
                     result['raw_float_artifact']['path']='output/'+result['raw_float_artifact']['path']
+                if pid=='indicf5':
+                    for evidence in result['f5_preflight_artifacts'].values():evidence['path']='output/'+evidence['path']
             result['elapsed_seconds']=time.monotonic()-begin
             return self._finish(id,'CPU MOCK COMPLETE' if fixture else 'RETURNED FOR TECHNICAL REVIEW',result)
         except Exception as exc:
