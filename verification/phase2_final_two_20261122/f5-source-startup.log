@@ -1,0 +1,15 @@
+/redpad/runtime/lib/python3.11/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/redpad/runtime/lib/python3.11/site-packages/x_transformers/x_transformers.py:507: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+/redpad/runtime/lib/python3.11/site-packages/x_transformers/x_transformers.py:531: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+Building prefix dict from the default dictionary ...
+Dumping model to file cache /tmp/jieba.cache
+Loading model cost 0.898 seconds.
+Prefix dict has been built successfully.
+/redpad/runtime/lib/python3.11/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+  warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+Word segmentation module jieba initialized.
+
+{"all_447_metadata_keys_and_shapes_match": true, "classes": ["CFM", "DiT", "Vocos"], "commercial_checkpoint_rights_verified": false, "cuda_initialized": false, "custom_model_py_executed": false, "exact_utils_imported": true, "missing_checkpoint_fail_closed": true, "model_inference": false, "production_route_activated": false, "selected_revision": "fb652a96e508091045890dae5bb99fe511facbcf", "status": "PASS_MODEL_FREE_CANDIDATE", "torch": "2.7.1+cpu", "vocos_package": "0.1.0+redpad.mel1", "weights_loaded": false}

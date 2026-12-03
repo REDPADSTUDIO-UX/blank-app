@@ -1,0 +1,137 @@
+{
+  "source_checkpoint": "af812f098933be6c33616a4cf0c3ecca8d28f753",
+  "baseline_matrix": "verification/phase2_blocker_resolution_20261201/18-profile-readiness.json",
+  "accepted_profile_tests_rerun": false,
+  "profiles": [
+    {
+      "profile": "qwen35_27",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "qwen35_moe",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS actual selected class and approved 79-wheel closure, no model construction",
+      "prior_secure_binding": "PASS actual exact interpreter/package/file/ABI validation and model-free child in both existing production sandbox boundaries; no production launch approval",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "qwen36_27",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "qwen35_9",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "gemma3_27",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "gemma3_12",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "flux2_klein4",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "z_image_turbo",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "wan_animate2",
+      "model_free_acceptance": "BLOCKED",
+      "prior_cpu_startup": "BLOCKED — exact source initializes CUDA in a module-level default argument",
+      "prior_secure_binding": "PASS — diagnostic interpreter, receipt and kernel startup",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "wan_animate2_distilled",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS actual new official merged classes and local pinned metadata loader",
+      "prior_secure_binding": "PASS actual exact interpreter/package/file/ABI validation and model-free child in both existing production sandbox boundaries; no production launch approval",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "wan22_5",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "ltx25",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — exact pinned source entrypoints imported in production sandbox",
+      "prior_secure_binding": "PASS — exact revision, interpreter, packages, file and ABI manifests; isolated CPU child",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "svd_xt",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "indic_speak",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS exact source classes imported in unchanged production sandbox; no model/weights",
+      "prior_secure_binding": "PASS actual RuntimeBindings.validate, exact files/ABI/dependency identity and isolated CPU child on private Cloud Shell",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "indicf5",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS model-free research candidate: exact CFM/DiT/utils and distinctly versioned MIT Vocos mel package imported; 447/447 meta keys/shapes match publisher metadata",
+      "prior_secure_binding": "PASS exact profile/dependency/file/ABI validation, isolated source startup and timeout/cancel/controller-loss cleanup",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "indic_parler",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — historical",
+      "prior_secure_binding": "PASS — historical",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "ace15",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — exact pinned source entrypoints imported in production sandbox",
+      "prior_secure_binding": "PASS — exact revision, interpreter, packages, file and ABI manifests; isolated CPU child",
+      "runtime_inference_retested": false
+    },
+    {
+      "profile": "stable_audio_small",
+      "model_free_acceptance": "PASS_PRESERVED",
+      "prior_cpu_startup": "PASS — actual required imports and synthetic WAV in production sandbox",
+      "prior_secure_binding": "PASS — actual interpreter, revision, exact dependency/file/ABI validation and isolated child",
+      "runtime_inference_retested": false
+    }
+  ],
+  "model_free_pass": 17,
+  "total": 18,
+  "full_phase2": "BLOCKED",
+  "phase3": false
+}

@@ -1,0 +1,84 @@
+********************************************************************************
+You are running apt-get inside of Cloud Shell. Note that your Cloud Shell  
+machine is ephemeral and no system-wide change will persist beyond session end. 
+
+To suppress this warning, create an empty ~/.cloudshell/no-apt-get-warning file.
+The command will automatically proceed in 5 seconds or on any key. 
+
+Visit https://cloud.google.com/shell/help for more information.                 
+********************************************************************************
+Hit:1 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2,194 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,862 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2,438 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+Get:9 https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0 InRelease [3,005 B]
+Get:10 https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0/multiverse amd64 Packages [102 kB]
+Get:11 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:12 https://download.docker.com/linux/ubuntu noble InRelease [48.5 kB]
+Get:13 https://cli.github.com/packages stable InRelease [3,917 B]
+Get:14 https://apt.postgresql.org/pub/repos/apt noble-pgdg InRelease [189 kB]
+Get:15 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+Get:16 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2,316 kB]
+Get:17 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,536 kB]
+Get:18 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1,576 kB]
+Get:19 https://download.docker.com/linux/ubuntu noble/stable amd64 Packages [91.8 kB]
+Get:20 https://cli.github.com/packages stable/main amd64 Packages [355 B]
+Get:21 https://apt.postgresql.org/pub/repos/apt noble-pgdg/main amd64 Packages [1,606 kB]
+Get:22 https://packages.cloud.google.com/apt gcsfuse-noble InRelease [1,227 B]
+Get:23 https://packages.cloud.google.com/apt cloud-sdk InRelease [1,442 B]
+Get:24 https://packages.cloud.google.com/apt gcsfuse-noble/main amd64 Packages [94.8 kB]
+Get:25 https://packages.cloud.google.com/apt cloud-sdk/main amd64 Packages [1,000 kB]
+Get:26 https://packages.cloud.google.com/apt cloud-sdk/main all Packages [309 kB]
+Fetched 15.9 MB in 11s (1,467 kB/s)
+Reading package lists...
+********************************************************************************
+You are running apt-get inside of Cloud Shell. Note that your Cloud Shell  
+machine is ephemeral and no system-wide change will persist beyond session end. 
+
+To suppress this warning, create an empty ~/.cloudshell/no-apt-get-warning file.
+The command will automatically proceed in 5 seconds or on any key. 
+
+Visit https://cloud.google.com/shell/help for more information.                 
+********************************************************************************
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  bubblewrap
+0 upgraded, 1 newly installed, 0 to remove and 133 not upgraded.
+Need to get 50.4 kB of archives.
+After this operation, 133 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 bubblewrap amd64 0.9.0-1ubuntu0.3 [50.4 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 50.4 kB in 0s (197 kB/s)
+Selecting previously unselected package bubblewrap.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 119622 files and directories currently installed.)
+Preparing to unpack .../bubblewrap_0.9.0-1ubuntu0.3_amd64.deb ...
+Unpacking bubblewrap (0.9.0-1ubuntu0.3) ...
+Setting up bubblewrap (0.9.0-1ubuntu0.3) ...
+Processing triggers for man-db (2.12.0-4build2) ...

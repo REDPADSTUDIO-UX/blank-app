@@ -1,0 +1,12 @@
+{
+  "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "exit_code": 0,
+  "kernel_contract": "PASS",
+  "log_sha256": "4a8132b661316d47b7c5021cf4910940c885c576835db2caf3c5dd3d33f7e45f",
+  "old_profiles_retested": false,
+  "reason": "Actual replacement VM, missing host isolation executable",
+  "model_inference": false,
+  "gpu_device_present": false,
+  "gated_source_reimported": false,
+  "dependency_wheel_downloads": 0
+}

@@ -1,0 +1,26 @@
+{
+  "checked_on": "2026-12-02",
+  "research_execution_gate": "NOT_CLEARED_UNDER_EXISTING_PROJECT_POLICY",
+  "commercial_provenance_cleared": false,
+  "publisher_commercial_intent": {
+    "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/34",
+    "org_reply_observed": true,
+    "finding": "Publisher states MIT and commercial intent; not ignored, but exact embedded decoder provenance/codec scope is a separate existing gate."
+  },
+  "pretraining_provenance": {
+    "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/43",
+    "publisher_reply_observed": false,
+    "method": "Official discussion opened through web retrieval today"
+  },
+  "exact_codec_stack": {
+    "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/48",
+    "publisher_reply_observed": false,
+    "method": "Authenticated official browser page reloaded and inspected; only original rb440 question present"
+  },
+  "candidate": "vocos==0.1.0+redpad.mel1; MIT mel-only reviewed fork; Encodec absent, reused evidence",
+  "exact_unresolved_requirement": "Authoritative applicable license/provenance scope of the 83 embedded trained Vocos tensors and supported decoder stack for this exact pinned artifact. No new clearance inferred solely from MIT metadata or conditional owner authorization.",
+  "interpretation": "This is preservation of the existing evidence/rights gate, not a conclusion that all research use is legally prohibited. Commercial approval is separate.",
+  "new_publisher_posts": 0,
+  "owner_download_or_forward_reapproval_required": false,
+  "production_gate": "CLOSED"
+}

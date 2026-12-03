@@ -1,0 +1,8 @@
+{
+  "official_source": "https://security.ubuntu.com/ubuntu/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+  "method": "HEAD",
+  "force_ipv4": true,
+  "exit_code": 28,
+  "stdout": "",
+  "stderr": "curl: (28) Connection timed out after 20002 milliseconds\n"
+}

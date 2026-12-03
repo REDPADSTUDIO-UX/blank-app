@@ -1,0 +1,12 @@
+{
+  "status": "CURRENT_BOOT_SOURCE_RECEIPTS_REUSED_VERIFIED",
+  "boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+  "source_digest": "bd8b69946df792141f6641e72fd4900f238b393a08c06cf99501095a6d02916e",
+  "bwrap_present": true,
+  "bwrap_sha256": "e318903862396f96de3df57264e0158682b952fd3fb53ac23d876413e7b30f71",
+  "prior_actual_kernel_receipt": "host-recovery-20261202-2e9fdb21/host-check.json",
+  "current_full_runtime_validation": "restore-result.json current_runtime_manifest PASS; no dependency/source mutation after launch",
+  "old_kernel_suite_repeated": false,
+  "trained_weights_loaded": false,
+  "decoder_reserved": false
+}

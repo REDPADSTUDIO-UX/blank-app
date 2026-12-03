@@ -1,0 +1,7 @@
+{
+  "archive_sha256": "055ca12f62674fafed09427f176506079bc135638a14e23e25be909131928db2",
+  "wheel": "jieba-0.42.1-py3-none-any.whl",
+  "wheel_sha256": "5441c51df415b1bb18fce592a4a622cefa0811450d638c5cf6e0b0c7d6ea208b",
+  "build_network_isolated": true,
+  "setup_review": "One setup call and distutils/setuptools import only"
+}

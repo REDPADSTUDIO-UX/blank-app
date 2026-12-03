@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "loaded_vocoder_tensors": 83,
+  "loaded_ema_tensors": 0,
+  "strict": true,
+  "cpu_fp32": true,
+  "input_shape": [
+    1,
+    100,
+    97
+  ],
+  "input_definition": "constant -5.0 log-mel, no voice or recording",
+  "synthetic_input_sha256": "020cf52893f0c309615f8b7b7d7b63330d264218221d4fdb014ac34fed5434a6"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "indicf5-bn-tts-one-job-v1",
+  "status": "PROPOSAL_ONLY_OWNER_APPROVAL_REQUIRED",
+  "execution_authorized": false,
+  "model": {
+    "repo": "ai4bharat/IndicF5",
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "file": "model.safetensors",
+    "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "new_downloads": false
+  },
+  "scope": {
+    "purpose": "One private noncommercial Bengali TTS acceptance utterance, no production activation or publication",
+    "job_ceiling": 1,
+    "automatic_retries": 0,
+    "decoder_diagnostic_budget_reused": false,
+    "prior_decoder_budget": "1/1 consumed, immutable",
+    "target_text": "আজ বিকেলে আমরা নদীর ধারে যাব। তুমি সময়মতো এসো।",
+    "seed": 1234,
+    "runtime_route": "Existing selected native GPU route; no CPU/precision/device substitution",
+    "precision": "FP32 selected-checkpoint route",
+    "nfe_steps": 32,
+    "speed": 1.0,
+    "cfg_strength": 2.0,
+    "sway_sampling_coef": -1.0,
+    "wall_timeout_seconds": 180,
+    "output_acceptance_max_seconds": 8,
+    "output_sample_rate": 24000,
+    "output_channels": 1,
+    "reference_duration_seconds": [
+      4,
+      6
+    ],
+    "reference_format": "Original mono PCM16 24 kHz WAV, no silent conversion",
+    "reference_prompt_proposal": "সকাল থেকে আকাশে মেঘ জমেছে। আমরা কিছুক্ষণ বাড়িতে অপেক্ষা করব।"
+  },
+  "budget_definition": "One TTS job includes the pinned 32-step flow sampler and its decoder; it is not the exhausted one-forward synthetic diagnostic and requires its own explicit approval. Abort before launch if actual source batching would create more than one generated chunk.",
+  "reference_state": "NOT_PROVIDED_NO_VOICE_GENERATED",
+  "required_reference_actions": [
+    "Owner/actor supplies their own original recording and verbatim transcript through existing private reference workflow. Do not use publisher example voices by default.",
+    "Existing VoiceConsents human confirmation bound to actor, actual audio/document versions, original transcript SHA, task identity/revision; revoke/stale checks remain mandatory."
+  ],
+  "mandatory_gates": [
+    "Separate owner TTS-job authorization; present instruction authorizes preparation only.",
+    "Full EMA/TTS and embedded-component rights review appropriate for this new scope. Prior decoder-only research decision does not cover EMA inference. Commercial production remains blocked.",
+    "Actual compatible authorized CUDA host, current-boot Bubblewrap private/network isolation, exact source/runtime/checkpoint binding. Current Cloud Shell has no NVIDIA GPU.",
+    "Exact actual Bengali tokenization/vocabulary coverage and original/adapted transcript trace, one generated chunk, predicted duration within eight seconds.",
+    "Immutable one-job reservation before launch; no automatic retry after failure/interruption."
+  ],
+  "technical_acceptance": [
+    "Original response, raw float samples and PCM waveform retained with hashes; no normalization or narrative repair.",
+    "24 kHz mono, finite float samples, correct source identity, <=8s, no unexpected truncation/chunking; clipping/DC/RMS/silence metrics recorded.",
+    "Compare actual native source preprocessing against trace; do not claim all mel frontends interchangeable."
+  ],
+  "human_acceptance": [
+    "Independent native Bangladeshi Bengali listening: heard transcript, omissions/repetitions, natural accent, pronunciation, rhythm, artifacts and speaker/reference consent/identity review.",
+    "No automatic Director/QC/Producer approval; technical PASS cannot set artistic accepted."
+  ],
+  "hardware_planning_only": {
+    "vram_gib": 8,
+    "host_ram_gib": 8,
+    "fit_measured": false,
+    "no_hardware_purchase_or_paid_compute_authority": true
+  },
+  "review_packet": "BENGALI_TTS_LISTENING_REVIEW_TEMPLATE.md",
+  "phase": 2,
+  "phase3_authorized": false
+}

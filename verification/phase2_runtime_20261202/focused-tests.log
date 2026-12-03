@@ -1,0 +1,12 @@
+test_encodec_distribution_cannot_enter_selected_f5_runtime (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_encodec_distribution_cannot_enter_selected_f5_runtime) ... ok
+test_exact_mel_runtime_check_has_no_inference_or_license_approval (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_exact_mel_runtime_check_has_no_inference_or_license_approval) ... ok
+test_fp32_preserves_strict_mapping_and_existing_device_contract (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_fp32_preserves_strict_mapping_and_existing_device_contract) ... ok
+test_non_fp32_cannot_silently_cast_during_strict_load (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_non_fp32_cannot_silently_cast_during_strict_load) ... ok
+test_runtime_guard_runs_before_heavy_imports (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_runtime_guard_runs_before_heavy_imports) ... ok
+test_stock_unknown_or_missing_vocos_runtime_is_rejected (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_stock_unknown_or_missing_vocos_runtime_is_rejected) ... ok
+test_f5_fixed_structure_fp32_strict_load_with_fake_classes_only (tests.test_selected_voice_binding.SelectedVoiceTests.test_f5_fixed_structure_fp32_strict_load_with_fake_classes_only) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.026s
+
+OK

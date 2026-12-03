@@ -1,0 +1,13 @@
+{
+  "status": "AWAITING_OWNER_PRIVATE_HF_READ_AUTHENTICATION",
+  "observed_on": "2026-12-01",
+  "runtime_gate_passed_before_prompt": true,
+  "prompt": "Hugging Face read token (hidden input):",
+  "controller_submitted_once": true,
+  "credential_saved": false,
+  "credential_received_by_assistant": false,
+  "checkpoint_download_started": false,
+  "tensor_worker_started": false,
+  "scope": "Exact approved IndicF5 checkpoint download and secure CPU tensor-only verification",
+  "owner_download_approval_already_exists": true
+}

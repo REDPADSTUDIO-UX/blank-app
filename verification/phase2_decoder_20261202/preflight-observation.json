@@ -1,0 +1,37 @@
+{
+  "boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+  "receipt_boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+  "same_boot": true,
+  "source_digest": "bd8b69946df792141f6641e72fd4900f238b393a08c06cf99501095a6d02916e",
+  "receipt_source_digest": "bd8b69946df792141f6641e72fd4900f238b393a08c06cf99501095a6d02916e",
+  "source_matches": true,
+  "bwrap_present": true,
+  "checkpoint_candidates": [
+    {
+      "path": "/tmp/redpad-indicf5-verify-w6q9oxm5/model.safetensors",
+      "exists": false,
+      "bytes": null,
+      "symlink": false
+    },
+    {
+      "path": "/home/rbpritam04/redpad-phase2-private-20261122/indicf5/model.safetensors",
+      "exists": false,
+      "bytes": null,
+      "symlink": false
+    },
+    {
+      "path": "/home/rbpritam04/.cache/huggingface/hub/models--ai4bharat--IndicF5/snapshots/fb652a96e508091045890dae5bb99fe511facbcf/model.safetensors",
+      "exists": false,
+      "bytes": null,
+      "symlink": false
+    }
+  ],
+  "historical_tensor_result": "PASS_TENSOR_ONLY",
+  "prior_decoder_receipts": {},
+  "new_downloads": 0,
+  "new_weights_read": false,
+  "new_forward_calls": 0,
+  "tests_repeated": false,
+  "tmp_free_bytes": 10640605184,
+  "cpu_cuda_build_from_retained_lock": "2.7.1+cpu"
+}

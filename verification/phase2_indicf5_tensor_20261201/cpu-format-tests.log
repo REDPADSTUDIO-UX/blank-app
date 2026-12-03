@@ -1,0 +1,13 @@
+test_bounded_nonexecuting_header_matches_authored_fixture (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_bounded_nonexecuting_header_matches_authored_fixture) ... ok
+test_duplicate_json_tensor_key_is_rejected (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_duplicate_json_tensor_key_is_rejected) ... ok
+test_non_string_metadata_and_extra_tensor_fields_are_rejected (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_non_string_metadata_and_extra_tensor_fields_are_rejected) ... ok
+test_overlapping_gapped_and_out_of_bounds_data_are_rejected (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_overlapping_gapped_and_out_of_bounds_data_are_rejected) ... ok
+test_shape_dtype_and_boolean_dimensions_fail_closed (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_shape_dtype_and_boolean_dimensions_fail_closed) ... ok
+test_truncated_or_excessive_header_is_rejected_before_json (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_truncated_or_excessive_header_is_rejected_before_json) ... ok
+test_unaccounted_trailing_bytes_are_rejected (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_unaccounted_trailing_bytes_are_rejected) ... ok
+test_unexpected_or_missing_tensor_key_is_rejected (tests.test_phase2_f5_tensor_verification.F5TensorHeaderTests.test_unexpected_or_missing_tensor_key_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

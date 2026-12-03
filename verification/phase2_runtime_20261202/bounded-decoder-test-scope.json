@@ -1,0 +1,35 @@
+{
+  "status": "OWNER_APPROVED_EXECUTION_GATED_NOT_EXECUTED",
+  "request": "ONE bounded research-only trained Vocos decoder CPU forward; no speech/voice cloning",
+  "model": "ai4bharat/IndicF5",
+  "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "file": "model.safetensors",
+  "expected_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "prerequisites": [
+    "Physically available exact approved checkpoint and applicable integrity evidence; current replacement VM cache is missing.",
+    "Current-boot kernel and exact source/dependency/ABI binding.",
+    "New owner authorization for trained decoder inference; tensor-only approval is completed.",
+    "Applicable component/research rights reviewed; commercial production remains closed."
+  ],
+  "test": {
+    "device": "CPU FP32",
+    "state": "83 embedded vocoder tensors only; strict=True; no external decoder weights",
+    "input": "Authored synthetic mel [1,100,97]; no speaker/reference/private text",
+    "forward_calls": 1,
+    "output": "24 kHz mono finite waveform, <=2 seconds; center ISTFT frame/length/clipping checks, no silent repair",
+    "wall_limit_seconds": 180,
+    "cpu_limit_seconds": 120,
+    "max_rss_gib": 4,
+    "network": "isolated/offline",
+    "retries": 0
+  },
+  "new_downloads_authorized": false,
+  "no_repeat_447_tensor_verification": true,
+  "no_gpu_paid_deploy_phase3": true,
+  "current_checkpoint_cache_missing": true,
+  "download_reauthorization_requested": false,
+  "approval_alone_does_not_establish_runtime_eligibility": true,
+  "speech_quality_or_human_acceptance": "NOT ESTABLISHED by synthetic mel diagnostic",
+  "owner_approval_reference": "verification/phase2_decoder_20261202/owner-authorization.json",
+  "actual_forward_calls": 0
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "interruption-resume-verification-v1",
+  "checked_on": "2026-12-01",
+  "remote_head_before_resume": "3fb9cf0a0475ae5c67ec3376a17df71deb7e1c41",
+  "prior_save_succeeded": true,
+  "prior_files_recovered_by_fast_forward": 8,
+  "unfinished_operation_completed": "Decode and independently validate the already-saved safe host evidence archive after local environment returned",
+  "archive_checks": {
+    "archive_sha256": true,
+    "archive_git_blob_sha1": true,
+    "uncompressed_sha256": true,
+    "kernel_log_sha256": true,
+    "raw_host_binding_boot_match": true,
+    "raw_binding_digest_match": true,
+    "actual_two_boundary_pass": true
+  },
+  "archive_check_count": 7,
+  "archive_check_result": "PASS",
+  "new_unit_tests": 0,
+  "prior_unit_suites_repeated": false,
+  "archive": "safe-host-export.json.gz",
+  "archive_sha256": "cd9ad0544001f5809a48c50cbb8ecde027da4cc1a48fcbfb766ac95d55fa0f83",
+  "archive_git_blob_sha1": "1200c3b2784863bc7e7a44abf2f73cd6435d6343",
+  "uncompressed_sha256": "2860fd0f5e4c6438352fb8293ddc131164b2f9fbfb272b1ede5dd385c60ec2fd",
+  "kernel_log_sha256": "3d301e870e8e3d1a823229aa9edec5398c0d0432ca254f3b3f3c2f35c8992b99",
+  "archived_pass_lines": 16,
+  "archived_model_inference": false,
+  "archived_source_reimport": false,
+  "live_cloudshell": {
+    "boot_id": "0aa39261-596a-4fdc-95bd-05af676f7a92",
+    "binding_boot_id": "0aa39261-596a-4fdc-95bd-05af676f7a92",
+    "binding_status": "PASS_RESTORED_CURRENT_BINDING",
+    "completed_receipts_present": true,
+    "trained_payload_present": false,
+    "same_boot_security_rerun": false,
+    "download_or_install_retry": false
+  },
+  "studio_lab": {
+    "observed_url": "https://studiolab.sagemaker.aws/login",
+    "observed_state": "Sign in form; no authenticated project",
+    "new_registration": "Closed to new customers as displayed",
+    "owner_action": "No further login request: owner confirmed no existing account and new registration is closed",
+    "gpu_or_namespace_probe_submitted": false,
+    "owner_existing_account": false,
+    "route_status": "CLOSED_UNAVAILABLE_ACCOUNT"
+  },
+  "indicf5_authorization": "Existing exact source/model-free work retained. Trained payload request remains PENDING; no approval inferred from resume instruction.",
+  "previous_accepted_profiles_preserved": 17,
+  "profiles_total": 18,
+  "new_model_calls": 0,
+  "new_model_downloads": 0,
+  "ltx_integrity_research_repeated": false,
+  "production_changed": false,
+  "phase3_started": false,
+  "remaining_genuine_boundaries": [
+    "Eligible authorized private CUDA host for native Wan",
+    "Exact trained IndicF5 payload/CPU-test approval and normal authenticated download access",
+    "Separate provenance/component rights, trained waveform, technical QC and independent review"
+  ]
+}

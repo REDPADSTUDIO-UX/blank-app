@@ -1,0 +1,8 @@
+{
+  "official_source": "https://security.ubuntu.com/ubuntu/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+  "expected_sha256": "2461f1beee9cb04c8942739fe1a2b37e7b7c2a3d518f0779dc75f9245baa3094",
+  "expected_bytes": 50436,
+  "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "status": "BLOCKED",
+  "error_type": "CalledProcessError"
+}

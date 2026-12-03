@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "base_recovered_checkpoint": "cb4398f5b0d20ab127dddcba4e3b0aa6dd11170c",
+  "github": "Authenticated connector and browser; current feature branch verified",
+  "hugging_face": "Existing rb440 session authenticated; gated IndicF5 access retained; LTX exact artifact still 403",
+  "cloud_shell": "Normal reconnect and persistent-home recovery succeeded; Cloud API credential grant rejected; replacement CPU VM kernel gate PASS",
+  "kaggle": "Authenticated private notebook accessible; draft session stopped; T4x2 setting; quota UI 00:00 / 30 hrs, not a running GPU; original environment pinned 2026-11-03; no failed isolation probe repeated",
+  "colab": "Signed-in account and recent REDPAD notebook list accessible; home page is not a running GPU; no failed isolation probe repeated",
+  "render": "Read-only reconnect succeeded; all three autoDeploy no / trigger off",
+  "github_runners": "Authenticated settings: There are no runners configured",
+  "paid_services_started": false,
+  "gpu_activated": false,
+  "namespace_security_weakened": false
+}

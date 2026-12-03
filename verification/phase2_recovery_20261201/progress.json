@@ -1,0 +1,165 @@
+{
+  "schema": "phase2-resume-v1",
+  "review_date": "2026-12-01",
+  "source_checkpoint": "cb4398f5b0d20ab127dddcba4e3b0aa6dd11170c",
+  "phase": 2,
+  "full_phase2": "BLOCKED",
+  "phase3_started": false,
+  "gpu_purchase_approved": false,
+  "model_free_startup_secure_binding_pass": 17,
+  "profiles_total": 18,
+  "accepted_16_preserved": true,
+  "indicf5": {
+    "model_free_candidate": "PASS",
+    "new_current_host_binding": "PASS",
+    "full_trained_runtime": "BLOCKED",
+    "production_activation": false,
+    "payload_downloaded": false,
+    "required_artifact": "ai4bharat/IndicF5@fb652a96e508091045890dae5bb99fe511facbcf/model.safetensors",
+    "required_artifact_bytes": 1402789408,
+    "sha256_from_authorized_pointer_metadata": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "remaining": [
+      "Appropriate trained checkpoint payload/rights authorization",
+      "Actual payload digest and strict learned tensor loading",
+      "Real trained decoder waveform/sample-rate validation",
+      "GPU/inference and listening acceptance where mandatory"
+    ],
+    "official_commercial_intent_evidence": "verification/phase2_rights_followup_20261201/indicf5_publisher_statement_and_runtime_gates.md",
+    "trained_payload_download_authorization": "PENDING; no authorization inferred from source-only or autonomous continuation request"
+  },
+  "native_wan": {
+    "status": "BLOCKED",
+    "eligible_authorized_cuda_host_found": false,
+    "github_self_hosted_runners_configured": 0,
+    "cloudshell_has_gpu": false,
+    "unchanged_kaggle_colab_failures_repeated": false
+  },
+  "ltx": {
+    "status": "PUBLISHER METADATA VERIFIED",
+    "repository_access": "VERIFIED",
+    "authoritative_sha256": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+    "revision": "49b093a39c19169a8a81721dcc541e07e945232f",
+    "path": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+    "bytes": 995778752,
+    "installation_gate": "CLOSED_PENDING_COMPLETE_BUNDLE_AND_EXPLICIT_COMPONENT_APPROVAL",
+    "payload_downloaded": false,
+    "payload_verified": false,
+    "agreement_accepted_by_agent": false,
+    "owner_confirmed_access": true,
+    "evidence": "verification/phase2_blocker_resolution_20261201/ltx-authoritative-integrity.json"
+  },
+  "current_host": {
+    "boot_id": "0aa39261-596a-4fdc-95bd-05af676f7a92",
+    "namespace_filesystem_network_lifecycle": "PASS",
+    "reason_for_revalidation": "Actual Cloud Shell connection loss and replacement VM; boot changed and /usr/bin/bwrap missing",
+    "runtime_files_verified": 29964,
+    "distributions_verified": 79,
+    "host_abi_files_verified": 14,
+    "gated_source_files_verified": 9,
+    "model_source_reimported": false,
+    "evidence": "verification/phase2_continuation_20261201_0aa39261/new-host-summary.json",
+    "source_digest": "b164ef5072c53e6053443332930f574d833470dd436d42c16a2c4d27e77448d2"
+  },
+  "new_model_calls": 0,
+  "six_new_unit_test_results": "Recovered prior PASS; not rerun",
+  "private_task_root": "~/redpad-phase2-private-20261122",
+  "active_recovery_receipt": "host-recovery-20261201-0aa39261/current-binding.json",
+  "completed_model_free_receipt": "f5-candidate/acceptance/completed.json",
+  "completed_model_free_manifest": "f5-candidate/runtime-manifest.json",
+  "next_actions_no_repeat": [
+    "Verify remote feature HEAD and this latest continuation; preserve all 17 accepted profiles.",
+    "Reuse host-recovery-20261201-0aa39261 host-check and current-binding for this exact boot; do not rerun if unchanged.",
+    "Do not repeat completed IndicF5 source startup, dependencies, six tests, nine LTX tests or eleven earlier consistency checks.",
+    "LTX publisher metadata is resolved; do not reread pointer or download weights automatically.",
+    "Await explicit exact trained IndicF5 payload/CPU compatibility authorization; evaluate complete provenance/component rights independently before commercial or generative activation.",
+    "Native Wan remains blocked until an eligible authorized secure CUDA host exists.",
+    "Owner confirmed no SageMaker Studio Lab account. Do not request its login again or attempt new registration; keep native Wan host gate closed until another genuinely authorized eligible CUDA host exists."
+  ],
+  "main_render_production_unchanged": true,
+  "deadline_20261130": "Full mandatory acceptance not achieved; no retroactive completion claim",
+  "ltx_previous_checkpoint_observation": {
+    "status": "BLOCKED",
+    "exact_artifact_http_status_after_owner_access_confirmation": 403,
+    "root_page_still_shows": "Agree and Access",
+    "authoritative_sha256": null,
+    "installation_gate": "CLOSED",
+    "owner_says_access_already_granted": true,
+    "new_license_or_contact_sharing_accepted_by_agent": false,
+    "remaining": "Resolve exact-repository access in the connected HF account or receive publisher-authenticated digest; metadata-only read thereafter, no weights"
+  },
+  "latest_continuation": {
+    "source_checkpoint": "af812f098933be6c33616a4cf0c3ecca8d28f753",
+    "evidence_root": "verification/phase2_continuation_20261201_0aa39261",
+    "completed_operation": "Recovered actual replacement private CPU host and revalidated retained source/runtime binding; no model source startup repeated",
+    "new_unit_tests": 0,
+    "new_model_calls": 0,
+    "model_free_acceptance_unchanged": "17/18",
+    "phase3_started": false,
+    "local_execution_environment": "Became unavailable after safe host evidence export; preservation continued using GitHub connector",
+    "pending_owner_answers": [
+      "Existing Amazon SageMaker Studio Lab account/login availability",
+      "Explicit exact IndicF5 payload download and isolated CPU tensor-only compatibility authorization"
+    ]
+  },
+  "previous_hosts": [
+    {
+      "boot_id": "dffed6d4-599a-433b-97dd-77f3bc9fefe7",
+      "namespace_filesystem_network_lifecycle": "PASS",
+      "reason_for_revalidation": "Replacement Cloud Shell VM; bwrap missing and restored from official Ubuntu packages",
+      "runtime_files_verified": 29964,
+      "distributions_verified": 79,
+      "host_abi_files_verified": 14,
+      "gated_source_files_verified": 9,
+      "model_source_reimported": false
+    }
+  ],
+  "previous_continuations": [
+    {
+      "source_checkpoint": "b831d78deba9caa6f36d1907d41e72763ef85b07",
+      "evidence_root": "verification/phase2_blocker_resolution_20261201",
+      "focused_cpu_tests_passed": 9,
+      "new_model_calls": 0,
+      "model_free_acceptance_unchanged": "17/18",
+      "new_phase_started": false,
+      "runtime_receipt_policy": "Historical source-bound receipts preserved; any changed Studio source must receive normal exact source_digest binding validation before a future launch. No old approval relabeled for new source."
+    }
+  ],
+  "latest_interruption_resume": {
+    "source_checkpoint": "3fb9cf0a0475ae5c67ec3376a17df71deb7e1c41",
+    "prior_save_succeeded": true,
+    "evidence": "verification/phase2_continuation_20261201_0aa39261/interruption-resume-verification.json",
+    "safe_archive_decoded_and_verified": true,
+    "archive_integrity_checks": 7,
+    "model_or_kernel_tests_resubmitted": false,
+    "same_boot": true,
+    "local_execution_environment": "Recovered and feature branch fast-forwarded; previous safe compressed evidence decoded successfully",
+    "model_free_pass_preserved": "17/18",
+    "new_model_calls": 0,
+    "new_model_weight_downloads": 0,
+    "phase3_started": false,
+    "studio_lab_owner_existing_account": false,
+    "studio_lab_route_status": "BLOCKED no existing account; new registration closed",
+    "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
+  },
+  "latest_verified_continuation": {
+    "base_commit": "0056f658cd24f08d6a96294a26c4e274308fc486",
+    "progress": "verification/phase2_research_completion_20261203/progress.json",
+    "report": "PHASE2_RESEARCH_COMPLETION_RESULTS_BN.md",
+    "model_free_acceptance": "17/18 preserved",
+    "tts_research_authorization": "Conditionally approved; scoped research rights eligible, actual CUDA/reference/resource gates blocked. TTS0/1, old decoder1/1 consumed.",
+    "research_vs_commercial": "Separate; missing commercial clearance alone does not block this scoped research assessment.",
+    "phase3_started": false
+  },
+  "verified_continuation_history": [
+    {
+      "base_commit": "c6956e31e2bbec2a729375263bd7d7e0591ea375",
+      "evidence_root": "verification/phase2_completion_20261203",
+      "progress": "verification/phase2_completion_20261203/progress.json",
+      "report": "PHASE2_COMPLETE_EXECUTION_RESULTS_BN.md",
+      "resume_policy": "Follow this current pointer rather than obsolete historical December 1 permission/host/root fields; preserve those original evidence records. The containing feature commit is the new save checkpoint.",
+      "model_free_acceptance": "17/18 preserved",
+      "tts_authorization": "One separate job conditionally approved; no reservation or execution yet. Old decoder 1/1 consumed.",
+      "phase3_started": false
+    }
+  ]
+}
