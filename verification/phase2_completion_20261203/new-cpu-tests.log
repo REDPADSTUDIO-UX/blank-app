@@ -1,0 +1,11 @@
+Command: python -m unittest tests.test_phase2_f5_tts_scope -v
+Transcribed test outcomes from actual execution; no rerun.
+test_concurrent_requests_cannot_double_reserve ... ok
+test_every_real_gate_is_required_not_truthy ... ok
+test_interrupted_reservation_cannot_be_resubmitted_or_reset_by_status ... ok
+test_nonprivate_directory_and_existing_symlink_rejected ... ok
+test_old_decoder_or_scope_expansion_cannot_authorize_tts ... ok
+test_prior_diagnostic_is_not_read_or_written ... ok
+test_proposal_changes_are_rejected_before_reservation ... ok
+Ran 7 tests in 0.008s
+OK

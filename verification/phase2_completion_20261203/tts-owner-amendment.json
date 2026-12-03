@@ -1,0 +1,21 @@
+{
+  "id": "indicf5-bn-tts-20261203-owner-v1",
+  "approved": true,
+  "proposal_sha256": "2254a22f4f37e85a8480f6294a1dca635d535a3f586fe1d84cbcd32be804d0ae",
+  "job_ceiling": 1,
+  "automatic_retries": 0,
+  "research_only": true,
+  "production_authority": false,
+  "old_decoder_budget_replenished": false,
+  "scope_source": "Owner supplied Pasted text(20261203-073511).txt, sections 4 and A3",
+  "conditional_not_launch_approval": true,
+  "proposal": "verification/phase2_final_tts_20261203/bounded-bengali-tts-proposal.json",
+  "gates_required": [
+    "Full EMA + Vocos rights appropriate to this TTS scope",
+    "Actual compatible secure native CUDA route",
+    "Task/actor/audio/transcript-bound consent",
+    "One exact prepared chunk, <=8s, original settings",
+    "Private durable reservation prior to launch"
+  ],
+  "canonical_private_directory": "/home/rbpritam04/redpad-phase2-private-20261122/f5-bengali-tts-one-job-20261203"
+}

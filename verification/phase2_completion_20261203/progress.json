@@ -1,0 +1,45 @@
+{
+  "base_commit": "c6956e31e2bbec2a729375263bd7d7e0591ea375",
+  "phase": 2,
+  "full_phase2": "BLOCKED_EXTERNAL_HOST_RIGHTS_REFERENCE_AND_OUTPUT_ACCEPTANCE",
+  "model_free_pass": 17,
+  "model_free_total": 18,
+  "accepted_profiles_retested": false,
+  "new_distinct_cpu_tests": 7,
+  "new_cpu_pass": 7,
+  "new_host_probe": {
+    "provider": "HF private Free ZeroGPU",
+    "actual_cpu_namespace_preflight": "FAIL exit1 Operation not permitted",
+    "gpu_requested": false,
+    "final_state": "PAUSED"
+  },
+  "new_model_calls": 0,
+  "new_checkpoint_downloads": 0,
+  "new_checkpoint_hashes": 0,
+  "old_decoder_forward_budget": {
+    "consumed": 1,
+    "ceiling": 1,
+    "remaining": 0
+  },
+  "new_bengali_tts_job_budget": {
+    "reserved": 0,
+    "submitted": 0,
+    "ceiling": 1,
+    "remaining": 1
+  },
+  "new_tts_owner_authorization": "CONDITIONALLY_APPROVED_NOT_LAUNCH_ELIGIBLE",
+  "full_ema_trained_load": "NOT_TESTED",
+  "reference_consent": "OWNER_CONFIRMED_NOT_SUBMITTED",
+  "publisher_followup": "POSTED_ONCE_EXISTING_48",
+  "publisher_followup_url": "https://huggingface.co/ai4bharat/IndicF5/discussions/48#6b1121f1b884cd8b0292318f",
+  "commercial_production_cleared": false,
+  "LTX_auxiliary_integrity": "VERIFIED_PREVIOUS_RECEIPT_NOT_RERUN",
+  "production_activation": "CLOSED",
+  "human_acceptance": "PENDING",
+  "worker_code_and_dashboard_changed": false,
+  "production_runtime_approval_db_modified": false,
+  "main_render_production_unchanged": true,
+  "phase3_started": false,
+  "canonical_tts_private_directory": "~/redpad-phase2-private-20261122/f5-bengali-tts-one-job-20261203",
+  "next_action": "Recover this evidence, do not resubmit failed unchanged host test or consumed decoder. Continue only genuinely missing gates after authoritative publisher evidence, scoped actual reference consent, and eligible private CUDA host are available."
+}

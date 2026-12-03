@@ -140,5 +140,15 @@
     "studio_lab_owner_existing_account": false,
     "studio_lab_route_status": "BLOCKED no existing account; new registration closed",
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
+  },
+  "latest_verified_continuation": {
+    "base_commit": "c6956e31e2bbec2a729375263bd7d7e0591ea375",
+    "evidence_root": "verification/phase2_completion_20261203",
+    "progress": "verification/phase2_completion_20261203/progress.json",
+    "report": "PHASE2_COMPLETE_EXECUTION_RESULTS_BN.md",
+    "resume_policy": "Follow this current pointer rather than obsolete historical December 1 permission/host/root fields; preserve those original evidence records. The containing feature commit is the new save checkpoint.",
+    "model_free_acceptance": "17/18 preserved",
+    "tts_authorization": "One separate job conditionally approved; no reservation or execution yet. Old decoder 1/1 consumed.",
+    "phase3_started": false
   }
 }

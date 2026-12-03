@@ -1,0 +1,20 @@
+{
+  "command": "python -m unittest tests.test_phase2_f5_tts_scope -v",
+  "exit_code": 0,
+  "distinct_tests": 7,
+  "passed": 7,
+  "failed": 0,
+  "skipped": 0,
+  "reported_duration_seconds": 0.008,
+  "tests": [
+    "tests.test_phase2_f5_tts_scope.NewTTSJobScopeTests.test_concurrent_requests_cannot_double_reserve",
+    "tests.test_phase2_f5_tts_scope.NewTTSJobScopeTests.test_every_real_gate_is_required_not_truthy",
+    "tests.test_phase2_f5_tts_scope.NewTTSJobScopeTests.test_interrupted_reservation_cannot_be_resubmitted_or_reset_by_status",
+    "tests.test_phase2_f5_tts_scope.NewTTSJobScopeTests.test_nonprivate_directory_and_existing_symlink_rejected",
+    "tests.test_phase2_f5_tts_scope.NewTTSJobScopeTests.test_old_decoder_or_scope_expansion_cannot_authorize_tts",
+    "tests.test_phase2_f5_tts_scope.NewTTSJobScopeTests.test_prior_diagnostic_is_not_read_or_written",
+    "tests.test_phase2_f5_tts_scope.NewTTSJobScopeTests.test_proposal_changes_are_rejected_before_reservation"
+  ],
+  "fixture_scope": "Authored metadata only; no model, weights, generated speech, GPU, or sandbox PASS inferred",
+  "old_accepted_tests_repeated": false
+}
