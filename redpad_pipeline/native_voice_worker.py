@@ -205,17 +205,26 @@ def run(job):
         from vocos.feature_extractors import MelSpectrogramFeatures
         from vocos.models import VocosBackbone
         from vocos.heads import ISTFTHead
+        from .voice_native_contracts import f5_vocab,inspect_f5_reference,prepare_f5_text
+        cfm,dit,utils=f5_modules(source)
+        vocab,_=f5_vocab(source/'checkpoints/vocab.txt')
+        reference_info=inspect_f5_reference(job['references']['reference'])
+        trace=prepare_f5_text(vocab,r['text'],r['reference_transcript'],tokenize=utils.convert_char_to_pinyin,
+                             chunk_text=utils.chunk_text,reference_samples=reference_info['samples'])
+        (Path(job['output_dir'])/'text-preparation.json').write_text(json.dumps(trace,ensure_ascii=False,indent=2)+'\n')
         # Fixed classes/arguments from charactr pinned config; never dynamic YAML classes.
         vocoder=Vocos(feature_extractor=MelSpectrogramFeatures(sample_rate=24000,n_fft=1024,hop_length=256,n_mels=100,padding='center'),backbone=VocosBackbone(input_channels=100,dim=512,intermediate_dim=1536,num_layers=8),head=ISTFTHead(dim=512,n_fft=1024,hop_length=256,padding='center'))
-        cfm,dit,utils=f5_modules(source);model=build_selected_f5(torch,cfm,dit,vocoder,root,load_file)
-        # No ASR, trimming, silence removal or loudness rewrite of the supplied reference.
-        # Original transcript is hashed verbatim; upstream punctuation adaptation is recorded.
-        ref_text=r['reference_transcript']
-        if not ref_text.endswith(('. ','。')):ref_text+=' ' if ref_text.endswith('.') else '. '
+        model=build_selected_f5(torch,cfm,dit,vocoder,root,load_file)
+        # The original reference file stays intact. Publisher RMS/crossfade and
+        # token/punctuation adaptations are disclosed in the preparation trace.
+        ref_text=trace['reference_for_infer_process']
         audio,rate,_=utils.infer_process(job['references']['reference'],ref_text,text,model.ema_model,model.vocoder,mel_spec_type='vocos',speed=1.0,nfe_step=32,cfg_strength=2.0,sway_sampling_coef=-1.0,device='cuda',show_info=lambda *a:None)
         if rate!=24000:raise AgentError('Selected IndicF5 sample rate differs.')
     audio=np.asarray(audio)
     if audio.dtype.kind!='f' or audio.ndim!=1 or not 2400<=audio.size<=720000 or not np.isfinite(audio).all() or np.max(np.abs(audio))>1.0:raise AgentError('Invalid/nonfinite/out-of-range bounded voice output; no silent normalization.')
     np.save(str(Path(job['output_dir'])/'raw_audio.npy'),audio,allow_pickle=False)  # Preserve native dtype/values before PCM conversion.
     sf.write(str(target),audio,24000,subtype='PCM_16');validate_wav(target,24000)
+    if pid=='indicf5':
+        from .voice_native_contracts import pcm_voice_metrics
+        (Path(job['output_dir'])/'audio-qc.json').write_text(json.dumps(pcm_voice_metrics(target),indent=2)+'\n')
     return str(target)

@@ -3,7 +3,7 @@
 The gated source was read, not executed. Public-engine and selected-checkpoint
 recipes remain separate. Source access grants neither weights nor runtime rights.
 """
-import hashlib,json,os,unicodedata,wave
+import hashlib,json,os,unicodedata,wave,math,array,sys
 from pathlib import Path
 from .agents import AgentError
 
@@ -66,6 +66,7 @@ def f5_vocab(path):
     if not p.is_file() or p.is_symlink() or not 1<=p.stat().st_size<=128*1024:raise AgentError('Exact bounded local IndicF5 vocabulary required.')
     with p.open(encoding='utf-8',newline='') as f:lines=f.readlines()
     if any(not line.endswith('\n') for line in lines):raise AgentError('Unsupported vocabulary line endings.')
+    if len({line[:-1] for line in lines})!=len(lines):raise AgentError('Duplicate IndicF5 vocabulary tokens would change checkpoint indices.')
     vocab={line[:-1]:i for i,line in enumerate(lines)}
     if vocab.get(' ')!=0 or not all(c in vocab for c in 'বাংলা'):raise AgentError('Wrong IndicF5 character vocabulary.')
     return vocab,len(vocab)
@@ -84,7 +85,85 @@ def inspect_f5_reference(path):
             if len(raw)!=w.getnframes()*2:raise AgentError('Truncated IndicF5 reference.')
         if not any(raw):raise AgentError('Zero-energy IndicF5 reference rejected before RMS division or model imports.')
     except (wave.Error,EOFError,OSError):raise AgentError('Invalid IndicF5 reference WAV.') from None
-    return {'header_signal_checked':True,'listening_reviewed':False,'speaker_verified':False}
+    return {'header_signal_checked':True,'listening_reviewed':False,'speaker_verified':False,
+            'sample_rate':24000,'samples':len(raw)//2}
+
+
+def prepare_f5_text(vocab,text,reference_transcript,*,tokenize,chunk_text,reference_samples):
+    """Trace exact reviewed publisher tokenization before any trained state load.
+
+    Callbacks must come from the pinned, isolated utils module. No new Bangla
+    phonemizer, inferred pronunciations, ASR, unknown->space fallback or model.
+    Original transcript hash remains the consent identity.
+    """
+    for value in (text,reference_transcript):
+        if not isinstance(value,str) or not value.strip() or len(value)>5000:
+            raise AgentError('Bounded nonempty IndicF5 text and original transcript required.')
+        if any(c in value for c in ('<|','|>')):raise AgentError('Model-control syntax is not spoken text.')
+    if type(reference_samples) is not int or not 2400<=reference_samples<=360000:
+        raise AgentError('Exact checked 24 kHz reference sample count required.')
+    normalized=unicodedata.normalize('NFC',text)
+    ref=reference_transcript
+    if not ref.endswith(('. ','。')):ref+=' ' if ref.endswith('.') else '. '
+    # Match selected infer_batch_process's additional ASCII-final separator.
+    batch_ref=ref+' ' if len(ref[-1].encode('utf-8'))==1 else ref
+    duration=reference_samples/24000
+    maximum=int(len(ref.encode('utf-8'))/duration*(25-duration))
+    if maximum<1:raise AgentError('Reference cannot support a bounded publisher text batch.')
+    chunks=chunk_text(normalized,max_chars=maximum)
+    if not isinstance(chunks,list) or not 1<=len(chunks)<=256 or any(not isinstance(s,str) or not s for s in chunks):
+        raise AgentError('Pinned text batch contract failed.')
+    sha=lambda s:hashlib.sha256(s.encode('utf-8')).hexdigest()
+    batches=[];total=0
+    for index,chunk in enumerate(chunks):
+        converted=tokenize([batch_ref+chunk])
+        if not isinstance(converted,list) or len(converted)!=1 or not isinstance(converted[0],list):
+            raise AgentError('Pinned token processor returned unsupported shape.')
+        tokens=converted[0];total+=len(tokens)
+        if not tokens or total>20000 or any(not isinstance(s,str) or not s for s in tokens):
+            raise AgentError('Invalid or unbounded IndicF5 token sequence.')
+        missing=sorted({s for s in tokens if s not in vocab})
+        if missing:
+            codepoints=sorted({'U+%04X'%ord(c) for s in missing for c in s})
+            raise AgentError('Unsupported IndicF5 token; refusing unknown-to-space fallback: '+','.join(codepoints[:16]))
+        ids=[vocab[s] for s in tokens]
+        if any(type(i) is not int or not 0<=i<len(vocab) for i in ids):raise AgentError('Invalid checkpoint token index.')
+        batches.append({'index':index,'target_chunk_sha256':sha(chunk),'model_input_sha256':sha(batch_ref+chunk),
+                        'processed_tokens_sha256':sha(json.dumps(tokens,ensure_ascii=False,separators=(',',':'))),
+                        'token_ids':ids,'token_count':len(ids)})
+    return {'text':normalized,'reference_for_infer_process':ref,'original_target_sha256':sha(text),
+            'normalized_target_sha256':sha(normalized),'consent_transcript_sha256':sha(reference_transcript),
+            'adapted_reference_sha256':sha(ref),'batch_reference_sha256':sha(batch_ref),
+            'normalization':'NFC target; original consent transcript retained; explicit punctuation/ASCII separator trace',
+            'token_processing':'Exact publisher convert_char_to_pinyin; not a Bengali phonemizer',
+            'publisher_max_chars':maximum,'batches':batches,'unknown_token_fallback_used':False,
+            'publisher_signal_processing':{'target_rms':0.1,'reference_scaled_in_memory_if_below_target':True,
+              'output_scaled_back_for_quiet_reference':True,'original_reference_file_mutated':False,
+              'cross_fade_seconds':0.15,'speed':1.0,'nfe_steps':32,'mel':dict(F5_MEL)},
+            'pronunciation_or_artistic_quality_verified':False}
+
+
+def pcm_voice_metrics(path):
+    """Bounded PCM output measurements, never listening/identity approval."""
+    p=Path(path)
+    if p.is_symlink() or not p.is_file():raise AgentError('Regular local audio output required.')
+    try:
+        with wave.open(str(p),'rb') as stream:
+            frames=stream.getnframes()
+            if (stream.getframerate(),stream.getnchannels(),stream.getsampwidth(),stream.getcomptype())!=(24000,1,2,'NONE') or not 2400<=frames<=720000:
+                raise AgentError('Bounded mono 24 kHz PCM16 output required.')
+            raw=stream.readframes(frames)
+            if len(raw)!=frames*2:raise AgentError('Truncated voice QC input.')
+    except (wave.Error,EOFError,OSError):raise AgentError('Invalid voice QC WAV.') from None
+    values=array.array('h',raw)
+    if sys.byteorder!='little':values.byteswap()
+    peak=max(abs(x) for x in values)/32768
+    rms=math.sqrt(sum(x*x for x in values)/frames)/32768
+    return {'sample_rate':24000,'channels':1,'samples':frames,'duration_seconds':frames/24000,
+      'peak_absolute':peak,'rms':rms,'rms_dbfs':20*math.log10(rms) if rms else None,
+      'dc_offset':sum(values)/frames/32768,'near_zero_fraction':sum(abs(x)<=32 for x in values)/frames,
+      'samples_at_pcm_rail':sum(abs(x)>=32767 for x in values),'wav_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),
+      'listening_reviewed':False,'speaker_verified':False,'artistic_accepted':False,'audio_rewritten':False}
 
 def require_voice_job(job):
     """Future execution authority is independent of source review and engineering."""
