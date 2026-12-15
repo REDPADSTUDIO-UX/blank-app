@@ -142,11 +142,11 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "163296f40ac9bb77056765d61c791a54c64f1fa6",
-    "progress": "verification/phase2_owner_voice_20261203/progress.json",
-    "report": "PHASE2_OWNER_REFERENCE_RECOVERY_RESULTS_BN.md",
-    "model_free_acceptance": "17/18 preserved",
-    "tts_research_authorization": "0/1; current original reference archived as cut/uncertain, historical consent binding stale; compliant CUDA and exact current-source binding still required",
+    "base_commit": "16bc816180874cfde4ef5705ed64cd44f22ba514",
+    "progress": "verification/phase2_final_completion_20261215/progress.json",
+    "report": "PHASE2_AUTONOMOUS_COMPLETION_RESULTS_BN.md",
+    "model_free_acceptance": "17/18 preserved; Native Wan secure CUDA blocked",
+    "tts_research_authorization": "0/1; retained checkpoint and original AAC recovered, complete4–6s reference/consent and compatible secure CUDA/resource gates pending",
     "phase3_started": false
   },
   "verified_continuation_history": [
@@ -167,6 +167,14 @@
       "model_free_acceptance": "17/18 preserved",
       "tts_research_authorization": "Conditionally approved; scoped research rights eligible, actual CUDA/reference/resource gates blocked. TTS0/1, old decoder1/1 consumed.",
       "research_vs_commercial": "Separate; missing commercial clearance alone does not block this scoped research assessment.",
+      "phase3_started": false
+    },
+    {
+      "base_commit": "163296f40ac9bb77056765d61c791a54c64f1fa6",
+      "progress": "verification/phase2_owner_voice_20261203/progress.json",
+      "report": "PHASE2_OWNER_REFERENCE_RECOVERY_RESULTS_BN.md",
+      "model_free_acceptance": "17/18 preserved",
+      "tts_research_authorization": "0/1; current original reference archived as cut/uncertain, historical consent binding stale; compliant CUDA and exact current-source binding still required",
       "phase3_started": false
     }
   ]

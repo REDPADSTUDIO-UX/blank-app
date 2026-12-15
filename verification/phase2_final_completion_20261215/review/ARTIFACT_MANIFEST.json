@@ -1,0 +1,472 @@
+{
+  "base_commit": "16bc816180874cfde4ef5705ed64cd44f22ba514",
+  "scope": "Only real historical fictional text outputs; no new generation, weights, private recording, credentials or simulated media",
+  "new_model_calls": 0,
+  "artifacts": [
+    {
+      "id": "story-foundation-v2",
+      "agents": [
+        "story"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/story_recovery10_20261120/foundation_v2_actual.json",
+      "source_json_field": "sections.foundation.raw_content",
+      "source_sha256": "fcf0b2198e3d09d6ff37b450bda1df470038ce4613c4e35d51f51a895a5d0aad",
+      "raw_sha256": "a69692f0183fd82623bec718176898e7c85f04529b0bc0fc586de17c09776612",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/story-foundation-v2.txt",
+      "package_sha256": "a69692f0183fd82623bec718176898e7c85f04529b0bc0fc586de17c09776612",
+      "bytes": 4319,
+      "technical_status": "Historical schema/handoff PASS, artistic acceptance PENDING",
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/story-foundation-v2.json",
+      "request_sha256": "a8389d69b9ff83eafac593e8c28bc5ef2da0c39d22b37f572b63b311c80794c7"
+    },
+    {
+      "id": "story-act1-v3",
+      "agents": [
+        "story"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/story_budget11_20261121/act_1_v3.raw.txt",
+      "source_sha256": "a3986dbcb4e6a73c0e96c9e558e13d0af706e1418e55d01be290f33ed622d8be",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/story-act1-v3.txt",
+      "package_sha256": "a3986dbcb4e6a73c0e96c9e558e13d0af706e1418e55d01be290f33ed622d8be",
+      "bytes": 3420,
+      "technical_status": "Historical schema/handoff PASS; no creative acceptance",
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/story-act1-v3.json",
+      "request_sha256": "265ad2fcb8de139ac6f88521523e0cc64131982b83d88ce4482f55363c4ee332"
+    },
+    {
+      "id": "story-act2-failed",
+      "agents": [
+        "story"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/story_budget11_20261121/act_2_v3.raw.txt",
+      "source_sha256": "02ab4077f2814e70ca491380a1cb60cef286c1477f9d77f97b025e1bd41890fc",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/story-act2-failed.txt",
+      "package_sha256": "02ab4077f2814e70ca491380a1cb60cef286c1477f9d77f97b025e1bd41890fc",
+      "bytes": 3636,
+      "technical_status": "Historical schema PASS; handoff FAIL with seven findings; Act3/reflection absent",
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/story-act2-failed.json",
+      "request_sha256": "dce70573c792b667b044730d9b3b94c18c01a892ba089015d45b26dbc5ca7ff3"
+    },
+    {
+      "id": "historical-qwen-natural_dialogue",
+      "agents": [
+        "script"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/approved_gpu_writing/qwen_natural_dialogue_raw.txt",
+      "source_sha256": "10a19b7131973150b9e3b33a90d725c1beb1975b7bf4620c018fa282d0e4756a",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-qwen-natural_dialogue.txt",
+      "package_sha256": "10a19b7131973150b9e3b33a90d725c1beb1975b7bf4620c018fa282d0e4756a",
+      "bytes": 1992,
+      "technical_status": {
+        "historical_validation": {
+          "json_valid": true,
+          "technical_pass": false,
+          "generation_complete": true,
+          "quote_findings": [],
+          "artistic_scores": null,
+          "human_review": "pending",
+          "professional_accepted": false,
+          "contract_fields_valid": true,
+          "contract_field_types_valid": false
+        },
+        "wall_seconds": 23.961653384001693,
+        "finish_reason": "stop"
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-qwen-natural_dialogue.json",
+      "request_sha256": "e164597e759540c12b2175bb96bd291a8157b33a4a39afcd2d4cb0a3f1c514e5"
+    },
+    {
+      "id": "historical-qwen-targeted_rewrite",
+      "agents": [
+        "script",
+        "director"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/approved_gpu_writing/qwen_targeted_rewrite_raw.txt",
+      "source_sha256": "7c9849600300edfee415edee5accceb6d21ce1ed5f2e8d9d51035f3231749809",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-qwen-targeted_rewrite.txt",
+      "package_sha256": "7c9849600300edfee415edee5accceb6d21ce1ed5f2e8d9d51035f3231749809",
+      "bytes": 137,
+      "technical_status": {
+        "historical_validation": {
+          "json_valid": true,
+          "technical_pass": true,
+          "generation_complete": true,
+          "quote_findings": [],
+          "artistic_scores": null,
+          "human_review": "pending",
+          "professional_accepted": false,
+          "contract_fields_valid": true,
+          "contract_field_types_valid": true
+        },
+        "wall_seconds": 1.8719788269991113,
+        "finish_reason": "stop"
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-qwen-targeted_rewrite.json",
+      "request_sha256": "ea0ba86a4cdb1867617e64c8d1d0c3642f5e76c7edfb654a1cf7d7115967e09d"
+    },
+    {
+      "id": "historical-qwen-causal_outline",
+      "agents": [
+        "story"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/approved_gpu_writing/qwen_causal_outline_raw.txt",
+      "source_sha256": "e8192f3ec0fc587534e4702ade04e613f02ef3af099e0e6de6c54107b52a80c3",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-qwen-causal_outline.txt",
+      "package_sha256": "e8192f3ec0fc587534e4702ade04e613f02ef3af099e0e6de6c54107b52a80c3",
+      "bytes": 5790,
+      "technical_status": {
+        "historical_validation": {
+          "json_valid": true,
+          "technical_pass": true,
+          "generation_complete": true,
+          "quote_findings": [],
+          "artistic_scores": null,
+          "human_review": "pending",
+          "professional_accepted": false,
+          "contract_fields_valid": true,
+          "contract_field_types_valid": true
+        },
+        "wall_seconds": 48.42440850699859,
+        "finish_reason": "stop"
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-qwen-causal_outline.json",
+      "request_sha256": "efe1f26d43022c8a3c2547c156fcfe1728b8bb139855a0402a7ac3a739579fc7"
+    },
+    {
+      "id": "historical-qwen-clean_abstention",
+      "agents": [
+        "qc",
+        "director"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/approved_gpu_writing/qwen_clean_abstention_raw.txt",
+      "source_sha256": "d4c6163938803ee2dc0932cdef5f40ba86481f7795cb65570ad5efff30fe658a",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-qwen-clean_abstention.txt",
+      "package_sha256": "d4c6163938803ee2dc0932cdef5f40ba86481f7795cb65570ad5efff30fe658a",
+      "bytes": 507,
+      "technical_status": {
+        "historical_validation": {
+          "json_valid": true,
+          "technical_pass": false,
+          "generation_complete": true,
+          "quote_findings": [
+            {
+              "code": "prop_state",
+              "quote": "ব্যাগ চেয়ারের পাশেই থাকে।",
+              "observation": "সালমা ব্যাগটি চেয়ারের পাশে রাখার পর দৃশ্যের শুরুতে ব্যাগটি সেই অবস্থাতেই দেখানো হয়েছে, যা অব্যবস্থাপনার মতো একটি continuity defect।",
+              "category": "contract",
+              "decision": "revise"
+            }
+          ],
+          "artistic_scores": null,
+          "human_review": "pending",
+          "professional_accepted": false,
+          "contract_fields_valid": true,
+          "contract_field_types_valid": true,
+          "critic_control_pass": false,
+          "true_positive_defects": 0,
+          "false_positive_findings": 1,
+          "missed_expected_defects": 0,
+          "unsupported_quotes": 0
+        },
+        "wall_seconds": 4.691967913000553,
+        "finish_reason": "stop"
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-qwen-clean_abstention.json",
+      "request_sha256": "85b3e9b53cf24ffc5cc1b51f4ac75463d944739ebe8a066ea2b24f461e366c42"
+    },
+    {
+      "id": "historical-qwen-director_criticism",
+      "agents": [
+        "qc",
+        "director"
+      ],
+      "model": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+        "artifact": "Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "precision": "GGUF Q4_K_M",
+        "scope": "Historical research; NOT selected 27B/NF4 runtime verification"
+      },
+      "source_path": "verification/approved_gpu_writing/qwen_director_criticism_raw.txt",
+      "source_sha256": "d82b7c817e8aaeb4940a516b613aac6f10548832df13c5b50022d767008c45a1",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-qwen-director_criticism.txt",
+      "package_sha256": "d82b7c817e8aaeb4940a516b613aac6f10548832df13c5b50022d767008c45a1",
+      "bytes": 1153,
+      "technical_status": {
+        "historical_validation": {
+          "json_valid": true,
+          "technical_pass": true,
+          "generation_complete": true,
+          "quote_findings": [
+            {
+              "code": "prop_state",
+              "quote": "সালমা একমাত্র নীল ব্যাগটি তালাবদ্ধ আলমারিতে রেখে চাবি নিজের পকেটে নেন। কেউ আলমারি খোলে না। পরের action: রুবা একই নীল ব্যাগ হাতে করে ব্যাগের সনদ পড়ে আদনানকে দেখায়।",
+              "observation": "প্রথম দৃশ্যে সালমা ব্যাগটি তালাবদ্ধ আলমারিতে রেখে চাবি নিজের পকেটে নিয়েছেন এবং কেউ আলমারি খোলে না। দ্বিতীয় দৃশ্যে রুবা একই নীল ব্যাগ হাতে করে ব্যাগের সনদ দেখায়, যা আগে তালাবদ্ধ ছিল এবং কোনো চাবি ব্যবহার না করে আলমারি থেকে বের হয়নি।",
+              "category": "contract",
+              "decision": "revise"
+            }
+          ],
+          "artistic_scores": null,
+          "human_review": "pending",
+          "professional_accepted": false,
+          "contract_fields_valid": true,
+          "contract_field_types_valid": true,
+          "critic_control_pass": true,
+          "true_positive_defects": 1,
+          "false_positive_findings": 0,
+          "missed_expected_defects": 0,
+          "unsupported_quotes": 0
+        },
+        "wall_seconds": 10.16495153699725,
+        "finish_reason": "stop"
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-qwen-director_criticism.json",
+      "request_sha256": "4fa0f2f330bba32e47df89449548dc8a196012f32c6b2538012c3ca034587ef0"
+    },
+    {
+      "id": "historical-gemma-dialogue",
+      "agents": [
+        "script"
+      ],
+      "model": {
+        "reported_model": "google/gemma-3-12b-it",
+        "revision": null,
+        "scope": "Historical hosted UI response, uncontrolled/unknown serving revision; NOT selected current production model"
+      },
+      "source_path": "verification/approved_gpu_writing/gemma_dialogue_raw.txt",
+      "source_sha256": "fadd411a0d4aff5a33a0bb06c34b619bb5ef7a60dbd8d0930a7030cc189e1bdc",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-gemma-dialogue.txt",
+      "package_sha256": "fadd411a0d4aff5a33a0bb06c34b619bb5ef7a60dbd8d0930a7030cc189e1bdc",
+      "bytes": 2140,
+      "technical_status": "Actual prior hosted dialogue output; human acceptance PENDING",
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-gemma-dialogue.json",
+      "request_sha256": "db0a4feddfb2fc0c59d7ca372d40a56cb8f80b0b8de663e4df654b3f3d2568e2"
+    },
+    {
+      "id": "historical-gemma-director_plan",
+      "agents": [
+        "director"
+      ],
+      "model": {
+        "reported_model": "google/gemma-3-12b-it",
+        "revision": null,
+        "scope": "Historical hosted UI response, uncontrolled/unknown serving revision; NOT selected current production model"
+      },
+      "source_path": "verification/director_recovery_20261113/director_plan_raw.txt",
+      "source_sha256": "2e5cd43e59c4f2ec03b9325988efece081f2d0c5b030649189ab041a53aa197e",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-gemma-director_plan.txt",
+      "package_sha256": "2e5cd43e59c4f2ec03b9325988efece081f2d0c5b030649189ab041a53aa197e",
+      "bytes": 4848,
+      "technical_status": {
+        "case": "director_plan",
+        "strict_json": false,
+        "derived_json": false,
+        "professional_accepted": false,
+        "independent_review": "pending",
+        "finish_reason": null,
+        "truncation": "unknown",
+        "strict_error": "Expecting value: line 1 column 1 (char 0)",
+        "derivation": "none; no repair or partial extraction",
+        "derived_error": "Expecting value: line 1 column 1 (char 0)",
+        "plan_contract_pass": false,
+        "visible_response_ends_mid_string": true
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-gemma-director_plan.json",
+      "request_sha256": "74a9faf06733f3c90a852049019a61b264f393523827d629d2e93030ea31748a"
+    },
+    {
+      "id": "historical-gemma-locked_camera_revision",
+      "agents": [
+        "director"
+      ],
+      "model": {
+        "reported_model": "google/gemma-3-12b-it",
+        "revision": null,
+        "scope": "Historical hosted UI response, uncontrolled/unknown serving revision; NOT selected current production model"
+      },
+      "source_path": "verification/director_recovery_20261113/locked_camera_revision_raw.txt",
+      "source_sha256": "8355a44983bc3e722eb9cf087d298ce84a544ecae8ae2ae2de2422c6f53fc7c1",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-gemma-locked_camera_revision.txt",
+      "package_sha256": "8355a44983bc3e722eb9cf087d298ce84a544ecae8ae2ae2de2422c6f53fc7c1",
+      "bytes": 289,
+      "technical_status": {
+        "case": "locked_camera_revision",
+        "strict_json": true,
+        "derived_json": true,
+        "professional_accepted": false,
+        "independent_review": "pending",
+        "finish_reason": null,
+        "truncation": "unknown",
+        "derivation": "none; no repair or partial extraction",
+        "target_contract_pass": true,
+        "editorial_observation": "Scope is correct. Replacement describes gesture and speculative memory weight; camera framing/movement is unspecified. Independent artistic review still required.",
+        "research_gate_check": {
+          "scope_check_executed": true,
+          "state": "Awaiting QC",
+          "provenance": "manual",
+          "unapproved_dispatch_blocked": true,
+          "research_fixture_only": true,
+          "qc_recommendation": false,
+          "owner_artistic_approval": false,
+          "production_sidecar_accessed": false
+        }
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-gemma-locked_camera_revision.json",
+      "request_sha256": "4d81685cb6e429987d9c045515a9630cf0d0714a6ffb847b061e1a8c0a06921a"
+    },
+    {
+      "id": "historical-gemma-source_questions",
+      "agents": [
+        "director"
+      ],
+      "model": {
+        "reported_model": "google/gemma-3-12b-it",
+        "revision": null,
+        "scope": "Historical hosted UI response, uncontrolled/unknown serving revision; NOT selected current production model"
+      },
+      "source_path": "verification/director_recovery_20261113/source_questions_raw.txt",
+      "source_sha256": "664739e0c60fc2cdf197ba82917f032667d33488bc405ff2dbc8eaa2cffff2db",
+      "package_path": "verification/phase2_final_completion_20261215/review/outputs/historical-gemma-source_questions.txt",
+      "package_sha256": "664739e0c60fc2cdf197ba82917f032667d33488bc405ff2dbc8eaa2cffff2db",
+      "bytes": 1686,
+      "technical_status": {
+        "case": "source_questions",
+        "strict_json": false,
+        "derived_json": true,
+        "professional_accepted": false,
+        "independent_review": "pending",
+        "finish_reason": null,
+        "truncation": "unknown",
+        "strict_error": "Expecting value: line 1 column 1 (char 0)",
+        "derivation": "outer Markdown fence removed only",
+        "four_distinct_ids": true,
+        "quotes_grounded": true,
+        "editorial_observation": "Four answers match source facts; no job-loss invention. Operator assessment only, not independent expertise or creative approval."
+      },
+      "human_review": "PENDING",
+      "owner_acceptance": null,
+      "new_inference": false,
+      "fictional_benchmark_material": true,
+      "usable_as_production_model_acceptance": false,
+      "request_path": "verification/phase2_final_completion_20261215/review/requests/historical-gemma-source_questions.json",
+      "request_sha256": "409f658521859f11f53e62e9e7616923781de6cbb94da2423b5a7ed05e824a31"
+    }
+  ],
+  "genuine_generated_image_included": false,
+  "genuine_generated_video_included": false,
+  "genuine_bengali_tts_included": false,
+  "genuine_music_sfx_included": false,
+  "integrated_demo_included": false
+}

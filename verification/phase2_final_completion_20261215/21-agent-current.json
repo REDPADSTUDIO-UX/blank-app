@@ -1,0 +1,1196 @@
+{
+  "base_commit": "16bc816180874cfde4ef5705ed64cd44f22ba514",
+  "registry_source": "redpad_pipeline/agent_catalog.json",
+  "registry_sha256": "bf81744022229662c8ec56ca3a17ebdc64dfadcaacf676072b86a73cce7b345f",
+  "registered_agents": 21,
+  "historical_20_matrix_untouched": true,
+  "new_phase3_agent_benchmark_executed": false,
+  "professionally_completed": 0,
+  "agents": [
+    {
+      "id": "redpad.agent.director",
+      "key": "director",
+      "name": "Director AI",
+      "responsibilities": [
+        "Creative vision",
+        "Scene interpretation",
+        "Department coordination",
+        "Task assignments and revisions"
+      ],
+      "dependencies": [
+        "production_manager"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/ui.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "direction",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "IN PROGRESS",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [
+        "historical-qwen-targeted_rewrite",
+        "historical-qwen-clean_abstention",
+        "historical-qwen-director_criticism",
+        "historical-gemma-director_plan",
+        "historical-gemma-locked_camera_revision",
+        "historical-gemma-source_questions"
+      ],
+      "sample_caveat": "Historical samples may use a different model/precision/provider from selected candidate",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.qc",
+      "key": "qc",
+      "name": "Quality Control AI",
+      "responsibilities": [
+        "Independent technical and creative review",
+        "Evidence-based rejection",
+        "Compliance",
+        "Quality recommendations"
+      ],
+      "dependencies": [],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_quality.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "quality_review",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [
+        "historical-qwen-clean_abstention",
+        "historical-qwen-director_criticism"
+      ],
+      "sample_caveat": "Historical samples may use a different model/precision/provider from selected candidate",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.story",
+      "key": "story",
+      "name": "Story AI",
+      "responsibilities": [
+        "Research",
+        "Original premises",
+        "Plot",
+        "Character arcs",
+        "Dramatic structure"
+      ],
+      "dependencies": [
+        "director"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/screenwriter.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "story",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [
+        "story-foundation-v2",
+        "story-act1-v3",
+        "story-act2-failed",
+        "historical-qwen-causal_outline"
+      ],
+      "sample_caveat": "Historical samples may use a different model/precision/provider from selected candidate",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.script",
+      "key": "script",
+      "name": "Script AI",
+      "responsibilities": [
+        "Screenplay",
+        "Visual action first",
+        "Natural Bengali dialogue",
+        "Scene construction",
+        "Revisions"
+      ],
+      "dependencies": [
+        "story"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/screenwriter.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "screenplay",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [
+        "historical-qwen-natural_dialogue",
+        "historical-qwen-targeted_rewrite",
+        "historical-gemma-dialogue"
+      ],
+      "sample_caveat": "Historical samples may use a different model/precision/provider from selected candidate",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.character",
+      "key": "character",
+      "name": "Character AI",
+      "responsibilities": [
+        "Identity",
+        "Appearance",
+        "Character Bible",
+        "Facial references",
+        "Consistency"
+      ],
+      "dependencies": [
+        "script"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_quality.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "character_bible",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.art",
+      "key": "art",
+      "name": "Art Director AI",
+      "responsibilities": [
+        "Sets",
+        "Props",
+        "Production design",
+        "Color palettes",
+        "Visual style"
+      ],
+      "dependencies": [
+        "director",
+        "script"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_quality.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "art_plan",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "flux2_klein4",
+        "repo": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.location",
+      "key": "location",
+      "name": "Location AI",
+      "responsibilities": [
+        "Bangladeshi architecture",
+        "Environment",
+        "Room layout",
+        "Location references and continuity"
+      ],
+      "dependencies": [
+        "script",
+        "art"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_quality.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "location_bible",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "flux2_klein4",
+        "repo": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.costume",
+      "key": "costume",
+      "name": "Costume Designer AI",
+      "responsibilities": [
+        "Wardrobe",
+        "Costume Bible",
+        "Styling",
+        "Character and art collaboration",
+        "Hair styling and makeup",
+        "Age, culture, injury, sweat, rain and dirt continuity",
+        "Receive Producer-locked actor identity and versioned appearance references"
+      ],
+      "dependencies": [
+        "character",
+        "art"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_quality.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "costume_bible",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "flux2_klein4",
+        "repo": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.storyboard",
+      "key": "storyboard",
+      "name": "Storyboard AI",
+      "responsibilities": [
+        "Shot breakdown",
+        "Compositions",
+        "Camera references",
+        "Shot lists",
+        "Director review"
+      ],
+      "dependencies": [
+        "script",
+        "character",
+        "location"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/storyboard.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "storyboard",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "flux2_klein4",
+        "repo": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.performance",
+      "key": "performance",
+      "name": "Performance Director AI",
+      "responsibilities": [
+        "Restrained expression",
+        "Acting",
+        "Emotional performance",
+        "Body language"
+      ],
+      "dependencies": [
+        "script",
+        "character"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_quality.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "performance_plan",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.cinematographer",
+      "key": "cinematographer",
+      "name": "Cinematographer AI",
+      "responsibilities": [
+        "Lenses",
+        "Framing",
+        "Camera movement",
+        "Lighting",
+        "Composition"
+      ],
+      "dependencies": [
+        "storyboard",
+        "art"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/storyboard.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "camera_plan",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.motion",
+      "key": "motion",
+      "name": "Motion & Physics AI",
+      "responsibilities": [
+        "Walking",
+        "Sitting",
+        "Object interaction",
+        "Physical realism",
+        "Motion errors"
+      ],
+      "dependencies": [
+        "performance",
+        "storyboard"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/local_animation.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "motion_plan",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "wan_animate2",
+        "repo": "Wan-AI/Wan2.2-Animate-2-14B",
+        "revision": "6e8f1973bf0abc2aafd517992e8b6d88c3c46e69",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.video",
+      "key": "video",
+      "name": "Video Generation AI",
+      "responsibilities": [
+        "Cinematic video",
+        "Future Wan and LTX adapters",
+        "GPU interface",
+        "Controlled generation"
+      ],
+      "dependencies": [
+        "cinematographer",
+        "motion",
+        "continuity"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/local_animation.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "video_manifest",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "wan22_5",
+        "repo": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+        "revision": "b8fff7315c768468a5333511427288870b2e9635",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.voice",
+      "key": "voice",
+      "name": "Voice & Dialogue AI",
+      "responsibilities": [
+        "Bengali pronunciation",
+        "Emotional voices",
+        "Synchronization",
+        "Lip-sync planning"
+      ],
+      "dependencies": [
+        "script",
+        "performance"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/free_voice.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "voice_manifest",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "indic_speak",
+        "repo": "bodhan-ai/indic-speak",
+        "revision": "76e0814f189321efe550011850cd288dae366aad",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.continuity",
+      "key": "continuity",
+      "name": "Continuity Supervisor AI",
+      "responsibilities": [
+        "Character",
+        "Wardrobe",
+        "Props",
+        "Location",
+        "Shot and episode continuity"
+      ],
+      "dependencies": [
+        "character",
+        "costume",
+        "location",
+        "storyboard"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_quality.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "continuity_review",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.music",
+      "key": "music",
+      "name": "Music & SFX AI",
+      "responsibilities": [
+        "Score",
+        "Atmosphere",
+        "Foley",
+        "Sound effects",
+        "Mix requirements"
+      ],
+      "dependencies": [
+        "script",
+        "storyboard"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_free.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "sound_plan",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "ace15",
+        "repo": "ACE-Step/Ace-Step1.5",
+        "revision": "19671f406d603126926c1b7e2adc169acbcade22",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.editing",
+      "key": "editing",
+      "name": "Editing & VFX AI",
+      "responsibilities": [
+        "Shot selection",
+        "Pacing",
+        "Transitions",
+        "Color",
+        "VFX",
+        "Subtitles",
+        "MP4 assembly"
+      ],
+      "dependencies": [
+        "video",
+        "voice",
+        "music"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/drama_finish.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "edit_manifest",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.production_manager",
+      "key": "production_manager",
+      "name": "Production Manager AI",
+      "responsibilities": [
+        "Schedule",
+        "Queue",
+        "GPU planning",
+        "Costs",
+        "Assets",
+        "Workflow status"
+      ],
+      "dependencies": [],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/engine.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "production_plan",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen36_27",
+        "repo": "Qwen/Qwen3.6-27B",
+        "revision": "8f33b98937c6031bb49e713dee3e8e185aafd26f",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.growth",
+      "key": "growth",
+      "name": "Growth AI",
+      "responsibilities": [
+        "Audience analysis",
+        "SEO",
+        "Campaign planning",
+        "Promotion",
+        "Growth"
+      ],
+      "dependencies": [
+        "editing"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/marketing.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "growth_plan",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.youtube",
+      "key": "youtube",
+      "name": "YouTube AI",
+      "responsibilities": [
+        "Channel connection",
+        "Metadata",
+        "Approval-based upload preparation",
+        "Analytics planning"
+      ],
+      "dependencies": [
+        "editing",
+        "growth"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/youtube.py",
+          "redpad_pipeline/specialists.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "youtube_package",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_9",
+        "repo": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    },
+    {
+      "id": "redpad.agent.casting",
+      "key": "casting",
+      "name": "Casting Director AI",
+      "responsibilities": [
+        "Read approved Script and Character Bible and Director vision",
+        "Prepare psychology, apparent age, performance, voice and chemistry casting briefs",
+        "Compare fictional AI or authorized human candidate identities",
+        "Director inspection, independent QC and explicit Producer identity lock",
+        "Versioned actor mapping, reference assets and recasting invalidation",
+        "Coordinate Costume/Hair/Makeup, Performance, Camera, Video, Voice and Continuity"
+      ],
+      "dependencies": [
+        "script",
+        "character",
+        "director"
+      ],
+      "engineering": {
+        "status": "cpu_fixture_workflow_verified",
+        "existing_modules": [
+          "redpad_pipeline/casting.py"
+        ],
+        "input_contract": {
+          "schema_version": 1,
+          "brief": "non-empty string",
+          "references": "list of approved task IDs"
+        },
+        "output_contract": {
+          "schema_version": 1,
+          "kind": "casting",
+          "summary": "non-empty string",
+          "artifacts": "list of strings; references only",
+          "provenance": "manual or simulation; not verified inference"
+        },
+        "verification": "verification/agent_registry_sync_20261120/cpu_tests.json"
+      },
+      "selected_candidate": {
+        "profile": "qwen35_27",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+        "registry_status": "Blocked — With Exact Reason",
+        "validated_selection": null,
+        "installation_and_connection": "not_probed_by_this_export"
+      },
+      "selected_model_actual_runtime": "NOT VERIFIED BY THIS CONTINUATION",
+      "actual_research_sample_ids": [],
+      "sample_caveat": "No relevant genuine sample included; never substitute fixture outputs",
+      "technical_model_acceptance": "BLOCKED/PENDING_APPLICABLE_RUNTIME_AND_OUTPUT_EVIDENCE",
+      "independent_creative_evaluation": "PENDING",
+      "owner_acceptance": null,
+      "professionally_complete": false,
+      "remaining": [
+        "Exact authorized bundle/runtime and compatible secure hardware",
+        "Genuine role-specific output and handoff/QC evidence",
+        "Independent technical/creative review and owner acceptance"
+      ]
+    }
+  ]
+}

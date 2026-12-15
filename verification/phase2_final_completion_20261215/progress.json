@@ -1,0 +1,45 @@
+{
+  "base_commit": "16bc816180874cfde4ef5705ed64cd44f22ba514",
+  "phase": 2,
+  "phase2_complete": false,
+  "phase3_started": false,
+  "model_free_pass": 17,
+  "model_free_total": 18,
+  "old_model_free_profiles_reexecuted": false,
+  "new_product_code_changes": false,
+  "new_cpu_unit_test_runs": 0,
+  "actual_new_boot_isolation_checks": 16,
+  "new_boot_isolation_result": "PASS_CPU_ONLY",
+  "new_gpu_resource_observation": "Actual Colab Tesla T4 allocated; mandatory secure worker not eligible",
+  "new_model_inference_calls": 0,
+  "new_model_downloads": 0,
+  "checkpoint_download_or_full_hash_repeated": false,
+  "tts_budget": {
+    "reserved_or_submitted": 0,
+    "ceiling": 1,
+    "reservation_absent_on_private_host": true
+  },
+  "old_decoder_budget": {
+    "consumed": 1,
+    "ceiling": 1,
+    "repeated": false
+  },
+  "story_budget_unchanged": {
+    "consumed": 9,
+    "ceiling": 11,
+    "remaining": 2,
+    "eligible_retry_calls": 0
+  },
+  "original_recording_recovered": true,
+  "original_reference_accepted": false,
+  "owner_original_transcript_confirmation": "PENDING",
+  "private_audio_in_repository": false,
+  "new_genuine_audio_video_image": false,
+  "existing_text_samples_consolidated": 12,
+  "professionally_complete_agents": 0,
+  "owner_final_review": "NOT_READY_COMPLETE_INTEGRATED_OUTPUT_MISSING",
+  "partial_historical_text_review": "READY_FOR_HUMAN_REVIEW_PENDING_ACTUAL_OWNER_DECISION",
+  "commercial_clearance": "BLOCKED_PENDING_COMPONENT_PROVENANCE",
+  "ltx_auxiliary_metadata": "VERIFIED_HISTORICAL_PRESERVED",
+  "next_action": "Confirm complete original reference transcript/selection without reviving archived bytes. Use only an eligible authorized private CUDA Linux host; no repeat of unchanged-host denials. Complete Native Wan secure import-only and separate exact TTS source/ABI/resource gates before one-job reservation. Phase3 remains gated by original Phase2 acceptance."
+}
