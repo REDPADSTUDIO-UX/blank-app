@@ -35,5 +35,6 @@
   "commercial_clearance": "BLOCKED_PENDING_EXISTING_MODEL_COMPONENT_PROVENANCE",
   "ltx_authoritative_metadata": "VERIFIED_HISTORICAL_PRESERVED",
   "next_human_action": "Existing Modal account authentication only, if the owner already has one; do not create account/accept terms/add card/launch compute automatically. Confirm original reference transcript/complete segment.",
-  "next_execution_gate": "Read actual allowance and zero-net-spend controls; obtain explicit owner approval for a bounded model-free equivalent-sandbox evaluation before any backend/resource change. No private source/weights/audio in pilot; full existing controls stay mandatory."
+  "next_execution_gate": "Read actual allowance and zero-net-spend controls; obtain explicit owner approval for a bounded model-free equivalent-sandbox evaluation before any backend/resource change. No private source/weights/audio in pilot; full existing controls stay mandatory.",
+  "last_browser_operation": "Authentication handoff attempt timed out after verified save; partial completion/takeover unknown. Inspect before retry."
 }
