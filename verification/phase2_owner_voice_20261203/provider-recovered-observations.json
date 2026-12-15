@@ -1,0 +1,25 @@
+{
+  "observation_date": "2026-12-03",
+  "recovered_on": "2026-12-15",
+  "live_current_allocation_claimed": false,
+  "github_self_hosted_runners": 0,
+  "hf_pinned_source_access": "Accessible authenticated; no license acceptance or payload download",
+  "cloud_shell": "Private CPU host, zero NVIDIA devices",
+  "kaggle": {
+    "authenticated": true,
+    "selected_accelerator": "GPU T4 x2",
+    "environment": "Pin to original environment (2026-11-03)",
+    "displayed_quota": "00:00 / 30 hrs",
+    "quota_is_gpu_allocation_proof": false,
+    "old_namespace_failure_retested": false
+  },
+  "colab": {
+    "notebook": "REDPAD_Stages_1_3_20261115.ipynb",
+    "observed_button": "Connect T4 Connect to a new runtime",
+    "connected_gpu_verified": false,
+    "phase3_cells_executed": false
+  },
+  "automatic_private_upload": "File chooser setFiles timed out; no upload button submission or successful upload confirmed. Rejected recording must not be reuploaded.",
+  "eligible_secure_cuda_host_found": false,
+  "sagemaker_used": false
+}

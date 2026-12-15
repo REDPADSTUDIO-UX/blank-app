@@ -185,6 +185,23 @@ def f5_modules(source):
     return cfm.CFM,dit.DiT,utils
 
 
+def require_f5_forward_ready(torch,model):
+    """A state-load PASS is insufficient: reject meta, CPU or mixed-device state.
+
+    The native loader uses the original normal constructor, not the separate
+    storage-saving meta diagnostic. No buffer values are invented or repaired.
+    """
+    parameters=list(model.named_parameters());buffers=list(model.named_buffers())
+    expected={'ema_model.mel_spec.dummy','ema_model.transformer.text_embed.freqs_cis'}
+    if not parameters or model.training is not False or not expected<={name for name,_ in buffers}:
+        raise AgentError('Exact evaluated IndicF5 model and selected transient buffers required.')
+    for _,value in parameters+buffers:
+        if value.is_meta or value.device.type!='cuda' or value.device.index!=0:
+            raise AgentError('All IndicF5 parameters/buffers must be materialized on selected CUDA0; no meta/CPU fallback.')
+    if any(value.dtype!=torch.float32 for _,value in parameters):
+        raise AgentError('Selected IndicF5 trained parameters must remain FP32 before forward.')
+
+
 def run(job):
     from .voice_native_contracts import require_voice_job,validate_voice_request
     require_voice_job(job)  # Before any heavy imports, source execution or weight access.
@@ -222,6 +239,7 @@ def run(job):
         # Fixed classes/arguments from charactr pinned config; never dynamic YAML classes.
         vocoder=Vocos(feature_extractor=MelSpectrogramFeatures(sample_rate=24000,n_fft=1024,hop_length=256,n_mels=100,padding='center'),backbone=VocosBackbone(input_channels=100,dim=512,intermediate_dim=1536,num_layers=8),head=ISTFTHead(dim=512,n_fft=1024,hop_length=256,padding='center'))
         model=build_selected_f5(torch,cfm,dit,vocoder,root,load_file)
+        require_f5_forward_ready(torch,model)
         # The original reference file stays intact. Publisher RMS/crossfade and
         # token/punctuation adaptations are disclosed in the preparation trace.
         ref_text=trace['reference_for_infer_process']
