@@ -1,0 +1,35 @@
+{
+  "scope": "Read-only discovery; no new account, token, resource, billing, subscription, model/API call or login submitted",
+  "existing_colab": "GPU remains connected; fresh Landlock VERSION query ENOSYS, no policy installed. Historical mount denial unchanged; not re-probed.",
+  "existing_cloudshell": "Secure CPU baseline retained on same boot; no repeated kernel suite or model startup",
+  "existing_kaggle": "Historical same pinned environment reused; no unchanged-host namespace retry",
+  "existing_hf": "Previously inspected existing private preflight paused/unchanged; no repeat or unpause",
+  "lightning": {
+    "official_billing": "https://lightning.ai/docs/platform/overview/faq/billing",
+    "official_access": "https://api.lightning.ai/docs/platform/build/ai-studio",
+    "outcome": "Published free-credit eligibility does not establish account allowance or region access. Previous region restriction not retried without evidence of change. No credit-card entry/activation."
+  },
+  "saturn": {
+    "official_resource_pricing": "https://saturncloud.io/plans/hosted/",
+    "official_contradictory_free_marketing": "https://saturncloud.io/why-saturn-cloud/sagemaker/",
+    "browser_attempt": "Official Login link followed; Log in to Saturn Cloud Hosted screen observed",
+    "authenticated_existing_session": false,
+    "free_gpu_allowance_verified": false,
+    "outcome": "Current resource page requires Pro for resource use and lists hourly/storage charges; older comparison mentions free GPU hours. No zero-cost allowance proven; no compute started."
+  },
+  "modal": {
+    "docs_runtime": "https://modal.com/docs/guide/runtime-and-platform",
+    "docs_network": "https://modal.com/docs/guide/sandbox-networking",
+    "docs_budget": "https://modal.com/docs/guide/budgets",
+    "pricing": "https://modal.com/pricing",
+    "browser_attempt": "https://modal.com/login opened; Log in to Modal screen observed",
+    "authenticated_existing_session": false,
+    "official_free_compute_claim": "Starter advertises $30 monthly compute; actual account credits/zero-net-spend cap not verified",
+    "vm_gpu_combination_supported_by_docs": false,
+    "gpu_runtime_documented": "gvisor only; full VM runtime currently CPU only",
+    "equivalent_architecture_approved": false,
+    "outcome": "Candidate only. Existing-account authentication, explicit model-free pilot approval, zero-spend proof and full functional security acceptance required; no new account/resource/model API used."
+  },
+  "sagemaker_used": false,
+  "eligible_authorized_free_secure_cuda_host_found": false
+}

@@ -142,11 +142,12 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "16bc816180874cfde4ef5705ed64cd44f22ba514",
-    "progress": "verification/phase2_final_completion_20261215/progress.json",
-    "report": "PHASE2_AUTONOMOUS_COMPLETION_RESULTS_BN.md",
-    "model_free_acceptance": "17/18 preserved; Native Wan secure CUDA blocked",
-    "tts_research_authorization": "0/1; retained checkpoint and original AAC recovered, complete4–6s reference/consent and compatible secure CUDA/resource gates pending",
+    "base_commit": "21da63e35699dc735f9068c70cebbe91aade18da",
+    "progress": "verification/phase2_secure_alternatives_20261215/progress.json",
+    "report": "PHASE2_SECURE_ALTERNATIVES_RESULTS_BN.md",
+    "model_free_acceptance": "17/18 preserved; no repeated accepted tests",
+    "tts_research_authorization": "0/1 unchanged; original reference confirmation and valid consent/CUDA gates pending",
+    "security_changes": "Not approved or implemented; read-only feature queries and exact pinned interoperability audit only",
     "phase3_started": false
   },
   "verified_continuation_history": [
@@ -175,6 +176,14 @@
       "report": "PHASE2_OWNER_REFERENCE_RECOVERY_RESULTS_BN.md",
       "model_free_acceptance": "17/18 preserved",
       "tts_research_authorization": "0/1; current original reference archived as cut/uncertain, historical consent binding stale; compliant CUDA and exact current-source binding still required",
+      "phase3_started": false
+    },
+    {
+      "base_commit": "16bc816180874cfde4ef5705ed64cd44f22ba514",
+      "progress": "verification/phase2_final_completion_20261215/progress.json",
+      "report": "PHASE2_AUTONOMOUS_COMPLETION_RESULTS_BN.md",
+      "model_free_acceptance": "17/18 preserved; Native Wan secure CUDA blocked",
+      "tts_research_authorization": "0/1; retained checkpoint and original AAC recovered, complete4–6s reference/consent and compatible secure CUDA/resource gates pending",
       "phase3_started": false
     }
   ]

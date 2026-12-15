@@ -1,0 +1,18 @@
+{
+  "source_sha256": "58cbb70a06d5aba4fa50cabb425a402d17aa844c7264af63548c3bba565d59f2",
+  "kind": "Static read-only-query safety review; not sandbox acceptance",
+  "fixed_raw_syscall_sites": 2,
+  "allowed_operations": [
+    "landlock_create_ruleset(NULL,0,LANDLOCK_CREATE_RULESET_VERSION=1)",
+    "seccomp(SECCOMP_GET_ACTION_AVAIL=2,0,&KILL_PROCESS_action)"
+  ],
+  "policy_install_sites": 0,
+  "raw_namespace_operations": 0,
+  "model_imports": 0,
+  "network_transport_calls": 0,
+  "caller_configurable_syscall_numbers": false,
+  "child_wall_limit_seconds": 15,
+  "source_hash_matches_actual_colab_and_work_queries": true,
+  "equivalence_granted": false,
+  "production_runtime_changed": false
+}

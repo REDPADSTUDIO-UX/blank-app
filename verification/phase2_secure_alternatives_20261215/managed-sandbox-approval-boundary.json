@@ -1,0 +1,32 @@
+{
+  "kind": "NON_EXECUTABLE_APPROVAL_BOUNDARY; NOT a security implementation",
+  "candidate": "Managed Modal gVisor model-free equivalence assessment",
+  "approval_status": "NOT REQUESTED AS RESOURCE LAUNCH / NOT APPROVED",
+  "only_next_authorized_step": "Owner existing-account authentication, then read-only account allowance/spend-control inspection",
+  "prerequisites": [
+    "Existing owner account/session; no automatic account/terms/token/card creation",
+    "Actual applicable free compute credit and enforced zero out-of-pocket spend verified; no Model API usage",
+    "Explicit owner approval for new sandbox resource and equivalent-architecture pilot",
+    "Exact reviewed runtime/image/SDK binding and controller cleanup strategy before execution"
+  ],
+  "proposed_pilot_limits": {
+    "cpu_only": true,
+    "model_or_decoder_forward_calls": 0,
+    "weights_downloads_or_loads": 0,
+    "voice_reference_or_gated_source_uploads": 0,
+    "persistent_volumes": 0,
+    "published_endpoints": 0,
+    "wall_seconds_max": 180,
+    "automatic_retries": 0,
+    "outside_free_credit_net_spend_allowed": 0,
+    "sandbox_count_max": 1,
+    "physical_cpu_cores_max": 1,
+    "memory_gib_max": 1,
+    "gpu_allocation": false
+  },
+  "mandatory_security_contract": "verification/phase2_secure_alternatives_20261215/equivalence-acceptance-contract.json",
+  "new_backend_in_studio": "NONE; candidate test cannot replace current worker or delete its checks",
+  "failure_policy": "Stop with actual evidence on any security/resource/cost gap; no fallback, forced driver ABI or production promotion",
+  "gpu_gate": "Separate explicit compatible source/ABI/device/import acceptance after actual security equivalence; current Modal VM mode does not support GPU",
+  "recording_gate": "Original complete reference/transcript/new actual VoiceConsents still pending; no approval inferred from this proposal"
+}
