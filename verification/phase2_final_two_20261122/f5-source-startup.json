@@ -1,0 +1,20 @@
+{
+  "status": "PASS_MODEL_FREE_CANDIDATE",
+  "selected_revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "classes": [
+    "CFM",
+    "DiT",
+    "Vocos"
+  ],
+  "exact_utils_imported": true,
+  "custom_model_py_executed": false,
+  "vocos_package": "0.1.0+redpad.mel1",
+  "torch": "2.7.1+cpu",
+  "weights_loaded": false,
+  "model_inference": false,
+  "cuda_initialized": false,
+  "commercial_checkpoint_rights_verified": false,
+  "production_route_activated": false,
+  "all_447_metadata_keys_and_shapes_match": true,
+  "missing_checkpoint_fail_closed": true
+}

@@ -1,0 +1,22 @@
+{
+  "original_bytes": 178421,
+  "original_sha256": "e90028e65fd96ca4cf36667d90bb61fed44391a8d62cc84f49a8fb8bb7590c1c",
+  "original_codec": "AAC",
+  "original_sample_rate": 44100,
+  "original_channels": 2,
+  "container_duration_seconds": 13.792653,
+  "analysis_only_decoded_duration_seconds": 13.792666666666667,
+  "last_100ms_rms": 0.00014571544375259143,
+  "last_500ms_rms": 0.00015871121209599904,
+  "last_1s_rms": 0.00015950288900648378,
+  "old_wav_is_exact_first_6_seconds_of_analysis_decode": false,
+  "original_modified": false,
+  "accepted_reference_created": false,
+  "transcript_or_final_word_independently_verified": false,
+  "analysis_resample_disclosed": "ffmpeg 24kHz mono PCM16 to memory only for signal comparison; not an accepted or uploaded reference",
+  "reference_confirmation": "PENDING_ORIGINAL_RECORDING_VERBATIM_TRANSCRIPT_AND_COMPLETE_4_TO_6_SECOND_SELECTION",
+  "archived_wav_reused": false,
+  "reference_consent_record_created_for_original": false,
+  "persistent_private_upload_completed": false,
+  "tts_job_reserved": false
+}

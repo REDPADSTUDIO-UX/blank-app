@@ -1,0 +1,17 @@
+{
+  "scope": "Original Phase 2 acceptance layers; not model-call budgets",
+  "reference": "verification/phase2_signoff_20261122/FINAL-BN.md",
+  "model_free_startup_binding": "17/18 historical PASS; Native Wan BLOCKED",
+  "checkpoint_integrity": "IndicF5 actual payload/tensors PASS; LTX auxiliary publisher metadata VERIFIED, not blanket model weight acceptance",
+  "dependency_source_contract": "New precision/dependency guards verified; exact branch synchronization and source receipt retained separately",
+  "commercial_component_rights": "PARTIAL; model MIT statement does not resolve provenance, old dependency pins or notice obligations",
+  "secure_trained_model_binding": "NOT TESTED for IndicF5; safe_open does not establish strict model load_state_dict acceptance",
+  "cuda_kernel_precision_memory": "BLOCKED/NOT TESTED for Native Wan on eligible private CUDA host",
+  "speech_video_music_inference": "Not authorized/executed in this session; historical evidence retained, no blanket quality acceptance",
+  "technical_output_qc": "Pending authorized genuine outputs",
+  "independent_human_creative_acceptance": "PENDING; no invented scores/reviewers",
+  "production_activation": "CLOSED",
+  "gpu_purchase": "NOT APPROVED",
+  "phase2_complete": false,
+  "phase3_started": false
+}

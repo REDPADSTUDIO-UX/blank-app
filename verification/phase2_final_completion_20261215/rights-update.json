@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-15",
+  "scope": "Existing exact IndicF5 revision only; no new license accepted or known NC component enabled",
+  "existing_assessment": "verification/phase2_research_completion_20261203/research-rights-review.json",
+  "research_eligibility": "ELIGIBLE_SCOPED_PUBLISHER_MIT_RESEARCH; actual execution security/consent/resource gates still mandatory",
+  "commercial_clearance": "BLOCKED_PENDING_EMA_AND_EMBEDDED_VOCOS_PROVENANCE_AND_DISTRIBUTION_OBLIGATIONS",
+  "discussions": {
+    "34": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/34",
+      "current_observation": "AI4Bharat org representative states MIT model/commercial permission; existing evidence reconfirmed, no new statement inferred"
+    },
+    "43": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/43",
+      "current_observation": "Original initialization/provenance question only; no publisher reply observed"
+    },
+    "48": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/48",
+      "current_observation": "Original question and our existing precise follow-up; no publisher reply observed"
+    }
+  },
+  "duplicate_followup_posted": false,
+  "private_voice_disclosed_to_publisher": false
+}

@@ -1,0 +1,20 @@
+{
+  "reviewed_scripts": {
+    "phase2_f5_decoder_research_worker.py": "abbf89c156f706f2083f9b2c5660df1c4efe58e6721173f863dd01eac26b0695",
+    "phase2_f5_decoder_research_run.py": "d6f0d4c0aada0847cd89b2c00d31008193d286170591ab0bec5b290c10ea7eeb",
+    "phase2_f5_decoder_budget.py": "328fc17d27b10eeaf6482f340247320b69893f11a60f963b91fb03d08c9a33ac"
+  },
+  "rights_sha256": "24a57180f69e8ab8acb62efe797545d137a865fdcf44e74b1e39491ac7a70c00",
+  "metadata_sha256": "609671dba375700e9d8ba878819995ff61b33dc035dc2222de9bd9d21d030101",
+  "verified_payload_stat": {
+    "bytes": 1402789408,
+    "file_mode": "0o400",
+    "directory_mode": "0o700",
+    "symlink": false,
+    "uid_is_current_user": true,
+    "hardlink_count": 1,
+    "mtime_ns": 1796199655652485626,
+    "inode": 167205
+  },
+  "verified_source_commit": "1f35e7012d6a9b472c9a09d17e704fac9b0d9ae7"
+}

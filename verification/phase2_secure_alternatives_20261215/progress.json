@@ -1,0 +1,40 @@
+{
+  "source_checkpoint": "21da63e35699dc735f9068c70cebbe91aade18da",
+  "phase": 2,
+  "phase2_complete": false,
+  "phase3_started": false,
+  "model_free_startup_pass": 17,
+  "profiles_total": 18,
+  "agent_count": 21,
+  "new_read_only_feature_query_runs": 2,
+  "query_hosts": [
+    "Codex Work CPU host",
+    "Existing Colab T4 VM, CPU query only"
+  ],
+  "new_negative_cli_control": "PASS: --install-filter rejected before query child",
+  "production_worker_source_changed": false,
+  "security_backend_implemented_or_replaced": false,
+  "new_security_policy_installed": false,
+  "new_model_downloads": 0,
+  "new_model_inference_calls": 0,
+  "tts_reserved": 0,
+  "tts_ceiling": 1,
+  "old_decoder_consumed": 1,
+  "old_decoder_ceiling": 1,
+  "old_profiles_tensor_decoder_or_unchanged_failed_namespace_tests_repeated": false,
+  "reference": "Original M4A available; complete4–6s reference selection/verbatim transcript and fresh valid consent pending; archived WAV stays rejected",
+  "voice_recording_uploaded_to_alternative_providers": false,
+  "story_budget": {
+    "consumed": 9,
+    "ceiling": 11,
+    "remaining": 2,
+    "retry_authorized": false
+  },
+  "human_creative_review": "PENDING; genuine historical12-sample package preserved unchanged",
+  "new_generated_audio_video_image": false,
+  "commercial_clearance": "BLOCKED_PENDING_EXISTING_MODEL_COMPONENT_PROVENANCE",
+  "ltx_authoritative_metadata": "VERIFIED_HISTORICAL_PRESERVED",
+  "next_human_action": "Existing Modal account authentication only, if the owner already has one; do not create account/accept terms/add card/launch compute automatically. Confirm original reference transcript/complete segment.",
+  "next_execution_gate": "Read actual allowance and zero-net-spend controls; obtain explicit owner approval for a bounded model-free equivalent-sandbox evaluation before any backend/resource change. No private source/weights/audio in pilot; full existing controls stay mandatory.",
+  "last_browser_operation": "Authentication handoff attempt timed out after verified save; partial completion/takeover unknown. Inspect before retry."
+}

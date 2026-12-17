@@ -1,0 +1,13 @@
+artifact_id,reviewer,review_date,role_or_independence,decision_accept_revise_reject_not_assessable,exact_quote,finding,suggested_action,owner_artistic_acceptance
+story-foundation-v2,,,,,,,,
+story-act1-v3,,,,,,,,
+story-act2-failed,,,,,,,,
+historical-qwen-natural_dialogue,,,,,,,,
+historical-qwen-targeted_rewrite,,,,,,,,
+historical-qwen-causal_outline,,,,,,,,
+historical-qwen-clean_abstention,,,,,,,,
+historical-qwen-director_criticism,,,,,,,,
+historical-gemma-dialogue,,,,,,,,
+historical-gemma-director_plan,,,,,,,,
+historical-gemma-locked_camera_revision,,,,,,,,
+historical-gemma-source_questions,,,,,,,,

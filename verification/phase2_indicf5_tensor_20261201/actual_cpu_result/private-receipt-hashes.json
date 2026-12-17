@@ -1,0 +1,8 @@
+{
+  "completed.json": "7da1c7a15cbda504034ab606fc4de0729cf953a1c69c2b778a56313fb6d3fbf5",
+  "progress.json": "c18e12301024f532baf975bbafec253d00402d8941e574f710184aae7c3179b1",
+  "authenticated-access.json": "faf8e09221f5b933d07c8d9dfaa6a24185ae192a79a5cc8d36c30b53ce8455da",
+  "cpu-attempt.json": "cb08e8225eaa153d3a96916b0691d697fe1d1a352d3c044fbf99bda79d69219f",
+  "cpu-worker.log": "afcb09fa69a6adaf75ac08fee14e8a1c9b8ec53c3a46b47e199658c48b16f832",
+  "tensor-verification.json": "d26fadf0a6d45b97e18d90709f0aec48092de9958adf15c04d9bc3ce2f145ab8"
+}

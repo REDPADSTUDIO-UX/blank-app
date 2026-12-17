@@ -1,0 +1,18 @@
+{
+  "browser": "Chrome extension; newly selected connection identity differs from prior attempt",
+  "non_sensitive_canary_bytes": 176,
+  "private_audio_selected_or_sent": false,
+  "official_cloud_shell_upload_dialog_opened": true,
+  "destination": "Existing private canonical directory under owner home; no restriction bypass",
+  "filechooser_setFiles_attempts": 1,
+  "setFiles_result": "Failed: enable Allow access to file URLs on the ChatGPT browser extension",
+  "subsequent_dom": "No file chosen; Upload disabled",
+  "server_upload_button_clicked": false,
+  "dialog_cancelled_and_verified_closed": true,
+  "auto_retry_or_alternate_transfer_channel": false,
+  "chrome_internal_settings_navigation": "Attempt rejected by browser URL policy; only http/https allowed",
+  "internal_settings_access_bypass_attempted": false,
+  "owner_step": "Manually open chrome://extensions, Details under ChatGPT browser extension, enable Allow access to file URLs. Agent did not change this security-sensitive permission.",
+  "official_help": "https://developers.openai.com/codex/app/chrome-extension#upload-files",
+  "modal": "Existing GitHub Authorize Modal email-read gate still requires owner action; no allowance/resource assumptions"
+}

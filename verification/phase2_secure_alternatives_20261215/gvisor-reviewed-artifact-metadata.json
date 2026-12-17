@@ -1,0 +1,14 @@
+{
+  "publisher": "gvisor/gvisor",
+  "release_api": "https://api.github.com/repos/gvisor/gvisor/releases/479007086",
+  "release_tag": "release-20261207.4",
+  "source_commit": "45c1d7d9be43d6c6f93656c5abe3b507d6073f59",
+  "filename": "gvisor-x86_64.tar.bz2",
+  "url": "https://github.com/gvisor/gvisor/releases/download/release-20261207.4/gvisor-x86_64.tar.bz2",
+  "bytes_from_publisher_metadata": 85722742,
+  "sha256_from_publisher_metadata": "f157f9b3e4d3697e66fa94fec803355471de95640a7588a4657b300a8bd89556",
+  "metadata_is_payload_verification": false,
+  "downloaded": false,
+  "executed": false,
+  "approval_for_security_backend_change": false
+}

@@ -1,0 +1,32 @@
+{
+  "completed": {
+    "status": "FAILED_OR_INTERRUPTED",
+    "forward_calls": 0,
+    "new_inference_calls": 0,
+    "error_type": "RuntimeError",
+    "error": "No-forward worker exit 1",
+    "wall_seconds": 28.872628543000246,
+    "child_reaped": true,
+    "child_exit_code": 1,
+    "decoder_or_tts_ledger_modified": false,
+    "checkpoint_downloaded_or_hashed": false
+  },
+  "reservation": {
+    "scope": "cpu_ema_strict_load_no_forward",
+    "attempts": 1,
+    "automatic_retries": 0,
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "memory_bytes": 4294967296,
+    "gpu_devices": [],
+    "speech": false,
+    "tts_budget_consumed": false
+  },
+  "source_sha256": "46b578ae4ed523c825298a908f6d5ac5b162caf07519b2fd5c1bc3eeba31f9ad",
+  "worker_log": "/redpad/runtime/lib/python3.11/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode\n  warnings.warn(\"%s.  joblib will operate in serial mode\" % (e,))\n/redpad/runtime/lib/python3.11/site-packages/x_transformers/x_transformers.py:507: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  @autocast(enabled = False)\n/redpad/runtime/lib/python3.11/site-packages/x_transformers/x_transformers.py:531: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  @autocast(enabled = False)\nBuilding prefix dict from the default dictionary ...\nDumping model to file cache /tmp/jieba.cache\nDump cache file failed.\nTraceback (most recent call last):\n  File \"/redpad/runtime/lib/python3.11/site-packages/jieba/__init__.py\", line 152, in initialize\n    marshal.dump(\nOSError: [Errno 27] File too large\nLoading model cost 0.949 seconds.\nPrefix dict has been built successfully.\n/redpad/runtime/lib/python3.11/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work\n  warn(\"Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work\", RuntimeWarning)\nWord segmentation module jieba initialized.\n\nTraceback (most recent call last):\n  File \"/redpad/input/phase2_f5_ema_load_worker.py\", line 88, in <module>\n    main()\n  File \"/redpad/input/phase2_f5_ema_load_worker.py\", line 57, in main\n    with safe_open(str(payload), framework='pt', device='cpu') as source:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: unable to mmap 1402789408 bytes from file </redpad/input/model.safetensors>: Cannot allocate memory (12)\n",
+  "receipt_hashes": {
+    "completed.json": "e41d46d5fa77dca79dc3d9a99bc932f7d265101a9c229d32cc3e66da628deddc",
+    "launch-reservation.json": "2265daf0af5800a31d87ee95e20a18db5fbdb0c919fbf4841b26cfc8d07e8515",
+    "worker.log": "8aef0ffe6b5d5e98f7bb708d10fe2822083c800b20854dea306d86251d0ca7f4"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "completed": {
+    "status": "PASS",
+    "forward_calls": 0,
+    "new_inference_calls": 0,
+    "worker": {
+      "status": "PASS_TRAINED_EMA_STRICT_LOAD_NO_FORWARD",
+      "construction": "exact shared constructor on meta; strict assign of actual CPU FP32 state",
+      "nonpersistent_meta_buffers": [
+        "mel_spec.dummy",
+        "transformer.text_embed.freqs_cis"
+      ],
+      "forward_runtime_ready": false,
+      "loaded_ema_entries": 364,
+      "loaded_vocoder_entries": 0,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "device": "cpu",
+      "dtype": "float32",
+      "vocabulary_entries": 2545,
+      "forward_calls": 0,
+      "speech_generation": false,
+      "cuda_initialized": false,
+      "tts_budget_consumed": false,
+      "historical_447_auditor_repeated": false,
+      "payload_hashed": false,
+      "strict_load_wall_seconds": 26.832061153000723,
+      "peak_rss_kib": 724172,
+      "cpu_seconds": 21.956128,
+      "commercial_production_cleared": false
+    },
+    "wall_seconds": 28.966178697000032,
+    "child_reaped": true,
+    "child_exit_code": 0,
+    "decoder_or_tts_ledger_modified": false,
+    "checkpoint_downloaded_or_hashed": false
+  },
+  "reservation": {
+    "scope": "cpu_ema_strict_load_no_forward",
+    "attempts": 1,
+    "automatic_retries": 0,
+    "wall_seconds": 180,
+    "cpu_seconds": 120,
+    "memory_bytes": 4294967296,
+    "gpu_devices": [],
+    "speech": false,
+    "tts_budget_consumed": false
+  },
+  "worker_log": "/redpad/runtime/lib/python3.11/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode\n  warnings.warn(\"%s.  joblib will operate in serial mode\" % (e,))\n/redpad/runtime/lib/python3.11/site-packages/x_transformers/x_transformers.py:507: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  @autocast(enabled = False)\n/redpad/runtime/lib/python3.11/site-packages/x_transformers/x_transformers.py:531: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.\n  @autocast(enabled = False)\nBuilding prefix dict from the default dictionary ...\nDumping model to file cache /tmp/jieba.cache\nDump cache file failed.\nTraceback (most recent call last):\n  File \"/redpad/runtime/lib/python3.11/site-packages/jieba/__init__.py\", line 152, in initialize\n    marshal.dump(\nOSError: [Errno 27] File too large\nLoading model cost 0.975 seconds.\nPrefix dict has been built successfully.\n/redpad/runtime/lib/python3.11/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work\n  warn(\"Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work\", RuntimeWarning)\nWord segmentation module jieba initialized.\n\n{\"status\": \"PASS_TRAINED_EMA_STRICT_LOAD_NO_FORWARD\", \"construction\": \"exact shared constructor on meta; strict assign of actual CPU FP32 state\", \"nonpersistent_meta_buffers\": [\"mel_spec.dummy\", \"transformer.text_embed.freqs_cis\"], \"forward_runtime_ready\": false, \"loaded_ema_entries\": 364, \"loaded_vocoder_entries\": 0, \"missing_keys\": [], \"unexpected_keys\": [], \"device\": \"cpu\", \"dtype\": \"float32\", \"vocabulary_entries\": 2545, \"forward_calls\": 0, \"speech_generation\": false, \"cuda_initialized\": false, \"tts_budget_consumed\": false, \"historical_447_auditor_repeated\": false, \"payload_hashed\": false, \"strict_load_wall_seconds\": 26.832061153000723, \"peak_rss_kib\": 724172, \"cpu_seconds\": 21.956128, \"commercial_production_cleared\": false}\n",
+  "binding": {
+    "boot": "7a54553b-745e-4630-aad1-bdff34609878",
+    "source_sha256": "46b578ae4ed523c825298a908f6d5ac5b162caf07519b2fd5c1bc3eeba31f9ad",
+    "scripts": {
+      "phase2_f5_ema_load_worker.py": "f62009a7da59515c01b4cd04ef06df5db61d39d2190352e36fd5d3f8dfee33c8",
+      "phase2_f5_ema_load_run.py": "4bebb62908be1778e9d1e934239949e81bac53954a129afc88c7bb3632a9d30c"
+    },
+    "runtime_files": 29964,
+    "distributions": 79,
+    "abi_files": 14,
+    "source_files": 9,
+    "rights_sha256": "d568a635835893fb460e08f3d9bc31bfa8a3934add44e17a3dbf43df83ac02e8"
+  },
+  "receipt_hashes": {
+    "completed.json": "f08410aa7f13ed2570bd6a3f3b3c6426529ab7e012326e51b8f94a63296b523c",
+    "launch-reservation.json": "2265daf0af5800a31d87ee95e20a18db5fbdb0c919fbf4841b26cfc8d07e8515",
+    "worker.log": "bb140183ea94413f51429c71e0ade6a9a8d0e3a77028c37c8f3acf6e7128346c",
+    "runtime-binding.json": "52bae19033088de88d0e65a24875af4b8fbae36746e79aa9c52279d6e87a86f9"
+  },
+  "old_decoder_budget": {
+    "status": "PASS_SYNTHETIC_DECODER",
+    "approved_forward_ceiling": 1,
+    "actual_forward_calls": 1,
+    "reserved_calls": 1,
+    "remaining_calls": 0,
+    "automatic_retries": 0,
+    "reservation_receipt_sha256": "fd76d7b100a3d6655de4dc8651eea60651c1bb37b016bad8ba1ed432384ec670",
+    "completion_receipt_sha256": "60d508c08f71277b3e5fdd396f7fd2f9a51d7678990d6f455c9721fd806aa382",
+    "research_permission_scope": "one completed noncommercial synthetic Vocos-only diagnostic",
+    "commercial_production_cleared": false,
+    "next_action": "Recover existing completion; do not relaunch or reset the reservation."
+  },
+  "tts_reservation_exists": false
+}

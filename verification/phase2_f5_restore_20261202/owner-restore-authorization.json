@@ -1,0 +1,11 @@
+{
+  "approved": true,
+  "repo": "ai4bharat/IndicF5",
+  "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "file": "model.safetensors",
+  "bytes": 1402789408,
+  "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "private_retention": true,
+  "model_execution": false,
+  "source": "Owner restore authorization, 2026-12-02"
+}

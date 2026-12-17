@@ -1,0 +1,22 @@
+{
+  "status": "PASS_METADATA_ONLY",
+  "checkpoint_revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "checkpoint_sha256_from_pointer": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "checkpoint_bytes_from_pointer": 1402789408,
+  "tensor_rows": 447,
+  "vocoder_rows": 83,
+  "ema_rows": 364,
+  "tensor_payload_bytes_from_metadata": 1402727336,
+  "header_bytes_inferred_not_read": 62072,
+  "decoder_architecture": "Vocos mel, ConvNeXt 512/1536/8, ISTFT 1024/256",
+  "all_83_vocoder_keys_and_shapes_match": true,
+  "compiled_prefix_mapping": "vocoder._orig_mod. -> vocoder.",
+  "model_free_metadata_preflight": true,
+  "checkpoint_payload_verified": false,
+  "tensor_values_compared": false,
+  "trained_decoder_waveform_verified": false,
+  "commercial_checkpoint_rights_verified": false,
+  "production_or_runtime_approval": false,
+  "metadata_receipt_sha256": "609671dba375700e9d8ba878819995ff61b33dc035dc2222de9bd9d21d030101",
+  "prior_architecture_receipt_sha256": "7587a50ed1bf84cbb433f22f8254cc74aeabbacdcd60ed48042c7ebfb0eed3ea"
+}

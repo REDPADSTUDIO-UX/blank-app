@@ -1,0 +1,9 @@
+{
+  "operation": "Read Modal page, preserve Colab/Cloud Shell tabs and request authentication takeover if login wall remains",
+  "tool_result": "MCP request timed out",
+  "operation_completed_or_takeover_confirmed": false,
+  "partial_completion_unknown": true,
+  "model_or_compute_actions_in_attempt": false,
+  "credentials_submitted": false,
+  "recovery": "Inspect current tabs/login and any pending takeover before repeating anything. Do not submit SSO/account creation or resource launch blindly."
+}

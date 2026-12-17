@@ -1,0 +1,50 @@
+{
+  "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "tmp_free_bytes": 10638061568,
+  "home_free_bytes": 972083200,
+  "memory": [
+    "MemTotal:        8134096 kB",
+    "MemAvailable:    6218604 kB"
+  ],
+  "bubblewrap_present": false,
+  "json_receipts": {
+    "owner-authorization.json": {
+      "approved": true,
+      "authorization": "Explicit owner instruction 2026-12-01",
+      "repo": "ai4bharat/IndicF5",
+      "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+      "file": "model.safetensors",
+      "bytes": 1402789408,
+      "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+      "scope": "download and isolated CPU tensor-only verification",
+      "speech_generation": false,
+      "gpu": false,
+      "production_activation": false
+    },
+    "download-access.json": {
+      "status": "ACCESS_BLOCKED",
+      "error_type": "GatedRepoError",
+      "http_status": 401,
+      "weights_downloaded": false
+    },
+    "verification-scripts.json": {
+      "phase2_f5_authorized_tensor_runner.py": "35145f644a4899618b70c5796cc32b80140ab6a4a78eb6696cf462b45cc56b97",
+      "phase2_f5_tensor_verification.py": "6663f9b0931aad79063ea09c73ed85fbfd78b99f118c033cd15bb84373a6104d",
+      "expected_metadata_sha256": "609671dba375700e9d8ba878819995ff61b33dc035dc2222de9bd9d21d030101"
+    }
+  },
+  "isolation_package": {
+    "official_url": "https://archive.ubuntu.com/ubuntu/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+    "version": "0.9.0-1ubuntu0.3",
+    "expected_sha256": "2461f1beee9cb04c8942739fe1a2b37e7b7c2a3d518f0779dc75f9245baa3094",
+    "expected_bytes": 50436,
+    "scope": "replacement host isolation restoration only",
+    "status": "BLOCKED",
+    "error_type": "URLError",
+    "error": "<urlopen error _ssl.c:983: The handshake operation timed out>"
+  },
+  "host_controller_log": "Traceback (most recent call last):\n  File \"$PRIVATE_WORKSPACE/host-recovery-20261201-3013a3ee/restore_host.py\", line 10, in <module>\n    subprocess.run(['sudo','-n','apt-get','update'],stdout=log,stderr=subprocess.STDOUT,check=True,timeout=120)\n  File \"/usr/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 2141, in _communicate\n    self.wait(timeout=self._remaining_time(endtime))\n  File \"/usr/lib/python3.12/subprocess.py\", line 1264, in wait\n    return self._wait(timeout=timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 2045, in _wait\n    raise TimeoutExpired(self.args, timeout)\nsubprocess.TimeoutExpired: Command '['sudo', '-n', 'apt-get', 'update']' timed out after 119.99996274899996 seconds\nTraceback (most recent call last):\n  File \"$PRIVATE_WORKSPACE/host-recovery-20261201-3013a3ee/sequence.py\", line 2, in <module>\n    subprocess.run([sys.executable,'-B','$PRIVATE_WORKSPACE/host-recovery-20261201-3013a3ee/restore_host.py'],check=True,timeout=360)\n  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', '$PRIVATE_WORKSPACE/host-recovery-20261201-3013a3ee/restore_host.py']' returned non-zero exit status 1.\n",
+  "model_download_started": false,
+  "tensor_worker_started": false,
+  "new_source_files_staged": true
+}

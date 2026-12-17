@@ -1,0 +1,126 @@
+{
+  "repository": "gvisor/gvisor",
+  "release": "release-20261207.4",
+  "tag_object": "e05f70a68815492429b70c00deb5e22cce0c2cc3",
+  "immutable_source_commit": "45c1d7d9be43d6c6f93656c5abe3b507d6073f59",
+  "license_metadata": "Apache-2.0; binary/transitive notice obligations remain separate",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "0fbab5c58efbdf6d31e8085214f2dd821659c03d73cff3ed2b08e98826ea1cd9",
+      "bytes": 14110,
+      "url": "https://raw.githubusercontent.com/gvisor/gvisor/45c1d7d9be43d6c6f93656c5abe3b507d6073f59/LICENSE"
+    },
+    {
+      "path": "runsc/cmd/alias/bwrap/bwrap.go",
+      "sha256": "6e5b0a42c08a5f74aa9e81e73794846eeca8ec7f8a0f75d6d8408cb84d27bbdc",
+      "bytes": 18512,
+      "url": "https://raw.githubusercontent.com/gvisor/gvisor/45c1d7d9be43d6c6f93656c5abe3b507d6073f59/runsc/cmd/alias/bwrap/bwrap.go"
+    },
+    {
+      "path": "runsc/cmd/alias/bwrap/cli.go",
+      "sha256": "ac88a6b03ed1fd175a6cf66f55595300bd63995870be7fead0f634ee4994b03b",
+      "bytes": 19802,
+      "url": "https://raw.githubusercontent.com/gvisor/gvisor/45c1d7d9be43d6c6f93656c5abe3b507d6073f59/runsc/cmd/alias/bwrap/cli.go"
+    },
+    {
+      "path": "pkg/sentry/devices/nvproxy/version.go",
+      "sha256": "1808acb09fa8d8e121183f977dec9a75ece129005c615916cbbc4ccdb6b54ecd",
+      "bytes": 174841,
+      "url": "https://raw.githubusercontent.com/gvisor/gvisor/45c1d7d9be43d6c6f93656c5abe3b507d6073f59/pkg/sentry/devices/nvproxy/version.go"
+    },
+    {
+      "path": "runsc/cli/maincli/maincli.go",
+      "sha256": "3ba0c1716f9577b7a0253fb9541a3a70ae914da9bdac7d0abaa4182be98fc9ea",
+      "bytes": 3391,
+      "url": "https://raw.githubusercontent.com/gvisor/gvisor/45c1d7d9be43d6c6f93656c5abe3b507d6073f59/runsc/cli/maincli/maincli.go"
+    }
+  ],
+  "existing_worker_source_sha256": "55c9c23163b4a66d0d26b9348a03fa66a52f02519c5b0ba2f203e2c8965601aa",
+  "existing_worker_required_flags": [
+    "bind",
+    "cap-drop",
+    "chdir",
+    "dev",
+    "dev-bind",
+    "die-with-parent",
+    "dir",
+    "new-session",
+    "proc",
+    "remount-ro",
+    "ro-bind",
+    "setenv",
+    "tmpfs",
+    "unshare-all",
+    "unshare-net",
+    "unshare-user"
+  ],
+  "pinned_bwrap_personality_flag_constants": [
+    "argv0",
+    "as-pid-1",
+    "bind",
+    "cap-add",
+    "cap-drop",
+    "chdir",
+    "clearenv",
+    "dev",
+    "die-with-parent",
+    "dir",
+    "gid",
+    "help",
+    "hostname",
+    "new-session",
+    "perms",
+    "proc",
+    "ro-bind",
+    "setenv",
+    "share-net",
+    "tmpfs",
+    "uid",
+    "unsetenv",
+    "unshare-all",
+    "unshare-cgroup",
+    "unshare-ipc",
+    "unshare-net",
+    "unshare-pid",
+    "unshare-user",
+    "unshare-uts",
+    "userns",
+    "version"
+  ],
+  "missing_required_flags": [
+    "dev-bind",
+    "remount-ro"
+  ],
+  "drop_flags_to_force_launch": false,
+  "parent_death": {
+    "flag": "die-with-parent",
+    "pinned_source_behavior": "Parsed by parseNoopZeroArg; no PR_SET_PDEATHSIG enforcement; sandbox.Close normal cleanup is not controller-SIGKILL cleanup",
+    "source_lines": [
+      236,
+      513
+    ],
+    "automatic_equivalence": false
+  },
+  "colab_driver": "580.82.07",
+  "colab_driver_exact_entry_in_pinned_nvproxy": false,
+  "branch580_entries": [
+    "580.65.6",
+    "580.95.5",
+    "580.105.8",
+    "580.126.9",
+    "580.126.20",
+    "580.159.3",
+    "580.159.4",
+    "580.167.8",
+    "580.173.2",
+    "580.178.4",
+    "580.196.7",
+    "580.196.11"
+  ],
+  "force_unsupported_driver_or_abi_override": false,
+  "native_bwrap_drop_in_equivalent": false,
+  "binary_downloaded_or_installed": false,
+  "production_backend_changed": false,
+  "assessment_scope": "Exact reviewed release only; not a proof that every future/other gVisor version is incompatible."
+}

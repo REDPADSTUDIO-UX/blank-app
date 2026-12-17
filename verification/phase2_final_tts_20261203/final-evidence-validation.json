@@ -1,0 +1,18 @@
+{
+  "status": "PASS_SOURCE_RECEIPT_BUDGET_AND_MATRIX_CONSISTENCY",
+  "distinct_new_cpu_tests": 14,
+  "tests_passed": 14,
+  "new_boot_kernel_checks": 16,
+  "old_startup_regressions_repeated": false,
+  "source_digest": "8fd7c7557b099c409d35ed82322f1da1734d90136657f480194bcd70d0c838d8",
+  "current_private_binding_matches_final_source": true,
+  "decoder_ledger_and_completion_unchanged": true,
+  "other_17_profile_rows_unchanged": true,
+  "model_free_pass_baseline": 17,
+  "tts_inference_authorized": false,
+  "new_trained_calls": 0,
+  "weights_downloaded_or_hashed": false,
+  "creative_acceptance": false,
+  "phase2_complete": false,
+  "phase3_started": false
+}

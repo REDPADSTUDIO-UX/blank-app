@@ -1,0 +1,10 @@
+{
+  "boot_id": "70117845-8c8e-4600-9aef-66932412c215",
+  "reason_for_new_host_check": "Debian 13.7 and writable procfs differ from historical Debian 13.6/read-only UID-map host",
+  "kernel_contract": "BLOCKED",
+  "exit_code": 1,
+  "model_inference": false,
+  "model_weights_read": false,
+  "gated_source_used": false,
+  "old_11_tests_repeated": false
+}

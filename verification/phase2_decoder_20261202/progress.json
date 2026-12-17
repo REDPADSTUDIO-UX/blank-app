@@ -1,0 +1,35 @@
+{
+  "phase": 2,
+  "base_commit": "c308aceffa82d0bccb6f5003f28f956221ffb02f",
+  "branch": "feature/video-music-editing-studio",
+  "task": "One approved synthetic IndicF5 trained Vocos decoder CPU forward",
+  "status": "PASS_SYNTHETIC_DECODER_SINGLE_APPROVED_FORWARD_COMPLETE",
+  "forward_calls_consumed": 1,
+  "forward_calls_reserved": 1,
+  "approved_ceiling": 1,
+  "remaining_unreserved": 0,
+  "current_boot": "2e9fdb21-112b-4893-a858-832bd56568ee",
+  "checkpoint_available": true,
+  "new_downloads_authorized": false,
+  "trained_forward_completed": true,
+  "new_independent_policy_tests": 5,
+  "new_policy_tests_passed": 5,
+  "model_free_baseline": {
+    "pass": 17,
+    "profiles": 18
+  },
+  "phase2_complete": false,
+  "phase3_started": false,
+  "next_steps": [
+    "Preserve the completed one-shot reservation/result and checkpoint; no retries or further forward calls authorized.",
+    "Commercial provenance, complete TTS reference/consent workflow, trained EMA runtime, GPU and independent listening/artistic acceptance remain separate gates.",
+    "Native Wan secure CUDA host acceptance remains independently blocked. Phase 2 is incomplete; do not start Phase 3."
+  ],
+  "resume_base_commit": "3473ed927f5a33bfbf05507bcf8e4811991388b2",
+  "prepared_at_commit": "1f35e7012d6a9b472c9a09d17e704fac9b0d9ae7",
+  "scoped_research_rights_review": "verification/phase2_indicf5_research_rights_20261202/research-rights-review-v1.json",
+  "commercial_production_cleared": false,
+  "new_independent_scope_tests": 4,
+  "new_scope_tests_passed": 4,
+  "actual_decoder_result": "verification/phase2_indicf5_research_rights_20261202/actual_decoder/completion.json"
+}

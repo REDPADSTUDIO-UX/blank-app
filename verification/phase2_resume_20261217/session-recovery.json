@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-12-17",
+  "branch": "feature/video-music-editing-studio",
+  "remote_head_before_changes": "07e03400a3207f8f55c3d35117471179957a0074",
+  "interrupted_save_already_succeeded": true,
+  "modal": {
+    "previous_uncertain_handoff_resolved_by_actual_observation": true,
+    "callback_status": 401,
+    "callback_error": "OAuth redirect failed with error: access_denied",
+    "raw_oauth_url_or_state_saved": false,
+    "current_page": "https://modal.com/login",
+    "current_page_heading": "Log in to Modal",
+    "authenticated_session": false,
+    "automatic_sso_retry": false,
+    "new_account_terms_token_or_resource_created": false,
+    "next_action": "Owner login to existing Modal account through official page; if no account exists, report that before new-account/resource authorization."
+  },
+  "cloud_shell": {
+    "old_state": "The connection to your Google Cloud Shell was lost.",
+    "normal_reconnect_attempts": 1,
+    "recovered": true,
+    "google_cloud_api_credential_delegation": "Reject selected; terminal recovered without API delegation"
+  },
+  "github_connector": "Authenticated feature-branch reads working",
+  "huggingface": "Existing authenticated session; discussions accessible",
+  "render": "Read-only connector safety inspection; no UI or mutation needed"
+}

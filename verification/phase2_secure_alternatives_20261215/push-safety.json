@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-12-15",
+  "read_only_render_check": true,
+  "service_count": 3,
+  "all_autoDeploy": "no",
+  "all_autoDeployTrigger": "off",
+  "all_preview_generation": "off",
+  "deployment_or_configuration_changed": false,
+  "private_consent_draft_not_in_repository": true
+}

@@ -1,0 +1,39 @@
+{
+  "checked_on": "2026-12-03",
+  "commercial_production_cleared": false,
+  "research_vs_commercial": "The prior one-forward research assessment was narrow and is now consumed; neither its PASS nor its approval authorizes full EMA TTS or commercial production.",
+  "sources": {
+    "34": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/34",
+      "publisher_org_affirms_MIT_and_commercial_intent": true
+    },
+    "43": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/43",
+      "publisher_reply_observed": false
+    },
+    "48": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/48",
+      "publisher_reply_observed": false,
+      "method": "Authenticated official page reloaded 2026-12-03"
+    }
+  },
+  "precise_publisher_confirmations_remaining": [
+    "Was the selected EMA model trained from scratch or initialized from a specific upstream F5/Emilia NC checkpoint? Identify initialization and the basis/scope for the MIT model grant.",
+    "Identify the initialization/training checkpoint and license scope for the exact 83 embedded Vocos tensors in model.safetensors at fb652a96e508091045890dae5bb99fe511facbcf; confirm whether publisher MIT grant covers those trained weights for commercial self-hosted use.",
+    "Identify any additional model/component/dataset-derived restrictions relevant to the intended commercial route. No default reuse of publisher sample reference speakers is proposed."
+  ],
+  "operator_obligations_remaining": [
+    "Preserve upstream MIT/BSD/Apache/PSF notices and complete transitive binary/redistribution review before a commercial delivery.",
+    "Installed soxr LGPL-2.1-or-later and bundled audio libraries need applicable notice/linkage review; installed metadata alone is not full commercial sign-off.",
+    "SNAC is not imported by F5; Encodec remains absent and prohibited on this route. Do not expand clearance from code licenses to unknown checkpoint lineage.",
+    "Current scoped actor/reference/transcript consent and independent human/Producer approval are separate from model licensing."
+  ],
+  "already_verified_not_repeated": [
+    "Exact payload SHA and 447 tensors",
+    "83 strict Vocos state load and one synthetic CPU forward",
+    "LTX auxiliary metadata integrity"
+  ],
+  "new_publisher_posts": 0,
+  "followup": "PUBLISHER_FOLLOWUP_DRAFT.md; PREPARED_NOT_SENT",
+  "legal_position": "Project production gate remains closed pending evidence; not a declaration that all research or all commercial use is legally forbidden."
+}

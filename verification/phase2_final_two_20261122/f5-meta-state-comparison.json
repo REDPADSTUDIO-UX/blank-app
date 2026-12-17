@@ -1,0 +1,10 @@
+{
+  "actual_keys": 447,
+  "publisher_keys": 447,
+  "missing": [],
+  "unexpected": [],
+  "shape_mismatches": {},
+  "all_keys_and_shapes_match": true,
+  "tensor_values_compared": false,
+  "trained_waveform_tested": false
+}

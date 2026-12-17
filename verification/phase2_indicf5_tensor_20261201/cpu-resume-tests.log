@@ -1,0 +1,8 @@
+test_new_boot_cannot_reuse_previous_kernel_or_binding_receipt (tests.test_phase2_f5_tensor_resume.F5TensorResumeTests.test_new_boot_cannot_reuse_previous_kernel_or_binding_receipt) ... ok
+test_only_exact_complete_payload_receipt_can_prevent_duplicate_execution (tests.test_phase2_f5_tensor_resume.F5TensorResumeTests.test_only_exact_complete_payload_receipt_can_prevent_duplicate_execution) ... ok
+test_symlink_and_external_host_receipts_are_rejected (tests.test_phase2_f5_tensor_resume.F5TensorResumeTests.test_symlink_and_external_host_receipts_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

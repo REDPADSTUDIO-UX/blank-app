@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-12-17",
+  "colab": {
+    "notebook": "REDPAD_Stages_1_3_20261115.ipynb",
+    "connected": true,
+    "subscription": "Not subscribed; zero compute units shown",
+    "provider_session_estimate_not_guarantee": "may last up to 4 hours 20 minutes at observed usage",
+    "receipt_observed_at": "2026-12-17T07:35:54.193122+00:00",
+    "existing_readonly_cell_task_label": "phase2-free-host-observation-20261215 (unchanged cell label; observation timestamp is current)",
+    "gpu": "Tesla T4",
+    "total_mib": 15360,
+    "free_mib": 14913,
+    "driver": "580.82.07",
+    "kernel": "6.6.159+",
+    "boot_id": "aaff0117-27f4-45d8-a2db-38f6a590c32e",
+    "host_ram_total_kb": 13286932,
+    "host_ram_available_kb": 11957216,
+    "disk_free_bytes": 120838168576,
+    "process_security": {
+      "CapEff": "00000000a82c25fb",
+      "NoNewPrivs": "0",
+      "Seccomp": "2"
+    },
+    "bwrap_path": null,
+    "approved_cached_files": [],
+    "search_scope": "Existing resource cell searches /content for Qwen3.5-9B-Q4_K_M.gguf, model.safetensors, llama-server",
+    "known_security_failure_repeated": false,
+    "reason": "New VM alone is not proof of changed mount/namespace policy; same kernel/capability/seccomp metadata. Existing fresh-proc mount denial preserved."
+  },
+  "cloud_shell": {
+    "workspace_recovered": true,
+    "free_home_bytes": 235065344,
+    "nvidia_device_count": 0,
+    "checkpoint_stat": {
+      "size": 1402789408,
+      "inode": 167205,
+      "mtime_ns": "1796199655652485626",
+      "mode": "0o400"
+    },
+    "checkpoint_stat_matches_previous_receipt": true,
+    "checkpoint_rehashed_or_downloaded": false,
+    "full_checksum_evidence": "Historical actual payload SHA-256 receipt preserved, not newly measured",
+    "tts_reservation_exists": false
+  },
+  "kaggle": {
+    "existing_notebook_authenticated": true,
+    "runtime": "off (run a cell to start)",
+    "prior_unshare_error": "unshare: unshare failed: Operation not permitted",
+    "unchanged_failed_probe_repeated": false,
+    "new_session_started": false
+  },
+  "eligible_secure_cuda_host_found": false
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "Mocked loader regression; no real tensors, imports, CUDA or speech",
+  "base_commit": "0156a6fc3b5f838c3655849efe2312b7acbc6f55",
+  "test": "tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_non_fp32_cannot_silently_cast_during_strict_load",
+  "before_fix": {
+    "exit_code": 1,
+    "unique_tests": 1,
+    "failing_subcases": [
+      "F16",
+      "BF16",
+      "I64",
+      null
+    ],
+    "reason": "AgentError not raised before load/device move"
+  },
+  "after_fix": {
+    "exit_code": 0,
+    "distinct_focused_tests": 7,
+    "new_tests": 6,
+    "existing_affected_regression": 1,
+    "original_11_tensor_tests_rerun": false,
+    "original_profile_startups_rerun": false
+  }
+}

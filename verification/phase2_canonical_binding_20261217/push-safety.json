@@ -1,0 +1,26 @@
+{
+  "checked_on": "2026-12-17",
+  "read_only": true,
+  "services": [
+    {
+      "id": "srv-dbhfgfijnfac739sjpm0",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previewGeneration": "off"
+    },
+    {
+      "id": "srv-dbhf5vp42hec73ca7bag",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previewGeneration": "off"
+    },
+    {
+      "id": "srv-dbfiesvb9u1s73d2qblg",
+      "autoDeploy": "no",
+      "autoDeployTrigger": "off",
+      "previewGeneration": "off"
+    }
+  ],
+  "mutations": 0,
+  "push_can_trigger_render_deployment": false
+}

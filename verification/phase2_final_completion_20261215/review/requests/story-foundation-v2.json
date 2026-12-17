@@ -1,0 +1,179 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Write original natural Bengali story prose from the supplied existing professional brief. Do not copy another drama or imitate a living writer.\nAsk a central dramatic question requiring a costly protagonist decision. Father supports the job but fears solitude; daughter’s independence is not selfishness.\nGive each major character want, need, fear, contradiction, relationship, internal conflict, observable behavior and emotional change.\nEvery beat changes information, relationships, emotion, stakes, goals or options through a credible cause. Track character knowledge and possessions.\nEarn at least two subtle emotional moments through earlier setup, small human actions and consequences; tragedy or speeches are not automatic emotion.\nInclude one motivated humorous moment from personality, irony, awkwardness or relationship; avoid unrelated jokes.\nUse fair clues and information control for one earned reveal; escalate choices and consequences rather than repeat scenes.\nUse visible action, location or sound for filmability. Flag cultural and economic specifics as hypotheses unless supplied verified sources establish them.\nReturn only the artifact contract. Self-critique is a proposal, never an independent professional score. Preserve exact owner locks and untargeted records.\nYou are generating one bounded section of ONE story. JSON only, minified, no markdown, no thinking. All required schema fields must be present. Be brief to finish within 1536 output tokens. No scores or human-review claims."
+    },
+    {
+      "role": "user",
+      "content": "ORIGINAL BRIEF (unchanged):\nফিরতি টিকিট: ঢাকার কাঁঠালবাগানের ভাড়া বাসায় নীরা (২৭) রাজশাহীতে চাকরি নিতে চায়। বাবা হাসান (৫৮), দর্জি, মেয়ের যাওয়া চান কিন্তু একা থাকার ভয় লুকান। সকালে তিনি ব্যাগের হাতল সারান, বাসের টিকিট লাল টিনের বাক্সে রাখেন। নীরা টিকিট দেখার আগে তার কেনার কথা জানে না। ঘরে পূর্বে জানলা, পশ্চিমে প্রবেশদ্বার, উত্তরে রান্নাঘর। একই সকাল, একই পোশাক ও একটিমাত্র চাবি। পারিবারিক যত্ন কাজে ফুটবে, কৃত্রিম ত্যাগ বা অচেনা উদ্ধারকারী নয়।\nSECTION: foundation\nOnly foundation. Exactly two characters N and H, Nira and Hasan. Be concise: each character value 2-5 Bengali words. Give initial knowledge as short ASCII fact IDs with meaning apparent from the brief. N must NOT initially know ticket bought/hidden. At most FOUR distinct assumptions and FOUR unresolved questions. Never repeat an assumption. No plot event has yet happened beyond the supplied brief. Do not reveal how the story resolves.\nRECOVERY V2 — repair generation instructions, never historical output. Preserve the exact original ফিরতি টিকিট brief.\nUse exactly character IDs N (নীরা) and H (হাসান); actor/knowledge references use those IDs, never N-01/H-01 or names as IDs. Foundation contains no new plot events or resolution.\nDefine and use short ASCII knowledge fact IDs consistently. JOB_RAJ = N wants the Rajshahi job. TICKET_HIDDEN = H has bought the ticket and placed it in the red tin box. ROOM_EAST_WINDOW / ROOM_WEST_DOOR / ROOM_NORTH_KITCHEN describe only the supplied room locks.\ninitial_knowledge must have exactly N and H keys. N may know JOB_RAJ and supplied room facts; N must not know TICKET_HIDDEN, ticket purchase or hiding until a later explicitly shown discovery. H knows his own purchase/hiding. Do not put an unknown fact in N's knowledge using negation or another name.\nN's current behavior must not involve hiding, handling or reacting to the ticket. Both characters have defensible goals: H supports the job, fears solitude; no invented forced departure or illness. Express want/need/fear/contradiction in clear concise Bangladeshi Bengali. emotional_change is a possible arc, not an event already performed.\nDo not invent facts about farmers, jackfruit, city geography, travel frequency, finances or employment. assumptions may be empty. Use only supplied ages, occupation, location and relationship. No story ending yet. Keep the existing JSON schema and all generation limits.\nACTUAL PRIOR GENERATED CONTEXT:\n{}\nEXACT SECTION SCHEMA:\n{\"type\":\"object\",\"additionalProperties\":false,\"required\":[\"assumptions\",\"characters\",\"conflict_stakes\",\"dramatic_question\",\"initial_knowledge\",\"logline\",\"relationship_dynamics\",\"schema_version\",\"theme\",\"unresolved_questions\"],\"properties\":{\"assumptions\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"minLength\":1},\"uniqueItems\":true,\"maxItems\":30},\"characters\":{\"type\":\"array\",\"minItems\":2,\"maxItems\":4,\"items\":{\"type\":\"object\",\"additionalProperties\":false,\"required\":[\"id\",\"want\",\"need\",\"fear\",\"contradiction\",\"relationship\",\"internal_conflict\",\"behavior\",\"emotional_change\",\"name\",\"biography\"],\"properties\":{\"id\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"want\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"need\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"fear\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"contradiction\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"relationship\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"internal_conflict\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"behavior\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"emotional_change\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"name\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":1500},\"biography\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":1500}}}},\"conflict_stakes\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"dramatic_question\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"initial_knowledge\":{\"type\":\"object\",\"additionalProperties\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"minLength\":1},\"uniqueItems\":true,\"maxItems\":30}},\"logline\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"relationship_dynamics\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"schema_version\":{\"const\":1},\"theme\":{\"type\":\"string\",\"minLength\":1,\"maxLength\":2500},\"unresolved_questions\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"minLength\":1},\"uniqueItems\":true,\"maxItems\":30}}}"
+    }
+  ],
+  "max_tokens": 1536,
+  "temperature": 0.7,
+  "seed": 117,
+  "stream": false,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "cache_prompt": false,
+  "response_format": {
+    "type": "json_schema",
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assumptions",
+        "characters",
+        "conflict_stakes",
+        "dramatic_question",
+        "initial_knowledge",
+        "logline",
+        "relationship_dynamics",
+        "schema_version",
+        "theme",
+        "unresolved_questions"
+      ],
+      "properties": {
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "maxItems": 4
+        },
+        "characters": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "want",
+              "need",
+              "fear",
+              "contradiction",
+              "relationship",
+              "internal_conflict",
+              "behavior",
+              "emotional_change",
+              "name",
+              "biography"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "want": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "need": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "fear": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "contradiction": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "relationship": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "internal_conflict": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "behavior": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "emotional_change": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1500
+              },
+              "biography": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1500
+              }
+            }
+          }
+        },
+        "conflict_stakes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "dramatic_question": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "initial_knowledge": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "maxItems": 30
+          }
+        },
+        "logline": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "relationship_dynamics": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "theme": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "unresolved_questions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "maxItems": 4
+        }
+      }
+    }
+  },
+  "repeat_penalty": 1.08
+}

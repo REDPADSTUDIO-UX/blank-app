@@ -1,0 +1,63 @@
+{
+  "scope": "AST and configuration inspection only; no imports or execution of selected source",
+  "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "files": {
+    "model.py": {
+      "bytes": 5774,
+      "sha256": "64ae04ffd86ba942de8342229a2883a915b54d74e21717b0cee2b13782df4c60",
+      "selected_constructor_calls": [
+        {
+          "name": "infer_process",
+          "literal_keywords": {
+            "mel_spec_type": "vocos"
+          }
+        }
+      ],
+      "model_py_executed": false
+    },
+    "config.json": {
+      "bytes": 350,
+      "sha256": "9d2bc0d96078b6914e9d77d3b7236c473fa11220a12b7ac0e3fdd148d0533591",
+      "config": {
+        "architectures": [
+          "INF5Model"
+        ],
+        "auto_map": {
+          "AutoConfig": "model.INF5Config",
+          "AutoModel": "model.INF5Model"
+        },
+        "ckpt_path": "checkpoints/model_best.pt",
+        "model_type": "inf5",
+        "remove_sil": true,
+        "speed": 1.0,
+        "torch_dtype": "float32",
+        "transformers_version": "4.49.0",
+        "vocab_path": "checkpoints/vocab.txt"
+      }
+    },
+    "f5_tts/model/modules.py": {
+      "bytes": 21737,
+      "sha256": "f72f28273af28cd3f31c660ff7d18136e250e29f1c3b3d3c29440d3bca08a619",
+      "selected_constructor_calls": [],
+      "model_py_executed": false
+    },
+    "f5_tts/infer/utils_infer.py": {
+      "bytes": 18459,
+      "sha256": "8caa6090a0d2ea6a81d17152977b045d4aeca74e16e5c3adf751c2e99ef806b7",
+      "selected_constructor_calls": [
+        {
+          "name": "CFM",
+          "literal_keywords": {}
+        }
+      ],
+      "model_py_executed": false
+    }
+  },
+  "retained_runtime_dependency_facts": {
+    "vocos": "0.1.0+redpad.mel1",
+    "torch": "2.7.1+cpu",
+    "torchaudio": "2.7.1+cpu",
+    "encodec_present": false,
+    "dependency_count": 79
+  }
+}

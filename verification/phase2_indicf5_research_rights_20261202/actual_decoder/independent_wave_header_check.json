@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "format": "IEEE_FLOAT_32",
+  "sample_rate": 24000,
+  "channels": 1,
+  "samples": 24576,
+  "bytes": 98360,
+  "sha256": "e6cd24335cd43d545a742bc4514c825accee72e7f375746af1499dfede37106f",
+  "wave_path": "/home/rbpritam04/redpad-phase2-private-20261122/f5-decoder-bounded-20261202/actual-decoder-output/synthetic-decoder.wav",
+  "checkpoint_identity_unchanged": true,
+  "checkpoint_rehashed": false
+}

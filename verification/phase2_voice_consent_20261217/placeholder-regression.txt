@@ -1,0 +1,6 @@
+test_unfilled_confirmation_templates_cannot_create_consent (tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_unfilled_confirmation_templates_cannot_create_consent) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.016s
+
+OK

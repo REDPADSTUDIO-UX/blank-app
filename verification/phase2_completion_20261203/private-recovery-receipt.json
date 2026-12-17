@@ -1,0 +1,29 @@
+{
+  "observed_boot_id": "7a54553b-745e-4630-aad1-bdff34609878",
+  "same_boot_as_previous_security_receipt": true,
+  "current_boot_kernel_checks_repeated": false,
+  "checkpoint": {
+    "bytes": 1402789408,
+    "inode": 167205,
+    "mtime_ns": 1796199655652485600,
+    "identity_matches_prior_verified_file": true,
+    "payload_read_hashed_or_downloaded": false
+  },
+  "retained_checksum_receipt_sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "device_nodes": [],
+  "research_audio_files_observed": [
+    "f5-decoder-bounded-20261202/actual-decoder-output/synthetic-decoder.wav"
+  ],
+  "searched_authorized_research_directories": [
+    "f5-decoder-bounded-20261202",
+    "f5-payload-verification-20261201",
+    "phase2-final-20261203-7a54553b"
+  ],
+  "reference_status": "Owner explicitly confirmed no reference voice/consent submitted after the private research scan",
+  "historical_decoder": {
+    "actual_forward_calls": 1,
+    "remaining_calls": 0,
+    "completion_receipt_sha256": "60d508c08f71277b3e5fdd396f7fd2f9a51d7678990d6f455c9721fd806aa382"
+  },
+  "historical_447_tensor_test_repeated": false
+}

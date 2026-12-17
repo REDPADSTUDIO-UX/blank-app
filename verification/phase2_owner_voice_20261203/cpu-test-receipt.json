@@ -1,0 +1,58 @@
+{
+  "original_execution_date": "2026-12-03",
+  "recovery_save_date": "2026-12-15",
+  "recovered_results_source": "Prior successful tool outputs in this interrupted Work conversation; raw transient tool store was lost. These are recovered observations, not freshly executed logs.",
+  "recovered_distinct_tests": [
+    {
+      "test_id": "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_real_existing_reference_consent_and_preparation_apis_are_idempotent",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_owner_declaration_cannot_be_inferred_or_truthy",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_wrong_bytes_and_changed_transcript_do_not_rewrite_identity",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_revoked_consent_cannot_be_restored_by_repeating_intake",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_reference_version_change_invalidates_registered_consent",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_no_symlink_or_nonprivate_project_can_receive_voice",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_forward_readiness.ForwardReadinessTests.test_loaded_state_with_unmaterialized_transient_buffer_is_rejected",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_forward_readiness.ForwardReadinessTests.test_cpu_and_other_device_cannot_be_silent_fallback",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_forward_readiness.ForwardReadinessTests.test_precision_training_or_missing_buffer_cannot_pass",
+      "result": "PASS"
+    },
+    {
+      "test_id": "tests.test_phase2_f5_forward_readiness.ForwardReadinessTests.test_only_materialized_eval_fp32_fixture_passes_guard_without_forward",
+      "result": "PASS"
+    }
+  ],
+  "recovered_tests_rerun": false,
+  "new_quality_block_test": {
+    "test_id": "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_archived_cut_reference_blocks_consent_and_prepared_request",
+    "result": "PASS",
+    "exit_code": 0,
+    "elapsed_seconds": 0.127,
+    "new_execution_date": "2026-12-15"
+  },
+  "distinct_new_test_ids_total": 11,
+  "actual_model_forward": false,
+  "authored_fixture_audio_is_professional_evidence": false
+}

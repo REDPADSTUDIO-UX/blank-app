@@ -1,0 +1,2926 @@
+{
+  "repo": "ai4bharat/IndicF5",
+  "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+  "path": "model.safetensors",
+  "bytes": 1402789408,
+  "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+  "source": "Authenticated Hugging Face pinned file view and raw Git-LFS pointer; metadata only",
+  "tensors": {
+    "ema_model._orig_mod.transformer.input_embed.conv_pos_embed.conv1d.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.input_embed.conv_pos_embed.conv1d.0.weight": {
+      "shape": [
+        1024,
+        64,
+        31
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.input_embed.conv_pos_embed.conv1d.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.input_embed.conv_pos_embed.conv1d.2.weight": {
+      "shape": [
+        1024,
+        64,
+        31
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.input_embed.proj.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.input_embed.proj.weight": {
+      "shape": [
+        1024,
+        712
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.rotary_embed.inv_freq": {
+      "shape": [
+        32
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_embed.weight": {
+      "shape": [
+        2546,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.grn.beta": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.grn.gamma": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.pwconv1.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.pwconv1.weight": {
+      "shape": [
+        1024,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.0.pwconv2.weight": {
+      "shape": [
+        512,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.grn.beta": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.grn.gamma": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.pwconv1.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.pwconv1.weight": {
+      "shape": [
+        1024,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.1.pwconv2.weight": {
+      "shape": [
+        512,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.grn.beta": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.grn.gamma": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.pwconv1.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.pwconv1.weight": {
+      "shape": [
+        1024,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.2.pwconv2.weight": {
+      "shape": [
+        512,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.grn.beta": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.grn.gamma": {
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.pwconv1.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.pwconv1.weight": {
+      "shape": [
+        1024,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.text_embed.text_blocks.3.pwconv2.weight": {
+      "shape": [
+        512,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.time_embed.time_mlp.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.time_embed.time_mlp.0.weight": {
+      "shape": [
+        1024,
+        256
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.time_embed.time_mlp.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.time_embed.time_mlp.2.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.norm_out.linear.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.norm_out.linear.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.proj_out.bias": {
+      "shape": [
+        100
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.proj_out.weight": {
+      "shape": [
+        100,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.0.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.1.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.2.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.3.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.4.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.5.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.6.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.7.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.8.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.9.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.10.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.11.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.12.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.13.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.14.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.15.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.16.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.17.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.18.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.19.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.20.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_k.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_k.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_out.0.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_out.0.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_q.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_q.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_v.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn.to_v.weight": {
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn_norm.linear.bias": {
+      "shape": [
+        6144
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.attn_norm.linear.weight": {
+      "shape": [
+        6144,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.ff.ff.0.0.bias": {
+      "shape": [
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.ff.ff.0.0.weight": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.ff.ff.2.bias": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "ema_model._orig_mod.transformer.transformer_blocks.21.ff.ff.2.weight": {
+      "shape": [
+        1024,
+        2048
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.embed.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.embed.weight": {
+      "shape": [
+        512,
+        100,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.0.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.1.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.2.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.3.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.4.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.5.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.6.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.dwconv.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.dwconv.weight": {
+      "shape": [
+        512,
+        1,
+        7
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.gamma": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.pwconv1.bias": {
+      "shape": [
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.pwconv1.weight": {
+      "shape": [
+        1536,
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.pwconv2.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.convnext.7.pwconv2.weight": {
+      "shape": [
+        512,
+        1536
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.final_layer_norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.final_layer_norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.norm.bias": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.backbone.norm.weight": {
+      "shape": [
+        512
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.feature_extractor.mel_spec.mel_scale.fb": {
+      "shape": [
+        513,
+        100
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.feature_extractor.mel_spec.spectrogram.window": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.head.istft.window": {
+      "shape": [
+        1024
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.head.out.bias": {
+      "shape": [
+        1026
+      ],
+      "dtype": "F32"
+    },
+    "vocoder._orig_mod.head.out.weight": {
+      "shape": [
+        1026,
+        512
+      ],
+      "dtype": "F32"
+    }
+  },
+  "weights_downloaded": false,
+  "trained_decoder_executed": false
+}

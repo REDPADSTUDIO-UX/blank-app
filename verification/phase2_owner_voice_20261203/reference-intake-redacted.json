@@ -1,0 +1,45 @@
+{
+  "task_id": "9da4ec44c4954f4e8f50cb57946fc80e",
+  "task_revision": 0,
+  "agent_run_id": "971f255a98784dc790b66070ba27e44f",
+  "stage_id": "9a589eb63cf7d8cd1038900af92793b0720c8a609f8c8f4aba16dbd4e8ecfb60",
+  "prepared_id": "e27bb22b17ecdf5af79d287bb287a2dd68d22ca84b79daebc74fed5b2173669e",
+  "audio_reference": {
+    "id": "efa13a3cb01c46c28a5e72b917d00e35",
+    "version": 1
+  },
+  "consent_reference": {
+    "id": "8da438dc378547698ca31b6b87bede0e",
+    "version": 1
+  },
+  "consent_id": "0685541ff6bbd05b02c41d6496255d96c2d28320fac9abb771626ab65f275d19",
+  "audio_sha256": "547e20051450f995114ac89d33baa58f5f1a76ee1850676062593abd7a412dc0",
+  "transcript_sha256": "056479c264d8f162fac3de01bfac4bf8ac7000fb92322e5e3e9af3610a5a2fe9",
+  "transcript_source": "Owner-provided; not independent ASR/listening",
+  "speaker_identity": "Owner self-declaration only; no biometric verification",
+  "listening_acceptance": false,
+  "inference_executed": false,
+  "tts_job_reserved": false,
+  "store_location": "PRIVATE_LOCAL_RESEARCH_STAGE",
+  "current_reference": {
+    "original_audio_sha256": "547e20051450f995114ac89d33baa58f5f1a76ee1850676062593abd7a412dc0",
+    "historical_audio_version": 1,
+    "current_audio_version": 2,
+    "current_archived": true,
+    "original_bytes_unchanged": true,
+    "permission_revoked_by_owner": false,
+    "quality_reason": "Owner says ending cut or uncertain; sample must not be used",
+    "checks": {
+      "old_consent_currently_eligible": false,
+      "old_prepared_request_currently_eligible": false
+    },
+    "tts_reserved": false,
+    "inference_executed": false,
+    "storage": "PRIVATE_LOCAL_RESEARCH_STAGE_ONLY; Cloud Shell upload not completed"
+  },
+  "historical_consent_only": true,
+  "current_consent_binding": "BLOCKED_ARCHIVED_REFERENCE_VERSION",
+  "persistent_cloudshell_upload": "NOT_COMPLETED",
+  "private_record_published": false,
+  "independent_transcription_or_listening": false
+}

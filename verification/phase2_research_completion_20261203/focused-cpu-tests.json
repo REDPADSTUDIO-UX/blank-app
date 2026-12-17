@@ -1,0 +1,29 @@
+{
+  "first_run": {
+    "distinct_tests": 6,
+    "new_tests": 3,
+    "affected_existing_tests": 3,
+    "reason_for_existing_rechecks": "Exact shared constructor changed; no unrelated or unchanged-source suite rerun",
+    "exit_code": 0,
+    "output": "test_commercial_clearance_does_not_replace_research_rights (tests.test_phase2_f5_research_ema.ResearchEMATests.test_commercial_clearance_does_not_replace_research_rights) ... ok\ntest_no_forward_load_worker_has_no_sampling_or_vocoder_entry (tests.test_phase2_f5_research_ema.ResearchEMATests.test_no_forward_load_worker_has_no_sampling_or_vocoder_entry) ... ok\ntest_one_constructor_preserves_exact_native_architecture (tests.test_phase2_f5_research_ema.ResearchEMATests.test_one_constructor_preserves_exact_native_architecture) ... ok\ntest_f5_fixed_structure_fp32_strict_load_with_fake_classes_only (tests.test_selected_voice_binding.SelectedVoiceTests.test_f5_fixed_structure_fp32_strict_load_with_fake_classes_only) ... ok\ntest_non_fp32_cannot_silently_cast_during_strict_load (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_non_fp32_cannot_silently_cast_during_strict_load) ... ok\ntest_fp32_preserves_strict_mapping_and_existing_device_contract (tests.test_phase2_f5_precision_runtime.F5PrecisionRuntimeTests.test_fp32_preserves_strict_mapping_and_existing_device_contract) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.060s\n\nOK\n",
+    "inference": false
+  },
+  "controller_recovery": {
+    "chunk_id": "b4741c",
+    "wall_time_seconds": 0.268208078,
+    "exit_code": 0,
+    "original_token_count": 173,
+    "output": "test_completed_load_is_recovered_without_another_launch (tests.test_phase2_f5_research_ema.LoadControllerRecoveryTests.test_completed_load_is_recovered_without_another_launch) ... ok\ntest_source_tampering_fails_before_resources_or_checkpoint_access (tests.test_phase2_f5_research_ema.LoadControllerRecoveryTests.test_source_tampering_fails_before_resources_or_checkpoint_access) ... ok\ntest_unresolved_attempt_blocks_retry_without_releasing_reservation (tests.test_phase2_f5_research_ema.LoadControllerRecoveryTests.test_unresolved_attempt_blocks_retry_without_releasing_reservation) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.008s\n\nOK\n"
+  },
+  "changed_v2_rechecks": {
+    "chunk_id": "0bc434",
+    "wall_time_seconds": 0.126994106,
+    "exit_code": 0,
+    "original_token_count": 218,
+    "output": "test_completed_load_is_recovered_without_another_launch (tests.test_phase2_f5_research_ema.LoadControllerRecoveryTests.test_completed_load_is_recovered_without_another_launch) ... ok\ntest_source_tampering_fails_before_resources_or_checkpoint_access (tests.test_phase2_f5_research_ema.LoadControllerRecoveryTests.test_source_tampering_fails_before_resources_or_checkpoint_access) ... ok\ntest_unresolved_attempt_blocks_retry_without_releasing_reservation (tests.test_phase2_f5_research_ema.LoadControllerRecoveryTests.test_unresolved_attempt_blocks_retry_without_releasing_reservation) ... ok\ntest_no_forward_load_worker_has_no_sampling_or_vocoder_entry (tests.test_phase2_f5_research_ema.ResearchEMATests.test_no_forward_load_worker_has_no_sampling_or_vocoder_entry) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.010s\n\nOK\n"
+  },
+  "distinct_test_ids": 9,
+  "new_distinct": 6,
+  "affected_existing_distinct": 3,
+  "new_pass_count_not_inflated_by_reruns": true
+}

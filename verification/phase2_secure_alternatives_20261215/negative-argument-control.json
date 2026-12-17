@@ -1,0 +1,9 @@
+{
+  "command": "python -B experiments/phase2_isolation_feature_query.py --install-filter",
+  "exit_code": 1,
+  "stderr": "No configurable syscall, policy or worker arguments allowed.\n",
+  "stdout_empty": true,
+  "result": "PASS_REJECTED_BEFORE_QUERY_CHILD",
+  "new_policy_or_filter": false,
+  "model_calls": 0
+}

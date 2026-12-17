@@ -1,0 +1,11 @@
+test_changed_candidate_and_missing_attribution_cannot_be_packaged (tests.test_phase2_f5_final_contract.F5FinalContractTests.test_changed_candidate_and_missing_attribution_cannot_be_packaged) ... ok
+test_changed_decoder_shape_and_mixed_prefix_rejected (tests.test_phase2_f5_final_contract.F5FinalContractTests.test_changed_decoder_shape_and_mixed_prefix_rejected) ... ok
+test_checkpoint_identity_cannot_be_inferred_from_matching_shapes (tests.test_phase2_f5_final_contract.F5FinalContractTests.test_checkpoint_identity_cannot_be_inferred_from_matching_shapes) ... ok
+test_distinct_mit_fork_has_no_encodec_or_automatic_loader (tests.test_phase2_f5_final_contract.F5FinalContractTests.test_distinct_mit_fork_has_no_encodec_or_automatic_loader) ... ok
+test_incomplete_and_wrong_precision_metadata_are_rejected (tests.test_phase2_f5_final_contract.F5FinalContractTests.test_incomplete_and_wrong_precision_metadata_are_rejected) ... ok
+test_successful_metadata_cannot_authorize_trained_or_commercial_runtime (tests.test_phase2_f5_final_contract.F5FinalContractTests.test_successful_metadata_cannot_authorize_trained_or_commercial_runtime) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK
