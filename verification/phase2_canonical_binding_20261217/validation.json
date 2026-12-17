@@ -1,0 +1,25 @@
+{
+  "kind": "New transport snapshot/evidence consistency; not model/creative acceptance",
+  "passed": 13,
+  "failed": 0,
+  "checks": [
+    "new local migration preserved IDs and actual consent getter",
+    "replacement boot16 real boundary checks pass",
+    "sealed final private ZIP exact identity",
+    "all sealed ZIP members match exact hashes/sizes",
+    "canonical authorization/budget/weights excluded",
+    "no remote delivery invented",
+    "all counts and budgets unchanged",
+    "no premature phases or acceptance",
+    "Render safety flags off",
+    "production/model worker source unchanged",
+    "new report relative links resolve",
+    "no private audio/db/archive or transcript included as safe evidence",
+    "private saved artifact identity retained"
+  ],
+  "new_boot_actual_security_checks": 16,
+  "new_migration_exercise": "PASS after two preserved preparation/dependency failures",
+  "new_model_calls": 0,
+  "old_completed_model_tests_repeated": false,
+  "canonical_remote_binding_verified": false
+}

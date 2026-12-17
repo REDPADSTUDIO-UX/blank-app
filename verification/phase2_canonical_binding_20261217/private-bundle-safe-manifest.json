@@ -1,0 +1,14 @@
+{
+  "kind": "PRIVATE_SEALED_REFERENCE_TRANSFER_BUNDLE_NOT_REMOTE_BINDING",
+  "archive": "REDPAD_Private_Canonical_Reference_Bundle_v2_20261217.zip",
+  "bytes": 744468,
+  "sha256": "da24d501690bc57a4e9417a3b748a2c2b8fbb6ef66be4b371944b566305b933c",
+  "member_count": 158,
+  "public_code_commit": "3ff2b0fc12f02e90d4b25cee84615abebb8093d1",
+  "state_files": 4,
+  "canonical_authorization_reservation_old_decoder_ledgers_included": false,
+  "gated_source_weights_or_credentials_included": false,
+  "private_voice_and_consent_present": true,
+  "public_distribution_allowed": false,
+  "recipient_upload_completed": false
+}

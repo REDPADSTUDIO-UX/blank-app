@@ -142,12 +142,12 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "79771f6fa8ff56050b7d71a2f12e36de8697056e",
-    "progress": "verification/phase2_voice_consent_20261217/progress.json",
-    "report": "PHASE2_VOICE_CONSENT_REGISTRATION_20261217_BN.md",
-    "model_free_acceptance": "17/18 preserved",
-    "tts_research_authorization": "0/1; actual new task-scoped owner consent/private prepared request registered; canonical transfer/source binding and secure CUDA remain blocked",
-    "security_changes": "No isolation/runtime replacement; exact form-placeholder input rejection only",
+    "base_commit": "3ff2b0fc12f02e90d4b25cee84615abebb8093d1",
+    "progress": "verification/phase2_canonical_binding_20261217/progress.json",
+    "report": "PHASE2_CANONICAL_BINDING_20261217_BN.md",
+    "model_free_acceptance": "17/18 preserved; changed-boot16 security checks PASS",
+    "tts_research_authorization": "0/1; consent preserved, sealed private snapshot migration rehearsal PASS, remote transfer blocked by Chrome file upload permission",
+    "security_changes": "No isolation policy/backend changes; cached official bwrap restored on replacement boot",
     "phase3_started": false
   },
   "verified_continuation_history": [
@@ -211,6 +211,15 @@
       "model_free_acceptance": "17/18 preserved; no model startup or current-boot accepted security tests repeated",
       "tts_research_authorization": "0/1 unchanged; one review-only segment prepared privately, listening/exact transcript/fresh consent and secure CUDA pending",
       "security_changes": "None; Modal exact OAuth boundary and further provider eligibility investigated read-only",
+      "phase3_started": false
+    },
+    {
+      "base_commit": "79771f6fa8ff56050b7d71a2f12e36de8697056e",
+      "progress": "verification/phase2_voice_consent_20261217/progress.json",
+      "report": "PHASE2_VOICE_CONSENT_REGISTRATION_20261217_BN.md",
+      "model_free_acceptance": "17/18 preserved",
+      "tts_research_authorization": "0/1; actual new task-scoped owner consent/private prepared request registered; canonical transfer/source binding and secure CUDA remain blocked",
+      "security_changes": "No isolation/runtime replacement; exact form-placeholder input rejection only",
       "phase3_started": false
     }
   ]
