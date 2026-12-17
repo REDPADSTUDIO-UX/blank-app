@@ -142,12 +142,12 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "779b168d5da3f9fbf12d0356124335e99b4e6e0d",
-    "progress": "verification/phase2_host_reference_20261217/progress.json",
-    "report": "PHASE2_HOST_REFERENCE_CONTINUATION_20261217_BN.md",
-    "model_free_acceptance": "17/18 preserved; no model startup or current-boot accepted security tests repeated",
-    "tts_research_authorization": "0/1 unchanged; one review-only segment prepared privately, listening/exact transcript/fresh consent and secure CUDA pending",
-    "security_changes": "None; Modal exact OAuth boundary and further provider eligibility investigated read-only",
+    "base_commit": "79771f6fa8ff56050b7d71a2f12e36de8697056e",
+    "progress": "verification/phase2_voice_consent_20261217/progress.json",
+    "report": "PHASE2_VOICE_CONSENT_REGISTRATION_20261217_BN.md",
+    "model_free_acceptance": "17/18 preserved",
+    "tts_research_authorization": "0/1; actual new task-scoped owner consent/private prepared request registered; canonical transfer/source binding and secure CUDA remain blocked",
+    "security_changes": "No isolation/runtime replacement; exact form-placeholder input rejection only",
     "phase3_started": false
   },
   "verified_continuation_history": [
@@ -202,6 +202,15 @@
       "model_free_acceptance": "17/18 preserved; replacement CPU host 16 boundary checks PASS",
       "tts_research_authorization": "0/1 unchanged; original transcript received, complete segment/new consent and secure CUDA pending",
       "security_changes": "No backend/policy change; cached official bwrap restored on new private CPU boot",
+      "phase3_started": false
+    },
+    {
+      "base_commit": "779b168d5da3f9fbf12d0356124335e99b4e6e0d",
+      "progress": "verification/phase2_host_reference_20261217/progress.json",
+      "report": "PHASE2_HOST_REFERENCE_CONTINUATION_20261217_BN.md",
+      "model_free_acceptance": "17/18 preserved; no model startup or current-boot accepted security tests repeated",
+      "tts_research_authorization": "0/1 unchanged; one review-only segment prepared privately, listening/exact transcript/fresh consent and secure CUDA pending",
+      "security_changes": "None; Modal exact OAuth boundary and further provider eligibility investigated read-only",
       "phase3_started": false
     }
   ]

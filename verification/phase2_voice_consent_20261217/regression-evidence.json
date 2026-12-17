@@ -1,0 +1,22 @@
+{
+  "distinct_new_test_ids": [
+    "tests.test_phase2_f5_owner_reference.OwnerReferenceIntakeTests.test_unfilled_confirmation_templates_cannot_create_consent"
+  ],
+  "new_test_count": 1,
+  "subcases_per_test": 2,
+  "before_fix": {
+    "exit_code": 1,
+    "failure_count": 2,
+    "observed_defect": "Known unfilled transcript template was accepted and could create authored-fixture consent; following placeholder reached immutable identity mismatch instead of input rejection"
+  },
+  "after_fix": {
+    "exit_code": 0,
+    "pass_count": 1,
+    "receipt": "placeholder-regression.txt"
+  },
+  "completed_older_tests_repeated": false,
+  "red_green_runs_not_counted_as_distinct_tests": true,
+  "trained_model_or_human_voice_used_in_unit_test": false,
+  "actual_owner_registration_separate": "actual-registration-safe.json",
+  "fix_scope": "Reject two exact published confirmation-form sentinels before any private directory, DB or consent creation; no transcription inference or autoapproval"
+}

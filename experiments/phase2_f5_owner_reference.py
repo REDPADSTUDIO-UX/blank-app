@@ -30,6 +30,11 @@ def register(private_root, original, *, expected_sha256, transcript, declaration
         raise AgentError('Exact explicit human owner/reference/research declaration required.')
     if not isinstance(transcript,str) or not transcript.strip() or len(transcript)>1000:
         raise AgentError('Original owner-confirmed verbatim transcript required.')
+    if transcript.strip() in (
+        '[এখানে ৫.২০ সেকেন্ডের অডিওতে বলা কথাগুলো লিখুন]',
+        '[মালিক পূরণ করবেন]',
+    ):
+        raise AgentError('Placeholder is not an owner-confirmed verbatim transcript.')
     root = Path(private_root).absolute(); original = Path(original).absolute()
     if root.is_relative_to(REPO) or any(p.is_symlink() for p in (root,*root.parents)):
         raise AgentError('Private research root outside the Git repository required.')

@@ -47,6 +47,18 @@ class OwnerReferenceIntakeTests(unittest.TestCase):
             with self.assertRaises(AgentError):self.ingest(declaration=altered)
         self.assertFalse(self.root.exists())
 
+    def test_unfilled_confirmation_templates_cannot_create_consent(self):
+        # A checked human declaration must not turn a pasted form instruction
+        # into a voice transcript, database record or prepared model request.
+        for transcript in (
+            '[এখানে ৫.২০ সেকেন্ডের অডিওতে বলা কথাগুলো লিখুন]',
+            '  [মালিক পূরণ করবেন]  ',
+        ):
+            with self.subTest(transcript=transcript):
+                with self.assertRaisesRegex(AgentError,'[Pp]laceholder'):
+                    self.ingest(transcript=transcript)
+                self.assertFalse(self.root.exists())
+
     def test_wrong_bytes_and_changed_transcript_do_not_rewrite_identity(self):
         with self.assertRaises(AgentError):self.ingest(expected_sha256='0'*64)
         record=self.ingest();before=(self.root/'owner-reference-registration.json').read_bytes()

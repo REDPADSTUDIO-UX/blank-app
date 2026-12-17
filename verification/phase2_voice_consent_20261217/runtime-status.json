@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-17",
+  "boot": "e77ca99e-ed1d-463f-a3b3-dbeb948ac85d",
+  "canonical_authorization_exists": true,
+  "canonical_tts_reservation_exists": false,
+  "nvidia_device_count": 0,
+  "model_loaded": false,
+  "forward_executed": false,
+  "security_suite_repeated": false,
+  "canonical_host_audio_and_consent_transfer_completed": false,
+  "modal_current_state": "GitHub Authorize Modal page; email-read permission not confirmed; transient disabled button did not prove success, later enabled again",
+  "modal_authorize_clicked_by_agent": false,
+  "new_resource_created": false
+}
