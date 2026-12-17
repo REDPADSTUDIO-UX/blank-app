@@ -1,0 +1,24 @@
+{
+  "kind": "New evidence consistency validation; not model inference/unit-suite/creative review",
+  "checks": [
+    "new boundary receipt has 16 actual PASS lines and exit0",
+    "private checkpoint current stat matches retained historical receipt",
+    "actual TTS reservation absent; prior decoder and Story budgets unchanged",
+    "no inference or weight download claimed",
+    "no Phase3 or professional acceptance invented",
+    "18 profile claims preserve prior 17/18 baseline",
+    "Render auto deploy/preview flags remain off",
+    "central pointer resolves new report/progress",
+    "new report relative links resolve",
+    "owner transcript stored privately with exact content hash; no consent fabricated",
+    "new public evidence excludes voice transcript and OAuth callback/state",
+    "application source unchanged"
+  ],
+  "passed": 12,
+  "failed": 0,
+  "new_boot_actual_boundary_checks": 16,
+  "previous_model_tests_repeated": false,
+  "model_calls": 0,
+  "review_package": "Existing December15 archive unchanged; not reassembled",
+  "human_review_performed": false
+}

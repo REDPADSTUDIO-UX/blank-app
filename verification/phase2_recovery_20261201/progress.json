@@ -142,12 +142,12 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "21da63e35699dc735f9068c70cebbe91aade18da",
-    "progress": "verification/phase2_secure_alternatives_20261215/progress.json",
-    "report": "PHASE2_SECURE_ALTERNATIVES_RESULTS_BN.md",
-    "model_free_acceptance": "17/18 preserved; no repeated accepted tests",
-    "tts_research_authorization": "0/1 unchanged; original reference confirmation and valid consent/CUDA gates pending",
-    "security_changes": "Not approved or implemented; read-only feature queries and exact pinned interoperability audit only",
+    "base_commit": "07e03400a3207f8f55c3d35117471179957a0074",
+    "progress": "verification/phase2_resume_20261217/progress.json",
+    "report": "PHASE2_RECOVERY_20261217_REPORT_BN.md",
+    "model_free_acceptance": "17/18 preserved; replacement CPU host 16 boundary checks PASS",
+    "tts_research_authorization": "0/1 unchanged; original transcript received, complete segment/new consent and secure CUDA pending",
+    "security_changes": "No backend/policy change; cached official bwrap restored on new private CPU boot",
     "phase3_started": false
   },
   "verified_continuation_history": [
@@ -184,6 +184,15 @@
       "report": "PHASE2_AUTONOMOUS_COMPLETION_RESULTS_BN.md",
       "model_free_acceptance": "17/18 preserved; Native Wan secure CUDA blocked",
       "tts_research_authorization": "0/1; retained checkpoint and original AAC recovered, complete4–6s reference/consent and compatible secure CUDA/resource gates pending",
+      "phase3_started": false
+    },
+    {
+      "base_commit": "21da63e35699dc735f9068c70cebbe91aade18da",
+      "progress": "verification/phase2_secure_alternatives_20261215/progress.json",
+      "report": "PHASE2_SECURE_ALTERNATIVES_RESULTS_BN.md",
+      "model_free_acceptance": "17/18 preserved; no repeated accepted tests",
+      "tts_research_authorization": "0/1 unchanged; original reference confirmation and valid consent/CUDA gates pending",
+      "security_changes": "Not approved or implemented; read-only feature queries and exact pinned interoperability audit only",
       "phase3_started": false
     }
   ]

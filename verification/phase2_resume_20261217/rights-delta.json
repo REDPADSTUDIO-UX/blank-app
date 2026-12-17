@@ -1,0 +1,30 @@
+{
+  "checked_on": "2026-12-17",
+  "existing_scoped_research_eligibility": "verification/phase2_research_completion_20261203/research-rights-review.json",
+  "research_eligibility_changed": false,
+  "commercial_clearance": "BLOCKED_PENDING_PUBLISHER_PROVENANCE_AND_DISTRIBUTION_REVIEW",
+  "discussions": {
+    "43": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/43",
+      "publisher_reply_observed": false
+    },
+    "48": {
+      "url": "https://huggingface.co/ai4bharat/IndicF5/discussions/48",
+      "new_comment_anchor": "6b226f721f65370f6943b243",
+      "new_comment_author": "kerebhau",
+      "type": "Community request for publisher clarification; not an AI4Bharat clearance",
+      "publisher_answer_observed": false
+    }
+  },
+  "duplicate_followup_posted": false,
+  "new_terms_accepted": false,
+  "official_alternative_docs": {
+    "gpu_sandbox_runtime": "https://modal.com/docs/guide/sandbox-resources",
+    "network": "https://modal.com/docs/guide/sandbox-networking",
+    "budget": "https://modal.com/docs/guide/budgets",
+    "gvisor_personality": "https://gvisor.dev/docs/user_guide/personalities/bwrap/"
+  },
+  "alternative_findings": "GPU Modal sandboxes documented gvisor-only, not full VM. Default outbound public access requires explicit block_network. Budget and net spend/account credit must be inspected before any resource. gVisor docs still state die-with-parent no-op/SIGKILL cleanup gap. No SDK/backend/image installed or approved.",
+  "equivalence_contract": "verification/phase2_secure_alternatives_20261215/equivalence-acceptance-contract.json",
+  "pilot_approval_boundary": "verification/phase2_secure_alternatives_20261215/managed-sandbox-approval-boundary.json"
+}
