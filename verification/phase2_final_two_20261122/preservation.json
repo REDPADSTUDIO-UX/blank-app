@@ -1,0 +1,8 @@
+{
+  "agents": 21,
+  "agent_matrix_sha256": "7a29285e53614061dec35d20b8dd0ad355c70190f0d78dddc7f03548cb8e0ae7",
+  "application_source_digest": "b164ef5072c53e6053443332930f574d833470dd436d42c16a2c4d27e77448d2",
+  "accepted_16_profiles_rerun": false,
+  "dashboard_or_model_routing_modified": false,
+  "phase3_started": false
+}

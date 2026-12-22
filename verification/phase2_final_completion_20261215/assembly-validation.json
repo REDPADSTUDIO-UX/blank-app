@@ -1,0 +1,21 @@
+{
+  "kind": "Review assembly/static validation; NOT model or creative benchmark",
+  "artifact_source_and_raw_hash_pairs_passed": 12,
+  "exact_request_packets_passed": 12,
+  "registered_agent_count": 21,
+  "model_profile_count": 18,
+  "model_free_pass_preserved": 17,
+  "relative_links_resolved": 26,
+  "historical_model_unit_tests_repeated": false,
+  "new_unit_test_runs": 0,
+  "changed_boot_boundary_checks": 16,
+  "actual_changed_boot_boundary_result": "PASS",
+  "new_model_calls": 0,
+  "tts_reserved": 0,
+  "old_decoder_consumed": 1,
+  "story_consumed": 9,
+  "story_ceiling": 11,
+  "private_audio_weights_databases_and_token_patterns_in_package": false,
+  "human_review_performed": false,
+  "phase2_complete": false
+}

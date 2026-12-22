@@ -1,0 +1,25 @@
+{
+  "authorization_id": "indicf5-bn-tts-20261203-owner-v1",
+  "job_ceiling": 1,
+  "reserved_jobs": 0,
+  "submitted_jobs": 0,
+  "actual_completed_jobs": 0,
+  "remaining_jobs": 1,
+  "status": "AUTHORIZED_CONDITIONALLY_NOT_ELIGIBLE_NOT_RESERVED",
+  "blocking_gates": [
+    "compatible_cuda_resources_verified",
+    "full_ema_and_vocos_research_rights_verified",
+    "current_task_scoped_reference_consent_verified"
+  ],
+  "prior_decoder": {
+    "ceiling": 1,
+    "reserved": 1,
+    "consumed": 1,
+    "remaining": 0,
+    "ledger": "verification/phase2_decoder_20261202/call-ledger.json",
+    "unchanged": true
+  },
+  "human_review": "PENDING_NO_BENGALI_SPEECH_OUTPUT",
+  "production_activation": "CLOSED",
+  "phase3_started": false
+}

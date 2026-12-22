@@ -1,0 +1,8 @@
+{
+  "boot_id": "70117845-8c8e-4600-9aef-66932412c215",
+  "full_log_sha256": "857abaf0d0685104ca948d8979dc2ef6b70b3ccd882e5238e72a59a1a45aa49e",
+  "kernel_result": "BLOCKED",
+  "error": "bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted",
+  "reason_for_check": "Materially changed OS/procfs configuration",
+  "no_model_or_credentials_used": true
+}

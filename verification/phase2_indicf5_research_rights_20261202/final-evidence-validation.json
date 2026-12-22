@@ -1,0 +1,16 @@
+{
+  "status": "PASS_ACTUAL_EVIDENCE_AND_LEDGER_CONSISTENCY",
+  "forward_attempts": 1,
+  "remaining": 0,
+  "other_17_profiles_unchanged": true,
+  "model_free_pass_count_unchanged": 17,
+  "original_six_private_receipts_hashes_preserved": true,
+  "actual_wave_header_and_hash_checked": true,
+  "distinct_new_cpu_unit_tests": 4,
+  "unit_tests_passed": 4,
+  "old_test_suites_repeated": false,
+  "model_rehashed_or_downloaded": false,
+  "commercial_production_cleared": false,
+  "phase2_complete": false,
+  "phase3_started": false
+}

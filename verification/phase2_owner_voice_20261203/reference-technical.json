@@ -1,0 +1,21 @@
+{
+  "bytes": 288104,
+  "encoding": "PCM16",
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "samples": 144000,
+  "duration_seconds": 6,
+  "sha256": "547e20051450f995114ac89d33baa58f5f1a76ee1850676062593abd7a412dc0",
+  "pcm_payload_complete": true,
+  "clipped_rail_samples": 0,
+  "peak_fraction_full_scale": 0.16534423828125,
+  "rms_fraction_full_scale": 0.008307211546613671,
+  "trailing_exact_zeros": 0,
+  "last_active_time_seconds": 6.0,
+  "independent_noise_or_intelligibility_review": false,
+  "owner_ending_review": "CUT_OR_UNCERTAIN",
+  "eligible_reference": false,
+  "bytes_modified": false,
+  "audio_in_git": false,
+  "original_transcript_in_git": false
+}

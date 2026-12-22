@@ -1,0 +1,14 @@
+{
+  "recorded_on": "2026-12-22",
+  "action": "Read Cloud Shell upload-failure row aria-describedby accessibility detail",
+  "executed": false,
+  "origin": "https://shell.cloud.google.com",
+  "automatic_approval_review_rejected": true,
+  "manual_user_rejection": false,
+  "stated_reason": "Usage limit reached; automatic approval review could not complete",
+  "unsafe_action_determination": false,
+  "raw_upgrade_or_purchase_links_omitted": true,
+  "bypass_or_alternative_surface_attempted": false,
+  "credentials_or_raw_oauth_state_saved": false,
+  "resume_policy": "Resolve review availability before new browser observation; preserve last real upload outcome and inspect receiver before submitting again. Do not invoke other tools to retrieve the denied tooltip."
+}

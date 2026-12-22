@@ -1,0 +1,12 @@
+{
+  "previous_source": "verification/story_colab_compatibility_20261116/current_colab_metadata.json",
+  "previous_sha256": "e56cabfcad2f47efed2eaf8ef7ed4b5cb71e7f4d662f4489638e1b59d96fc020",
+  "same_kernel_release": true,
+  "same_effective_capabilities": true,
+  "same_seccomp_mode": true,
+  "bwrap_still_absent": true,
+  "old_failed_isolation_probe_repeated": false,
+  "new_vm_or_gpu_allocation_proves_security_change": false,
+  "private_secure_worker_eligible": false,
+  "reason": "No demonstrated change to the previously incompatible mount/user/PID/network isolation contract; do not repeat failed probe or weaken requirements."
+}

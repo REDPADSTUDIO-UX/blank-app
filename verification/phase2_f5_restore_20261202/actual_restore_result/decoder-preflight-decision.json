@@ -1,0 +1,20 @@
+{
+  "status": "BLOCKED_BEFORE_RESERVATION_AND_FORWARD",
+  "authorization_id": "indicf5-decoder-20261202-owner-v1",
+  "authorization_sha256": "e3286ddfb50c5089ecba595e1f1196bd9dead41598f76f9e58c62b9287f93c68",
+  "checkpoint_integrity": "PASS_FULL_SHA256_FROM_COMPLETED_RESTORE",
+  "runtime_security": "PASS_CURRENT_BOOT_REUSED_VERIFIED_BINDING",
+  "blocked_policy_gates": [
+    "COMPONENT_RIGHTS_NOT_CLEARED_FOR_THIS_EXECUTION"
+  ],
+  "budget_ledger_sha256": "07ac5efa3304ea250e5856af31c188191c8beaf4808517a91f2845af64dabf13",
+  "forward_consumed": 0,
+  "forward_reserved": 0,
+  "forward_remaining": 1,
+  "canonical_reservation_absent_verified": true,
+  "model_weights_loaded": false,
+  "waveform_generated": false,
+  "historical_447_benchmark_repeated": false,
+  "policy_check": "Existing blocked_gates invoked once with recovered actual observations; no reserve_once, decoder launch or test-suite rerun.",
+  "new_download_requests_after_owner_returned": 0
+}

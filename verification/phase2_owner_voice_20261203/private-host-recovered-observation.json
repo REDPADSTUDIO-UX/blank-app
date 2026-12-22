@@ -1,0 +1,34 @@
+{
+  "observation_date": "2026-12-03",
+  "recovered_on": "2026-12-15",
+  "not_a_new_current_boot_receipt": true,
+  "source": "Actual previous browser terminal tool output recovered from this conversation; no new host probe submitted during save",
+  "boot": "7942c1dd-b62e-4a41-bfc0-99740d1e1854",
+  "exit_code": 0,
+  "pass_checks": 16,
+  "boundary_names": [
+    "native_local_worker",
+    "shared_model_worker"
+  ],
+  "per_boundary_checks": [
+    "private read and enumeration denied",
+    "read-only input",
+    "writable output boundary",
+    "network namespace and host loopback denied",
+    "timeout",
+    "cancel",
+    "controller loss",
+    "synthetic launch boundary"
+  ],
+  "log_sha256": "7685f58dbc696496ddaa984d002129705abc44e15b68a5822c7d1a2c95ec0b10",
+  "official_cached_package": {
+    "name": "bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+    "sha256": "2461f1beee9cb04c8942739fe1a2b37e7b7c2a3d518f0779dc75f9245baa3094",
+    "restored_without_download": true
+  },
+  "private_receipt_directory": "~/redpad-phase2-private-20261122/voice-host-recovery-20261203-7942c1dd/",
+  "nvidia_devices": [],
+  "kernel_or_model_tests_repeated_on_unchanged_host": false,
+  "reason_for_original_host_verification": "New boot with Bubblewrap initially absent",
+  "profile_startup_or_inference_repeated": false
+}

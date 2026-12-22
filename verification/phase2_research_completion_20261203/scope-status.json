@@ -1,0 +1,34 @@
+{
+  "research_permission": "ELIGIBLE_SCOPED_PUBLISHER_MIT_RESEARCH",
+  "technical_tts_launch": "BLOCKED",
+  "commercial_production": "BLOCKED",
+  "required_missing_before_tts_reservation": [
+    "Compatible private secure CUDA host and exact CUDA runtime/dependency/ABI binding",
+    "Actual original 4–6s reference and verbatim transcript with task-scoped VoiceConsents",
+    "Actual reference-bound one-chunk preflight and validated runtime memory/time limits"
+  ],
+  "tts_budget": {
+    "ceiling": 1,
+    "reserved": 0,
+    "submitted": 0,
+    "remaining": 1
+  },
+  "old_decoder_budget": {
+    "ceiling": 1,
+    "consumed": 1,
+    "remaining": 0
+  },
+  "new_no_forward_compatibility": {
+    "attempts": 2,
+    "first": "FAILED_mmap_address_space",
+    "second": "PASS_strict_364_EMA_assign",
+    "forwards": 0
+  },
+  "inference_dispatch_adapter": "IMPLEMENTED_CPU_TRANSPORT_TESTED_NOT_ACTUAL_GPU_END_TO_END_VERIFIED",
+  "nonpersistent_meta_buffers": [
+    "mel_spec.dummy",
+    "transformer.text_embed.freqs_cis"
+  ],
+  "meta_diagnostic_is_not_a_forward_runtime": true,
+  "phase3_started": false
+}

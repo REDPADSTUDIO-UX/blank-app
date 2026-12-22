@@ -1,0 +1,22 @@
+{
+  "kind": "New review artifact/evidence consistency checks; no model or old test suite",
+  "passed": 12,
+  "failed": 0,
+  "checks": [
+    "new preview PCM16 mono24kHz5.20s contract",
+    "new preview matches recorded exact hash/size",
+    "candidate remains pending and no consent/reservation manufactured",
+    "Modal OAuth gate not silently granted",
+    "profile/agent and all inference budgets unchanged",
+    "Render deployment flags safe",
+    "production source unchanged",
+    "new report local links resolve",
+    "new public text excludes private transcript OAuth state token payloads",
+    "private saved-file identity REDPAD_IndicF5_reference_candidate_0p5_5p7_REVIEW_ONLY.wav",
+    "private saved-file identity REDPAD_Voice_Reference_Confirmation_BN.md",
+    "phase progression and professional review remain unaccepted"
+  ],
+  "new_model_calls": 0,
+  "repeated_accepted_model_or_security_suites": 0,
+  "human_listening_acceptance": false
+}

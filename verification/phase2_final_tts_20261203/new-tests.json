@@ -1,0 +1,10 @@
+{
+  "command": "python -m unittest tests.test_f5_tts_preparation -v",
+  "distinct_tests": 10,
+  "passed": 10,
+  "failed": 0,
+  "output": "test_audio_metrics_measure_manual_signal_without_artistic_promotion (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_audio_metrics_measure_manual_signal_without_artistic_promotion) ... ok\ntest_audio_rails_and_silence_reported_without_normalizing (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_audio_rails_and_silence_reported_without_normalizing) ... ok\ntest_bad_batch_and_token_callback_results_rejected (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_bad_batch_and_token_callback_results_rejected) ... ok\ntest_bengali_nfc_is_explicit_and_original_hash_preserved (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_bengali_nfc_is_explicit_and_original_hash_preserved) ... ok\ntest_control_syntax_and_reference_bounds_fail_before_callbacks (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_control_syntax_and_reference_bounds_fail_before_callbacks) ... ok\ntest_duplicate_vocabulary_indices_cannot_be_accepted (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_duplicate_vocabulary_indices_cannot_be_accepted) ... ok\ntest_exact_processed_tokens_not_only_raw_text_are_checked (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_exact_processed_tokens_not_only_raw_text_are_checked) ... ok\ntest_original_consent_hash_and_punctuation_trace_are_distinct (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_original_consent_hash_and_punctuation_trace_are_distinct) ... ok\ntest_qc_wrong_rate_truncation_and_symlink_rejected (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_qc_wrong_rate_truncation_and_symlink_rejected) ... ok\ntest_unknown_symbol_is_not_silently_replaced_with_space (tests.test_f5_tts_preparation.BengaliTTSPreparationTests.test_unknown_symbol_is_not_silently_replaced_with_space) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.005s\n\nOK\n",
+  "model_inference": false,
+  "manual_audio_fixtures_not_tts": true,
+  "old_regressions_rerun": false
+}

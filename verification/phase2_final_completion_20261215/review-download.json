@@ -1,0 +1,8 @@
+{
+  "archive": "verification/phase2_final_completion_20261215/REDPAD_Phase2_Review_20261215.zip",
+  "bytes": 81014,
+  "sha256": "7c69a636262cd94b835fd0851e8769748883f5d4b5e22303dec99caf6a4b4445",
+  "member_count": 56,
+  "private_audio_model_weights_credentials": false,
+  "snapshot_scope": "Safe review artifacts only; no new inference. Archive includes the report, 21/18 readiness and original fictional text evidence, prior anonymous packets. This download receipt and ZIP are excluded from their own archive."
+}

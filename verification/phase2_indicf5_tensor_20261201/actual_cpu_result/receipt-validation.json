@@ -1,0 +1,19 @@
+{
+  "status": "PASS_EXISTING_ACTUAL_RECEIPTS",
+  "source_receipt_byte_hashes_match": true,
+  "source_receipts_verified": 6,
+  "official_metadata_matches_authenticated_revision_size_sha256": true,
+  "unique_cpu_tensor_rows": 447,
+  "all_expected_keys_shapes_dtypes_devices_finite_flags_and_element_counts_match": true,
+  "groups": {
+    "ema_model": 364,
+    "vocoder": 83
+  },
+  "safe_loader_result": "PASS_TENSOR_ONLY",
+  "model_weights_reloaded": false,
+  "model_weights_rehashed": false,
+  "old_11_tests_rerun": false,
+  "model_inference": false,
+  "speech_generation": false,
+  "gpu": false
+}

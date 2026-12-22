@@ -1,0 +1,74 @@
+{
+  "checked_on": "2026-12-17",
+  "source_checkpoint": "4f93fcce7424a02510fd3be767ebfbc997b78915",
+  "scope": "Owner-requested current upload permission, authentication and prior-delivery inspection only",
+  "canonical_destination": {
+    "boot": "ff469649-eb80-42c9-b8a7-f3ed076144da",
+    "private_mode": "0o700",
+    "owner_uid_matches": true,
+    "symlink_parents": false,
+    "bundle_already_exists": false,
+    "reference_v2_already_exists": false,
+    "canary_previously_uploaded": false,
+    "tts_reservation_exists": false,
+    "nvidia_devices": 0
+  },
+  "upload_permission": {
+    "inspection_canary_attempts": 1,
+    "non_sensitive_canary_only": true,
+    "result": "fileChooser.setFiles failed: enable Allow access to file URLs",
+    "private_audio_db_or_zip_selected": false,
+    "after_error_dom": "No file chosen; Upload disabled",
+    "server_upload_submitted": false,
+    "dialog_cancelled": true,
+    "internal_chrome_permission_setting_not_directly_read": "Prior URL policy rejects chrome://; no retry or workaround",
+    "next_human_step": "Owner enables Allow access to file URLs for the actual connected ChatGPT Chrome extension and confirms; direct setting is not agent controlled"
+  },
+  "modal": {
+    "old_oauth_page": "Authorize Modal; displayed email addresses read-only permission pending",
+    "independent_session_check": "Official modal.com homepage > Log in > actual Log in to Modal form; no authenticated account page",
+    "account_allowance_or_zero_spend_inspected": false,
+    "new_oauth_grant_or_account_creation": false,
+    "new_resource_or_compute_request": false
+  },
+  "historical_consents_and_bundle": "Preserved; no recreation or new confirmation requested",
+  "completed_engineering_or_model_tests_repeated": false,
+  "new_security_probes": 0,
+  "new_downloads": 0,
+  "new_inference": 0,
+  "model_free_pass": 17,
+  "profiles_total": 18,
+  "registered_agents": 21,
+  "tts_reserved": 0,
+  "tts_ceiling": 1,
+  "old_decoder_consumed": 1,
+  "old_decoder_ceiling": 1,
+  "story_consumed": 9,
+  "story_ceiling": 11,
+  "phase2_complete": false,
+  "phase3_started": false,
+  "push_safety": {
+    "read_only": true,
+    "services": [
+      {
+        "id": "srv-dbhfgfijnfac739sjpm0",
+        "autoDeploy": "no",
+        "autoDeployTrigger": "off",
+        "previewGeneration": "off"
+      },
+      {
+        "id": "srv-dbhf5vp42hec73ca7bag",
+        "autoDeploy": "no",
+        "autoDeployTrigger": "off",
+        "previewGeneration": "off"
+      },
+      {
+        "id": "srv-dbfiesvb9u1s73d2qblg",
+        "autoDeploy": "no",
+        "autoDeployTrigger": "off",
+        "previewGeneration": "off"
+      }
+    ],
+    "mutations": 0
+  }
+}

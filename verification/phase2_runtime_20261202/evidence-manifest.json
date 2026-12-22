@@ -1,0 +1,70 @@
+{
+  "current_source_sha256": "bd8b69946df792141f6641e72fd4900f238b393a08c06cf99501095a6d02916e",
+  "files": {
+    "redpad_pipeline/native_voice_worker.py": {
+      "bytes": 15262,
+      "sha256": "ee4b1c11da997c3f6469076a62a5dce0c748e21b875384ca0d3932c3db55ae7c"
+    },
+    "tests/test_phase2_f5_precision_runtime.py": {
+      "bytes": 4000,
+      "sha256": "fbc996813ce0684c8c89a22b275f561e29e2d6f58bc31ec12d9e213a11962833"
+    },
+    "tests/test_selected_voice_binding.py": {
+      "bytes": 20396,
+      "sha256": "cefee9af311babd7f33004f3a68b622721e628a920d467b8c9e4f82715a861ec"
+    },
+    "verification/phase2_runtime_20261202/18-profile-readiness.json": {
+      "bytes": 33898,
+      "sha256": "db940189c40d4407f9fab7547d00c5333aca207976e8f3bdcbf1e376e6b5152f"
+    },
+    "verification/phase2_runtime_20261202/bounded-decoder-test-scope.json": {
+      "bytes": 1637,
+      "sha256": "62b1241e75a7f99d5f8825ceb3eace6786e89938c04b6d53169df9b2cd03ed58"
+    },
+    "verification/phase2_runtime_20261202/dependency-license-inventory.json": {
+      "bytes": 20918,
+      "sha256": "f6d0b788a6734da654dbb6e890e77cd05a0641904544e8c288b8d637af531f41"
+    },
+    "verification/phase2_runtime_20261202/focused-tests.log": {
+      "bytes": 1408,
+      "sha256": "2a1bd9d16465e8f020bcd0130a678e4d5e2b887020759c4052a48ff9ca7cc656"
+    },
+    "verification/phase2_runtime_20261202/github-source-binding.json": {
+      "bytes": 1279,
+      "sha256": "f56e6a6f12a1ee2d6f5f729f4b3061c0f7f07659c16efef46c72064c00150fea"
+    },
+    "verification/phase2_runtime_20261202/licensing-and-publisher-status.json": {
+      "bytes": 1478,
+      "sha256": "e9629a55bc1b603e745e0cb7aec132354960d077b20c6fd12add8c0d19b405da"
+    },
+    "verification/phase2_runtime_20261202/native-wan-host-status.json": {
+      "bytes": 2037,
+      "sha256": "838477173053e14dfd06c4d8518cdd5cd0f89b89c46f0cc862f34ba14c405ecf"
+    },
+    "verification/phase2_runtime_20261202/phase2-acceptance-gates.json": {
+      "bytes": 1288,
+      "sha256": "a45996020376302fe5b100b30ead8ef56f53af1b1d256c2a6a26dcda79f2317e"
+    },
+    "verification/phase2_runtime_20261202/progress.json": {
+      "bytes": 2935,
+      "sha256": "ab3346932658606dabc5261e02aca3033a341bfbeeb77df1d83aab9e05c7d7ab"
+    },
+    "verification/phase2_runtime_20261202/render-safety.json": {
+      "bytes": 792,
+      "sha256": "c5901851ebf1969e997b949382e1231d60fe9326d5617aec8973a9815fb26b77"
+    },
+    "verification/phase2_runtime_20261202/reproduction-and-fix.json": {
+      "bytes": 711,
+      "sha256": "ab82c99ade7751da530494f8fd165b945e5749b1cf6ce2d1bc56ef10a66b93f7"
+    },
+    "verification/phase2_runtime_20261202/secure-host-and-guard.json": {
+      "bytes": 2931,
+      "sha256": "6ca9b7f52f83770105e7d45a52d647842417a13ad1f8cb5800a5f9171cc47508"
+    },
+    "verification/phase2_runtime_20261202/source-static-review.json": {
+      "bytes": 1829,
+      "sha256": "09685070c8a75e5834ec7eac9fffe40200626c0b98363e6dbe551d0125cb4ac5"
+    }
+  },
+  "contains_weights_gated_source_or_credentials": false
+}

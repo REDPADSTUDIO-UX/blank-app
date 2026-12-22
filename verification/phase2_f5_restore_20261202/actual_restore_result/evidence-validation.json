@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EVIDENCE_CONSISTENCY_ONLY",
+  "source": "Recovered completed private download; no fabricated model generation",
+  "full_file_hash_calculated_during_restore": true,
+  "full_hash_and_expected_provider_identity_match": true,
+  "private_file_retained": true,
+  "private_retention_record_saved": true,
+  "decoder_budget_ledger_unchanged": true,
+  "new_unit_tests_run": 0,
+  "historical_447_test_repeated": false,
+  "accepted_tests_repeated": false,
+  "model_weights_loaded": false,
+  "forward_calls": 0,
+  "production_ready": false
+}

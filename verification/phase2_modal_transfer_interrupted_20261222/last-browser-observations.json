@@ -1,0 +1,35 @@
+{
+  "recorded_on": "2026-12-22",
+  "live_rechecked_on_recording_date": false,
+  "source": "Actual tool observations from interrupted browser sequence after feature checkpoint4f774a118f631db6d526e6de1a79b5a8b9a3caa4; preserved now, not presented as fresh December22 provider measurements",
+  "modal": {
+    "authenticated_workspace": "rbpritam04",
+    "plan": "Starter",
+    "displayed_available_compute_credit_usd": 1,
+    "displayed_included_monthly_compute_credit_usd": 1,
+    "displayed_current_spend_usd": 0,
+    "billing_period": "Dec 1–Dec 31, 2026",
+    "advertised_extra_credit_requires_payment_method_usd": 29,
+    "workspace_usage_cap_usd": 1,
+    "usage_cap_set_by": "Modal",
+    "environment_usage_limit_inherits_workspace": true,
+    "displayed_concurrent_gpu_quota": 10,
+    "displayed_gpu_creation_rate": "5/s",
+    "displayed_concurrent_container_limit": 250,
+    "displayed_cpu_sandbox_limit": 250,
+    "actual_gpu_allocation": false,
+    "card_added_or_billing_changed": false,
+    "sdk_installed_or_api_token_created_by_agent": false,
+    "sandbox_or_app_created": false,
+    "model_api_called": false,
+    "net_spend_or_overshoot_guarantee_independently_verified": false,
+    "full_secure_cuda_eligibility": "NOT VERIFIED; quota and free credit do not prove secure driver/runtime or equivalent sandbox acceptance"
+  },
+  "chrome_file_selection": {
+    "non_sensitive_canary_selected_successfully": true,
+    "canary_server_upload": false,
+    "private_v2_zip_selected_successfully": true,
+    "file_url_permission_error_resolved_in_that_session": true,
+    "internal_extension_setting_modified_by_agent": false
+  }
+}

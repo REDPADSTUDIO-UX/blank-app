@@ -1,0 +1,19 @@
+{
+  "kind": "Safe new continuation evidence consistency, not inference or creative acceptance",
+  "checks": [
+    "actual consent and prepared request passed",
+    "reference old history remains archived",
+    "all model budgets and 17/18/21 unchanged",
+    "only one new distinct regression after reproduced failure",
+    "deployment safeguards off",
+    "Phase2 and Phase3 not promoted",
+    "new report relative links resolve",
+    "actual private consent identifiers not leaked to Git report",
+    "private media/db never listed as new evidence"
+  ],
+  "passed": 9,
+  "failed": 0,
+  "distinct_targeted_unit_tests": 1,
+  "old_tests_repeated": false,
+  "new_trained_inference": false
+}

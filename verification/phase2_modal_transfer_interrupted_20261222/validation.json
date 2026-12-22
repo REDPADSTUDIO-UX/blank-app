@@ -1,0 +1,19 @@
+{
+  "kind": "Recovery evidence consistency, not new model tests",
+  "passed": 10,
+  "failed": 0,
+  "checks": [
+    "historical observations explicitly dated as preservation",
+    "exact prior failed upload preserved without success or retry claim",
+    "same historical CPU boot has16actual passes",
+    "actual account credit1 cap1 distinguished from GPU quota",
+    "all inference budgets preserved",
+    "current receiver inspection not falsely reported complete",
+    "no Phase3 or new generated output",
+    "Render flags off",
+    "report relative links exist",
+    "no private payload files in safe evidence"
+  ],
+  "new_model_inference": false,
+  "new_accepted_model_suites_repeated": false
+}

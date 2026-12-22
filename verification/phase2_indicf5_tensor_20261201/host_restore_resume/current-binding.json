@@ -1,0 +1,15 @@
+{
+  "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "status": "PASS_RESTORED_CURRENT_BINDING",
+  "profile": "indicf5",
+  "runtime_files": 29964,
+  "distributions": 79,
+  "host_abi_files": 14,
+  "source_files": 9,
+  "source_digest": "b164ef5072c53e6053443332930f574d833470dd436d42c16a2c4d27e77448d2",
+  "kernel_receipt_sha256": "9f1db39f35d9cf69d0d19863a2fb1142ce7996ed63155a82e2bd54433239b5d0",
+  "model_source_reimported": false,
+  "model_inference": false,
+  "gpu": false,
+  "production_activation": false
+}

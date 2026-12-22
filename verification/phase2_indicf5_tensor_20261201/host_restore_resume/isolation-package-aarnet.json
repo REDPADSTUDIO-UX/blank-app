@@ -1,0 +1,10 @@
+{
+  "official_source": "https://mirror.aarnet.edu.au/pub/ubuntu/archive/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+  "mirror_listing": "https://launchpad.net/ubuntu/+archivemirrors",
+  "expected_sha256": "2461f1beee9cb04c8942739fe1a2b37e7b7c2a3d518f0779dc75f9245baa3094",
+  "expected_bytes": 50436,
+  "boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "status": "PASS",
+  "exit_code": 0,
+  "output": "Selecting previously unselected package bubblewrap.\n(Reading database ... 119622 files and directories currently installed.)\nPreparing to unpack .../bubblewrap_0.9.0-1ubuntu0.3_amd64.deb ...\nUnpacking bubblewrap (0.9.0-1ubuntu0.3) ...\nSetting up bubblewrap (0.9.0-1ubuntu0.3) ...\nProcessing triggers for man-db (2.12.0-4build2) ...\n"
+}

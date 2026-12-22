@@ -1,0 +1,11 @@
+{
+  "exercise": "Exact private reference DB/source snapshot migration; not model inference",
+  "v1": "FAIL \u2014 missing public assets/offline/engines.json in code closure",
+  "v2_minimal_python": "FAIL \u2014 site-disabled interpreter omitted existing Pillow control-plane dependency",
+  "v2_existing_controller_runtime": "PASS \u2014 existing Pillow13.0.0, same sealed v2 archive; no installs or downloads",
+  "failures_preserved_privately_and_redacted": "migration-failures-redacted.txt",
+  "distinct_exercise_count": 1,
+  "old_accepted_suites_repeated": false,
+  "security_policy_weakened": false,
+  "note": "Existing trusted control-plane dependency used for local metadata/API rehearsal; no production worker or isolation flags changed. Recipient exact control/runtime dependencies remain a separate gate."
+}

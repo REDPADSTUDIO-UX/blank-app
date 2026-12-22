@@ -1,0 +1,16 @@
+{
+  "kind": "ACTUAL_LOCAL_PATH_MIGRATION_REHEARSAL_NOT_REMOTE_RUNTIME",
+  "same_task_consent_reference_and_prepared_ids_preserved": true,
+  "prepared_get_after_migration": "PASS",
+  "voiceconsents_require_after_migration": "PASS",
+  "counts": {
+    "tasks": 1,
+    "voice_consent_reviews": 1,
+    "offline_prepared_requests": 1
+  },
+  "model_import_or_inference": false,
+  "canonical_budget_copied_reset_or_reserved": false,
+  "remote_canonical_binding_complete": false,
+  "existing_controller_pillow_version": "13.0.0",
+  "model_worker_security_policy_changed": false
+}

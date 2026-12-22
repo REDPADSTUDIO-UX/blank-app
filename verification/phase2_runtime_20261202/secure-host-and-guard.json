@@ -1,0 +1,63 @@
+{
+  "host_check": {
+    "boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+    "exit_code": 0,
+    "kernel_contract": "PASS",
+    "log_sha256": "fc0eaa251bd52c3ce7dfbf3e7c8797a0982ab592b4772a87fc867ecd7477f6e1",
+    "old_profiles_retested": false,
+    "reason": "Actual replacement VM, missing host isolation executable",
+    "model_inference": false,
+    "gpu_device_present": false,
+    "gated_source_reimported": false,
+    "dependency_wheel_downloads": 0
+  },
+  "current_source_binding": {
+    "status": "PASS_CURRENT_SOURCE_RUNTIME_VALIDATION",
+    "boot_id": "2e9fdb21-112b-4893-a858-832bd56568ee",
+    "profile": "indicf5",
+    "base_studio_sha256": "b164ef5072c53e6053443332930f574d833470dd436d42c16a2c4d27e77448d2",
+    "current_studio_sha256": "b9f82f91184f6513e929902dc6c972a0549188535eac007225eef21b048a0ada",
+    "native_voice_worker_sha256": "ee4b1c11da997c3f6469076a62a5dce0c748e21b875384ca0d3932c3db55ae7c",
+    "runtime_files": 29964,
+    "distributions": 79,
+    "host_abi_files": 14,
+    "source_files": 9,
+    "model_source_imported": false,
+    "model_weights_read": false,
+    "model_inference": false,
+    "production_activation": false,
+    "old_startup_profiles_retested": false
+  },
+  "guard_status": {
+    "status": "PASS_ACTUAL_INSTALLED_RUNTIME_GUARD",
+    "model_weights_read": false,
+    "model_source_imported": false,
+    "model_inference": false,
+    "heavy_imports": false,
+    "network_isolated": true,
+    "production_activation": false
+  },
+  "guard_controller_log": "RP_INSTALLED_GUARD_DONE {\n  \"status\": \"PASS_ACTUAL_INSTALLED_RUNTIME_GUARD\",\n  \"model_weights_read\": false,\n  \"model_source_imported\": false,\n  \"model_inference\": false,\n  \"heavy_imports\": false,\n  \"network_isolated\": true,\n  \"production_activation\": false\n}\n\n",
+  "kernel_pass_lines": [
+    "PASS A private read and enumeration",
+    "PASS B read-only input",
+    "PASS C writable output boundary",
+    "PASS D network namespace and host loopback denied",
+    "PASS E timeout",
+    "PASS E cancel",
+    "PASS E controller_loss",
+    "PASS F synthetic launch boundary: native_local_worker",
+    "PASS A private read and enumeration",
+    "PASS B read-only input",
+    "PASS C writable output boundary",
+    "PASS D network namespace and host loopback denied",
+    "PASS E timeout",
+    "PASS E cancel",
+    "PASS E controller_loss",
+    "PASS F synthetic launch boundary: shared_model_worker"
+  ],
+  "cached_package_install_log": "Selecting previously unselected package bubblewrap.\n(Reading database ... 119622 files and directories currently installed.)\nPreparing to unpack .../bubblewrap_0.9.0-1ubuntu0.3_amd64.deb ...\nUnpacking bubblewrap (0.9.0-1ubuntu0.3) ...\nSetting up bubblewrap (0.9.0-1ubuntu0.3) ...\nProcessing triggers for man-db (2.12.0-4build2) ...\n",
+  "checkpoint_redownloaded": false,
+  "tensor_verification_repeated": false,
+  "new_boot_requires_security_validation": true
+}

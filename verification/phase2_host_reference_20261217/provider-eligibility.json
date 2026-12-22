@@ -1,0 +1,62 @@
+{
+  "checked_on": "2026-12-17",
+  "scope": "Existing authorized accounts plus public official eligibility review; no exhaustive claim about every provider on Earth",
+  "eligible_authorized_secure_cuda_found": false,
+  "new_namespace_or_policy_probes": 0,
+  "providers": {
+    "modal": {
+      "current_access": "Existing GitHub account authenticated; Modal OAuth email-read permission awaiting owner",
+      "gpu_runtime": "Documented gVisor only; no full-VM GPU assumption",
+      "zero_net_spend": "Actual account allowance and enforced cap not yet inspected",
+      "equivalence": "Not verified/implemented; existing exact contract unchanged",
+      "next": "Owner OAuth confirmation, account-specific read-only controls, separate authorized pilot if applicable"
+    },
+    "paperspace": {
+      "official_console": "https://console.paperspace.com/",
+      "actual_console_result": "Sign in; no existing signed-in session",
+      "account_created_or_signin_submitted": false,
+      "official_pricing": "https://docs.digitalocean.com/products/paperspace/pricing/",
+      "official_machine_features": "https://docs.digitalocean.com/products/paperspace/machines/details/features/",
+      "document_conflict": "Pricing lists free M4000 on Free/Pro/Growth and says free notebooks only private workspaces; machine features says Free-tier free machines always public and private requires Pro/Growth. Do not infer privacy or zero cost from conflicting docs.",
+      "exact_runtime_cuda_security_compatibility": "NOT TESTED; M4000 listing does not establish exact selected runtime support",
+      "private_source_or_audio_uploaded": false,
+      "resource_created": false
+    },
+    "saturn": {
+      "official_current_page": "https://saturncloud.io/plans/hosted/",
+      "current_docs": "Free access to platform; Pro required to unlock resource usage; hourly compute and storage charges",
+      "account_specific_free_entitlement_verified": false,
+      "resource_started": false
+    },
+    "colab": {
+      "current_resource_receipt": "verification/phase2_resume_20261217/host-and-cache.json",
+      "t4_allocation_preserved": "Previously observed connected in this continuation; no duplicate resource/namespace diagnostic",
+      "known_mount_failure_preserved": true,
+      "security_policy_change_demonstrated": false
+    },
+    "kaggle": {
+      "prior_auth_and_off_draft_receipt": "verification/phase2_resume_20261217/host-and-cache.json",
+      "unchanged_failed_unshare_test_repeated": false
+    },
+    "cloud_shell": {
+      "cpu_security_pass_receipt": "verification/phase2_resume_20261217/private-host-acceptance.json",
+      "gpu_devices": 0,
+      "accepted_boot_security_suite_repeated": false
+    },
+    "huggingface_zerogpu": {
+      "previous_private_space": "Paused/unchanged; known failed namespace receipt retained",
+      "unchanged_failure_repeated": false
+    },
+    "lightning": {
+      "previous_route": "Region-restricted; no actual changed access conditions demonstrated",
+      "unchanged_failure_repeated": false
+    },
+    "github_runners": {
+      "previous_actual_configuration": "No configured GPU/self-hosted runner; no newly authorized hardware supplied",
+      "runner_or_resource_created": false
+    }
+  },
+  "sagemaker_used": false,
+  "paid_resource_or_account_creation": false,
+  "security_backend_changed": false
+}

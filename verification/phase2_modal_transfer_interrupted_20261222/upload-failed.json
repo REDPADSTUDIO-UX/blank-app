@@ -1,0 +1,23 @@
+{
+  "recorded_on": "2026-12-22",
+  "live_rechecked_on_recording_date": false,
+  "source": "Actual tool observations from interrupted browser sequence after feature checkpoint4f774a118f631db6d526e6de1a79b5a8b9a3caa4; preserved now, not presented as fresh December22 provider measurements",
+  "authorized_destination": "Existing owner-private canonical directory under /home/rbpritam04/redpad-phase2-private-20261122/f5-bengali-tts-one-job-20261203",
+  "archive_filename": "REDPAD_Private_Canonical_Reference_Bundle_v2_20261217.zip",
+  "expected_bytes": 744468,
+  "expected_sha256": "da24d501690bc57a4e9417a3b748a2c2b8fbb6ef66be4b371944b566305b933c",
+  "official_browser_filechooser_used": true,
+  "selected_exact_zip_and_private_destination_verified_in_dom": true,
+  "server_upload_submissions": 1,
+  "canary_removed_before_private_selection": true,
+  "actual_provider_ui": "Transferred 0 items; named ZIP row Failed / Retry / Failed",
+  "retry_clicked": false,
+  "remote_full_hash_verified": false,
+  "remote_canonical_reference_binding_complete": false,
+  "partial_remote_payload_exists": "UNKNOWN; do not blindly resubmit or overwrite",
+  "provider_error_cause": "UNKNOWN; accessible summary only Failed, detailed tooltip inspection denied by automatic review quota",
+  "private_data_sent_only_to_authorized_provider": true,
+  "public_github_or_new_gpu_provider_upload": false,
+  "next_required_read": "Inspect canonical receiver for the exact ZIP/partial payload and existing reservation; verify size/full SHA before any retry, extraction or controller import",
+  "tts_reserved_or_model_executed": false
+}

@@ -1,0 +1,50 @@
+{
+  "files": {
+    "experiments/phase2_f5_decoder_budget.py": {
+      "bytes": 4528,
+      "sha256": "328fc17d27b10eeaf6482f340247320b69893f11a60f963b91fb03d08c9a33ac"
+    },
+    "tests/test_phase2_f5_decoder_budget.py": {
+      "bytes": 3997,
+      "sha256": "fd751ca07ff203ee3a55639ad55369c176b82f9fa623160ab7ce07f3476f3caf"
+    },
+    "verification/phase2_decoder_20261202/additional-cache-check.json": {
+      "bytes": 561,
+      "sha256": "00c28ce39e404b93c06d5feb0a045c29fa8880be7e8665bc2e5e28591dcc9844"
+    },
+    "verification/phase2_decoder_20261202/call-ledger.json": {
+      "bytes": 494,
+      "sha256": "07ac5efa3304ea250e5856af31c188191c8beaf4808517a91f2845af64dabf13"
+    },
+    "verification/phase2_decoder_20261202/new-policy-tests.log": {
+      "bytes": 1018,
+      "sha256": "d425fdd46bacea091f5f540af6938ec39c6d1987f7517944ca858d85b8cad320"
+    },
+    "verification/phase2_decoder_20261202/owner-authorization.json": {
+      "bytes": 923,
+      "sha256": "a7b8179282057feedfa36bdd11c5166599e9bbbc92961045198c54256bf55273"
+    },
+    "verification/phase2_decoder_20261202/preflight-decision.json": {
+      "bytes": 1603,
+      "sha256": "bf05a62ed29369e3c0f3cba87def58973c6019ee73c78e2f1d5d22091763b71e"
+    },
+    "verification/phase2_decoder_20261202/preflight-observation.json": {
+      "bytes": 1230,
+      "sha256": "c175aecae4c67f85e1d402baa6d4bc71eafcdf5569c3109fb621cd4b3d16082a"
+    },
+    "verification/phase2_decoder_20261202/progress.json": {
+      "bytes": 1442,
+      "sha256": "9fb731fc44a6a9d1dc22f1815b4296c88d1538a696d44be0a2157196a25b56a1"
+    },
+    "verification/phase2_decoder_20261202/render-safety.json": {
+      "bytes": 792,
+      "sha256": "c5901851ebf1969e997b949382e1231d60fe9326d5617aec8973a9815fb26b77"
+    },
+    "verification/phase2_decoder_20261202/scope-before-owner-approval.json": {
+      "bytes": 1637,
+      "sha256": "62b1241e75a7f99d5f8825ceb3eace6786e89938c04b6d53169df9b2cd03ed58"
+    }
+  },
+  "model_weights_or_credentials_included": false,
+  "actual_model_forward_calls": 0
+}

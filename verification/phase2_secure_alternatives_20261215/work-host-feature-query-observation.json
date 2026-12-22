@@ -1,0 +1,32 @@
+{
+  "observation_source": "Actual Codex exec tool result in this session; not rerun to recover a log",
+  "source_sha256": "58cbb70a06d5aba4fa50cabb425a402d17aa844c7264af63548c3bba565d59f2",
+  "exit_code": 0,
+  "kernel": "6.18.64",
+  "landlock_version_query": {
+    "return": -1,
+    "errno": 38,
+    "errno_name": "ENOSYS",
+    "ruleset_created": false
+  },
+  "seccomp_get_action_avail": {
+    "return": 0,
+    "filter_installed": false,
+    "filter_install_permission_verified": false
+  },
+  "security_before_and_after": {
+    "CapEff": "0000000000000000",
+    "NoNewPrivs": "1",
+    "Seccomp": "2",
+    "Seccomp_filters": "1"
+  },
+  "observed_security_metadata_unchanged": true,
+  "runsc_docker_podman_nvidia_ctk": null,
+  "dev_kvm_present": false,
+  "dev_fuse_present": false,
+  "gpu_driver_metadata": null,
+  "model_calls": 0,
+  "policy_installed": false,
+  "security_equivalence_verified": false,
+  "binary_lookup_scope": "Disposable child PATH=os.defpath; not a host-wide installation inventory"
+}

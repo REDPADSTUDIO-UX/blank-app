@@ -1,0 +1,7 @@
+{
+  "experiments/phase2_f5_tensor_verification.py": "6663f9b0931aad79063ea09c73ed85fbfd78b99f118c033cd15bb84373a6104d",
+  "experiments/phase2_f5_authorized_tensor_runner.py": "35145f644a4899618b70c5796cc32b80140ab6a4a78eb6696cf462b45cc56b97",
+  "tests/test_phase2_f5_tensor_verification.py": "781278f709bbbc2419380af1b992f73c46c64eb4d02c84c3cdf6c38c9effd5f1",
+  "tests/test_phase2_f5_tensor_resume.py": "a20e75597719eb386115b929fac7c8fb02d9f8c1aeea1dbe84d0609cf8bb0319",
+  "verification/phase2_final_two_20261122/indicf5-checkpoint-metadata.json": "609671dba375700e9d8ba878819995ff61b33dc035dc2222de9bd9d21d030101"
+}

@@ -1,0 +1,14 @@
+{
+  "original_file_recovered_previously": true,
+  "owner_supplied_full_transcript_in_this_session": true,
+  "owner_transcript_sha256": "0038c4e3aa6a32e748a95a65a35a48b5844dfc4e6a6420d894cc5e6665635669",
+  "transcript_contents": "Private sidecar only; not uploaded to repository",
+  "independent_listening_verification": false,
+  "complete_4_to_6_second_segment_confirmed": false,
+  "prepared_reference_created": false,
+  "fresh_voiceconsents_registered": false,
+  "tts_reserved": false,
+  "archived_truncated_wav_reactivated": false,
+  "private_recording_or_transcript_uploaded_to_new_provider": false,
+  "next_owner_input": "Confirm complete start/end segment in original recording and the disclosed conversion/exact prepared-reference identity for one private job. Do not guess timing or label owner transcript as independently heard."
+}

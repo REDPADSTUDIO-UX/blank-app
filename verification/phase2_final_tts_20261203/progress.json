@@ -1,0 +1,47 @@
+{
+  "base_commit": "d03d25925fb39afb33cba5f69a3a15227e95a83d",
+  "verified_preparation_commit": "d375d9c5a28d3a9ec8dc3a0b8721ae4a5995d911",
+  "phase": 2,
+  "status": "CPU_SAFE_TTS_PREPARATION_VERIFIED_EXTERNAL_ACCEPTANCE_BLOCKED",
+  "new_distinct_cpu_tests": 14,
+  "new_cpu_tests_passed": 14,
+  "new_boot_kernel_checks": 16,
+  "kernel_checks_reason": "Actual changed Cloud Shell boot, missing Bubblewrap; not a repeated unchanged-host probe. Cached official package restored offline.",
+  "old_startup_or_regression_suites_repeated": false,
+  "historical_447_test_repeated": false,
+  "new_decoder_or_other_inference": false,
+  "new_weights_downloaded_or_hashed": false,
+  "historical_decoder_calls": 1,
+  "historical_decoder_ceiling": 1,
+  "historical_decoder_remaining": 0,
+  "pinned_text_preflight": {
+    "vocab_size": 2545,
+    "batch_count": 1,
+    "token_counts": [
+      111
+    ],
+    "unknown_tokens": 0,
+    "weights_bound": false,
+    "voice_used": false
+  },
+  "source_sha256": "8fd7c7557b099c409d35ed82322f1da1734d90136657f480194bcd70d0c838d8",
+  "runtime_files": 29964,
+  "runtime_distributions": 79,
+  "production_runtime_approval_db_modified": false,
+  "commercial_production_cleared": false,
+  "tts_proposal": "bounded-bengali-tts-proposal.json",
+  "tts_execution_authorized": false,
+  "tts_reference_audio": "NOT_PROVIDED",
+  "listening_review": "TEMPLATE_ONLY_NOT_PERFORMED",
+  "Native_Wan": "BLOCKED_NO_EXISTING_COMPLIANT_AUTHORIZED_CUDA_HOST",
+  "model_free_pass": 17,
+  "model_free_profiles": 18,
+  "LTX_auxiliary_integrity": "VERIFIED_PREVIOUS_EVIDENCE_REUSED",
+  "phase2_complete": false,
+  "phase3_started": false,
+  "next_steps": [
+    "Review bounded one-job Bengali TTS proposal; approval does not waive scoped rights, reference consent, exact GPU runtime or independent review requirements.",
+    "Publisher exact EMA/pretraining and embedded Vocos provenance/rights confirmation; draft follow-up prepared in existing discussion context, not posted.",
+    "Provide/authorize an eligible private free CUDA host before Native Wan secure import-only acceptance. Do not retry unchanged Kaggle/Colab namespace probes."
+  ]
+}

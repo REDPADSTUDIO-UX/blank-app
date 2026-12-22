@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-12-01",
+  "validation_kind": "Evidence and pin consistency; not model runtime, GPU or creative testing",
+  "checks": {
+    "accepted_profile_rows_preserved": true,
+    "18_profiles_retained": true,
+    "17_model_free_passes_retained": true,
+    "pointer_tuple_equals_active_pin": true,
+    "pointer_only_134_bytes": true,
+    "no_implicit_download_or_license_approval": true,
+    "nine_distinct_cpu_tests_passed": true,
+    "old_boot_security_receipt_reused": true,
+    "no_trained_payload_or_new_inference": true,
+    "no_phase3_or_gpu_execution": true,
+    "render_safe_to_push": true
+  },
+  "check_count": 11,
+  "result": "PASS",
+  "cpu_test_ids": [
+    "tests.test_ltx_publisher_integrity.LTXPublisherIntegrityTests.test_authenticated_pointer_matches_exact_registry_tuple",
+    "tests.test_ltx_publisher_integrity.LTXPublisherIntegrityTests.test_xet_storage_hash_cannot_replace_payload_sha256",
+    "tests.test_native_local_execution.NativeLocalTests.test_ltx_auxiliary_requires_publisher_pin_and_exact_receipt",
+    "tests.test_native_local_execution.NativeLocalTests.test_install_cannot_create_owner_license_approval_implicitly",
+    "tests.test_native_local_execution.NativeLocalTests.test_ltx_worker_calls_verified_split_api_with_no_quantization_and_local_image",
+    "tests.test_offline_six_preparation.OfflineSixTests.test_ltx_upsampler_is_same_pinned_repository_but_not_approved_or_downloaded",
+    "tests.test_offline_six_preparation.OfflineSixTests.test_ltx_exact_split_preparation_has_no_guessed_upsampler_or_executable_argv",
+    "tests.test_offline_six_preparation.OfflineSixTests.test_ltx_component_inventory_uses_stat_only_never_reads_weight_bytes",
+    "tests.test_offline_six_preparation.OfflineSixTests.test_ltx_rejects_motion_transfer_quantization_and_hidden_endpoint_controls"
+  ],
+  "cpu_test_count": 9,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "evidence_sha256": {
+    "18-profile-readiness.json": "2e0badf132bd1afa38084cea19741ae6666124f4540e0645e082f445b71dda04",
+    "cpu-tests.log": "7b732b2440f99baab7bdbc38ed57c05ec818a701df6066df1e7823924b9d850a",
+    "host-and-rights-status.json": "ab69519aaaebf368e4bc8b315b73af5d96d477880238485aca16d7a481a5b897",
+    "ltx-authoritative-integrity.json": "daf86db0c714d632ce4c210a77d5d88654b50bab23169a533c93bd3b3202ae1b",
+    "render-safety.json": "b65a564e6b6b9401422bae8b8bde16d8056fe1e7ba3c8c74e89cc61dcde5f607"
+  },
+  "model_free_profile_tests_rerun": 0,
+  "historical_six_tests_rerun": 0,
+  "new_model_calls": 0
+}

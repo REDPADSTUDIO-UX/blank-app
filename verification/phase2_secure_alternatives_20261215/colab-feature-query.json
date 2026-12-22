@@ -1,0 +1,68 @@
+{
+  "exit_code": 0,
+  "features": {
+    "architecture": "x86_64",
+    "binaries": {
+      "bwrap": null,
+      "docker": null,
+      "nvidia-ctk": null,
+      "podman": null,
+      "runsc": null
+    },
+    "device_metadata_only": {
+      "/dev/fuse": {
+        "exists": true,
+        "read_access_reported": true,
+        "write_access_reported": true
+      },
+      "/dev/kvm": {
+        "exists": false,
+        "read_access_reported": false,
+        "write_access_reported": false
+      }
+    },
+    "kernel": "6.6.159+",
+    "landlock_version_query": {
+      "available": false,
+      "errno": 38,
+      "errno_name": "ENOSYS",
+      "query_only": true,
+      "return": -1,
+      "ruleset_created": false
+    },
+    "model_import_or_inference": false,
+    "namespace_probe_executed": false,
+    "nvidia_driver_metadata": "NVRM version: NVIDIA UNIX Open Kernel Module for x86_64  580.82.07  Release Build  (builder@6528fb22d0ef)  Thu Oct 22 03:48:14 UTC 2026\nGCC version:  Selected multilib: .;@m64\n",
+    "observed_security_metadata_unchanged": true,
+    "policy_installed": false,
+    "query_status": "QUERIES_RETURNED_NOT_SECURITY_ACCEPTANCE",
+    "seccomp_action_query": {
+      "errno": 0,
+      "errno_name": null,
+      "filter_install_permission_verified": false,
+      "filter_installed": false,
+      "query_only": true,
+      "return": 0
+    },
+    "security_after": {
+      "CapEff": "00000000a82c25fb",
+      "NoNewPrivs": "0",
+      "Seccomp": "2",
+      "Seccomp_filters": "1"
+    },
+    "security_before": {
+      "CapEff": "00000000a82c25fb",
+      "NoNewPrivs": "0",
+      "Seccomp": "2",
+      "Seccomp_filters": "1"
+    },
+    "security_equivalence_verified": false,
+    "worker_launch_authorized": false
+  },
+  "model_calls": 0,
+  "policy_installed": false,
+  "query_process_wall_limit_seconds": 15,
+  "security_equivalence_verified": false,
+  "source_sha256": "58cbb70a06d5aba4fa50cabb425a402d17aa844c7264af63548c3bba565d59f2",
+  "binary_lookup_scope": "Disposable child PATH=os.defpath; not a host-wide installation inventory"
+}

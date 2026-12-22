@@ -1,0 +1,8 @@
+{
+  "distinct_tests": 4,
+  "new_tests": 4,
+  "exit_code": 0,
+  "output": "test_exact_prompt_seed_model_and_consent_required (tests.test_phase2_f5_tts_dispatch.ResearchDispatchTests.test_exact_prompt_seed_model_and_consent_required) ... ok\ntest_existing_native_controller_used_once_failure_never_replenishes_job (tests.test_phase2_f5_tts_dispatch.ResearchDispatchTests.test_existing_native_controller_used_once_failure_never_replenishes_job) ... ok\ntest_missing_real_gates_and_production_store_cannot_reach_native_queue (tests.test_phase2_f5_tts_dispatch.ResearchDispatchTests.test_missing_real_gates_and_production_store_cannot_reach_native_queue) ... ok\ntest_mock_long_audio_or_multiple_chunks_cannot_pass_scope (tests.test_phase2_f5_tts_dispatch.ResearchDispatchTests.test_mock_long_audio_or_multiple_chunks_cannot_pass_scope) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.062s\n\nOK\n",
+  "actual_model_inference": false,
+  "transport": "Mocked existing NativeExecution queue/run; no mocked result claimed as actual output"
+}

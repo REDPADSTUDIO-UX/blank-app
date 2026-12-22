@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-12-17",
+  "parent_checkpoint": "779b168d5da3f9fbf12d0356124335e99b4e6e0d",
+  "normal_recovery_action": "Official Log in to Modal > Continue with GitHub",
+  "actual_result": "GitHub Authorize Modal page",
+  "github_account": "REDPADSTUDIO-UX",
+  "recipient": "Modal by Modal Labs",
+  "displayed_requested_scope": "Personal user data — Email addresses (read-only)",
+  "authorize_clicked": false,
+  "credentials_or_oauth_codes_collected": false,
+  "oauth_state_or_callback_url_saved": false,
+  "new_account_created": false,
+  "terms_accepted": false,
+  "resource_created": false,
+  "exact_owner_action": "Review the official GitHub OAuth page and, if acceptable, press Authorize modal-labs. Complete any login/account choice yourself; new account agreements/resources are separate boundaries.",
+  "authenticated_modal_allowance_or_zero_spend_verified": false
+}

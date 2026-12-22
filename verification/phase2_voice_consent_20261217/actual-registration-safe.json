@@ -1,0 +1,16 @@
+{
+  "kind": "ACTUAL_NEW_PRIVATE_CONSENT_AND_PREPARED_REQUEST_VALIDATION; NO INFERENCE",
+  "task_scoped_consent_require": "PASS",
+  "prepared_offline_request_current": "PASS",
+  "fresh_store_counts": {
+    "tasks": 1,
+    "voice_consent_reviews": 1
+  },
+  "exact_reference_version_and_transcript_bound": true,
+  "one_job_target_seed_scope_preserved": true,
+  "old_reference_still_archived_version": 2,
+  "new_registration_resides": "PRIVATE_LOCAL_RESEARCH_STAGE; canonical Cloud Shell runtime transfer pending",
+  "canonical_budget_reset_or_reserved": false,
+  "trained_inference": false,
+  "independent_artistic_review": false
+}

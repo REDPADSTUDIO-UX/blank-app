@@ -1,0 +1,41 @@
+{
+  "recorded_on": "2026-12-22",
+  "source_commit": "31f4b18944e85614eff4a452e01a289a582e9a23",
+  "browser": "Chrome extension",
+  "normal_reconnects": 1,
+  "receiver_before_retry": {
+    "boot": "9859de22-8ffc-454f-8022-94c6bfd6384e",
+    "mode": "0o700",
+    "owner_uid_matches": true,
+    "symlink_parent": false,
+    "matching_zip_or_partial_files": [],
+    "reference_v2_exists": false,
+    "tts_reservation_exists": false,
+    "nvidia_device_count": 0
+  },
+  "material_change": "Normal reconnect restored terminal on a replacement boot; no existing full/partial ZIP or binding was present.",
+  "transfer": {
+    "exact_file": "REDPAD_Private_Canonical_Reference_Bundle_v2_20261217.zip",
+    "expected_bytes": 744468,
+    "expected_sha256": "da24d501690bc57a4e9417a3b748a2c2b8fbb6ef66be4b371944b566305b933c",
+    "destination": "Existing owner-private canonical TTS directory under Cloud Shell home",
+    "file_selection": "PASS",
+    "new_submit_count": 1,
+    "prior_failed_submit_preserved": true,
+    "retry_button_pressed": false,
+    "provider_ui": "Transferred 0 items; Failed / Retry / Failed",
+    "exact_accessible_error": "Error: Failed",
+    "specific_provider_cause": "NOT PROVIDED"
+  },
+  "receiver_after_retry": {
+    "boot": "9859de22-8ffc-454f-8022-94c6bfd6384e",
+    "bwrap_present": true,
+    "matching_zip_or_partial_files": [],
+    "reference_v2_exists": false,
+    "tts_reservation_exists": false,
+    "nvidia_device_count": 0
+  },
+  "canonical_binding": "BLOCKED_PROVIDER_UPLOAD_FAILURE",
+  "duplicate_remote_file_or_overwrite": false,
+  "private_zip_voice_database_transcript_or_credentials_committed": false
+}

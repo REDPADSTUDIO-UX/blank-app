@@ -1,0 +1,13 @@
+{
+  "starting_commit": "86d48b3e19a12f18c0807a5476440dd995fc73a6",
+  "same_cloudshell_boot": true,
+  "existing_kernel_gate_reused": "PASS",
+  "indic_speak_completed_receipt_reused": "PASS",
+  "runtime_manifest_sha256_matches": true,
+  "wheels_cached": 44,
+  "free_disk_bytes": 2874068992,
+  "gpu_device_present": false,
+  "host_isolation_retest": false,
+  "completed_installation_repeated": false,
+  "indicators": "Read from existing private task receipt paths; no credentials requested"
+}

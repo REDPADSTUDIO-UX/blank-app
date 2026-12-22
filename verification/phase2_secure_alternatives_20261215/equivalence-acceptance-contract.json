@@ -1,0 +1,75 @@
+{
+  "scope": "Evaluation requirements only; NOT a new security backend or policy waiver",
+  "mandatory_existing_guarantees_unchanged": true,
+  "permission_to_implement": false,
+  "native_namespace_assertions_may_be_deleted_to_make_tests_pass": false,
+  "vendor_hardware_virtualization_or_sentry_is_not_automatic_project_acceptance": true,
+  "requirements": [
+    {
+      "guarantee": "Private file read, directory enumeration, symlink/hardlink/proc-FD denial",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Allowlisted immutable source/runtime/checkpoint/ABI with read-only inputs",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Writes confined to designated output and temporary directories",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "No external TCP/UDP/IPv6, DNS, host-loopback or unapproved UNIX socket communication",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "No cross-process inspection, ptrace, process_vm access or host PID leak",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Environment/credentials/FD sanitization and no privilege gain",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Only explicit NVIDIA devices, exact driver/ioctl ABI; no forced version override",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Bounded wall/CPU/memory/output limits and no silent precision/runtime fallback",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Timeout/cancel/controller loss kills entire process tree including detached descendants",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Durable reservations/restart recovery/source revisions/consent/QC cannot be bypassed",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    },
+    {
+      "guarantee": "Immutable original outputs/provenance; no mock-to-real or automatic promotion",
+      "must_hold": true,
+      "evidence_required": "Actual adversarial model-free result on selected host, exact runtime/source binding; documentation or positive feature query cannot satisfy it",
+      "current_alternate_verdict": "NOT VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "task": "Exact approved IndicF5 checkpoint CPU tensor-only verification",
+  "date": "2026-12-01",
+  "base_commit": "6f3d6ba0e4ecbd7b14fabb19272114d2071d6795",
+  "branch": "feature/video-music-editing-studio",
+  "status": "SECURITY_AND_STORAGE_PASS_AWAITING_PRIVATE_HF_AUTHENTICATION",
+  "artifact": {
+    "approved": true,
+    "authorization": "Explicit owner instruction 2026-12-01",
+    "repo": "ai4bharat/IndicF5",
+    "revision": "fb652a96e508091045890dae5bb99fe511facbcf",
+    "file": "model.safetensors",
+    "bytes": 1402789408,
+    "sha256": "ba7f3671180fb7784e24bd1dafc96e729a38ce02e7f6d3877cdef32525a1865c",
+    "scope": "download and isolated CPU tensor-only verification",
+    "speech_generation": false,
+    "gpu": false,
+    "production_activation": false
+  },
+  "browser_repository_access": "CONFIRMED_AT_PINNED_FILE",
+  "browser_expected_payload_sha256_visible": true,
+  "cloud_shell_download_auth": "HTTP_401_GatedRepoError",
+  "model_download_started": false,
+  "actual_payload_sha256": "NOT_TESTED",
+  "cpu_tensor_loading": "NOT_TESTED",
+  "expected_tensor_groups": {
+    "ema_model": 364,
+    "vocoder": 83
+  },
+  "model_free_profiles_pass_preserved": 17,
+  "total_model_free_profiles": 18,
+  "current_host_boot_id": "3013a3ee-634a-4a40-b38b-6aed00dd85a2",
+  "current_host_binding": "PASS_RESTORED_CURRENT_BINDING",
+  "cpu_format_tests": {
+    "distinct_tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "rerun_in_continuation": false,
+    "receipt": "cpu-format-tests.log"
+  },
+  "new_cpu_resume_guard_tests": {
+    "distinct_tests": 3,
+    "passed": 3,
+    "failed": 0,
+    "receipt": "cpu-resume-tests.log"
+  },
+  "actual_model_tensor_tests": 0,
+  "new_model_inference": false,
+  "speech_generation": false,
+  "gpu_used": false,
+  "production_activation": false,
+  "phase3_started": false,
+  "commercial_provenance_cleared": false,
+  "independent_listening_review": "NOT_PERFORMED_NOT_AUTHORIZED",
+  "blockers": [
+    "Cloud Shell has no cached HF read authentication. Earlier normal authorized access request was HTTP 401. Private hidden owner authentication is necessary before exact checkpoint download."
+  ],
+  "next_operations": [
+    "Recover this boot-bound binding and private session.json; do not rerun successful host or old 11 tests.",
+    "Complete owner HF read authentication only in prepared hidden Cloud Shell input; no token in chat, argv, GitHub or saved credential files.",
+    "Allow existing exact-file bounded runner to download approved model into registered private /tmp folder, then check full SHA and all 447 trained CPU tensors.",
+    "If controller already ran, recover private progress/completed/cpu-attempt/output before any resubmission.",
+    "Keep strict trained-model loading, waveform, commercial provenance and Phase 2 acceptance separate from tensor-only results."
+  ],
+  "resume_base_commit": "b9a719cc600511fd5279a82f026bb5a060e133fb",
+  "current_host_receipt": "host_restore_resume/current-binding.json",
+  "current_kernel_receipt": "host_restore_resume/host-check.json",
+  "private_storage": {
+    "directory": "/tmp/redpad-indicf5-verify-w6q9oxm5",
+    "mode": "0o700",
+    "owner_matches": true,
+    "free_bytes": 10634448896,
+    "home_free_bytes": 971935744,
+    "no_upload_restriction_bypassed": true
+  },
+  "reviewed_verifier_hashes": {
+    "phase2_f5_authorized_tensor_runner.py": "35145f644a4899618b70c5796cc32b80140ab6a4a78eb6696cf462b45cc56b97",
+    "phase2_f5_tensor_verification.py": "6663f9b0931aad79063ea09c73ed85fbfd78b99f118c033cd15bb84373a6104d",
+    "expected_metadata_sha256": "609671dba375700e9d8ba878819995ff61b33dc035dc2222de9bd9d21d030101"
+  },
+  "resolved_blockers": [
+    "Official Bubblewrap 0.9.0-1ubuntu0.3 installed from Launchpad-listed AARNet HTTPS mirror after exact 50436-byte/SHA256 verification.",
+    "Current-boot kernel security contract and 29964-file/79-distribution/14-ABI/9-source binding passed.",
+    "Owner-private 0700 /tmp storage verified with 10634448896 bytes free; no Cloud Shell Upload bypass."
+  ],
+  "current_boot_security_assertions": {
+    "pass_lines": 16,
+    "native_worker": true,
+    "shared_worker": true,
+    "private_file_isolation": true,
+    "readonly_mounts": true,
+    "offline_network": true,
+    "timeout": true,
+    "cancellation": true,
+    "controller_loss_cleanup": true,
+    "real_model_inference": false
+  },
+  "alternate_cpu_environment": {
+    "boot_id": "70117845-8c8e-4600-9aef-66932412c215",
+    "check_reason": "Host now Debian 13.7 with writable procfs, materially changed from historical Debian 13.6/read-only procfs",
+    "result": "BLOCKED",
+    "error": "bwrap: loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted",
+    "weights_transferred": false,
+    "receipt": "work-host-70117845/host-check.json"
+  },
+  "verification_controller_submitted": true,
+  "private_authentication_prompt_observed": "Hugging Face read token (hidden input):",
+  "checkpoint_download_started": false,
+  "tensor_worker_started": false
+}
