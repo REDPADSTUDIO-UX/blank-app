@@ -29,7 +29,7 @@
   "professional_selected_agents_verified": 0,
   "new_creative_outputs": 0,
   "owner_voice_confirmation_needed_again": false,
-  "next_action": "Owner enables ChatGPT extension file-URL upload access and completes Modal OAuth if acceptable. Then verify destination before one sealed bundle upload; exact recipient source/consent/runtime and one-job ledger gates before inference.",
+  "next_action": "Follow latest_observed_change receipt. Do not ask for voice confirmation or assume Modal remains logged out/file selection remains disabled. Inspect receiver after actual provider upload failure before any retry.",
   "latest_access_recheck": {
     "source_checkpoint": "4f93fcce7424a02510fd3be767ebfbc997b78915",
     "receipt": "verification/phase2_canonical_binding_20261217/access-recheck-v1.json",
@@ -37,5 +37,13 @@
     "upload_api_permission": "STILL_BLOCKED",
     "modal_account_session": "NOT_AUTHENTICATED",
     "new_model_calls": 0
+  },
+  "latest_observed_change": {
+    "receipt": "verification/phase2_modal_transfer_interrupted_20261222/progress.json",
+    "modal_authenticated_in_interrupted_session": true,
+    "available_credit_observed_usd": 1,
+    "chrome_file_selection": "PASS",
+    "canonical_upload": "SUBMITTED_ONCE_THEN_FAILED; CHECK_RECEIVER_BEFORE_RETRY",
+    "browser_review_failure": "Usage limit interrupted error-detail read; not a safety rejection"
   }
 }

@@ -142,12 +142,12 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "3ff2b0fc12f02e90d4b25cee84615abebb8093d1",
-    "progress": "verification/phase2_canonical_binding_20261217/progress.json",
-    "report": "PHASE2_CANONICAL_BINDING_20261217_BN.md",
-    "model_free_acceptance": "17/18 preserved; changed-boot16 security checks PASS",
-    "tts_research_authorization": "0/1; consent preserved, sealed private snapshot migration rehearsal PASS, remote transfer blocked by Chrome file upload permission",
-    "security_changes": "No isolation policy/backend changes; cached official bwrap restored on replacement boot",
+    "base_commit": "4f774a118f631db6d526e6de1a79b5a8b9a3caa4",
+    "progress": "verification/phase2_modal_transfer_interrupted_20261222/progress.json",
+    "report": "PHASE2_MODAL_TRANSFER_INTERRUPTION_20261222_BN.md",
+    "model_free_acceptance": "17/18 preserved; replacement-boot16 checks were verified before browser interruption",
+    "tts_research_authorization": "0/1; existing consent preserved; private ZIP submitted once then provider Failed; inspect receiver before retry",
+    "security_changes": "No backend replacement or policy weakening; actual Modal1USD credit and1USD usage cap recorded, no resource launched",
     "phase3_started": false
   },
   "verified_continuation_history": [
@@ -220,6 +220,15 @@
       "model_free_acceptance": "17/18 preserved",
       "tts_research_authorization": "0/1; actual new task-scoped owner consent/private prepared request registered; canonical transfer/source binding and secure CUDA remain blocked",
       "security_changes": "No isolation/runtime replacement; exact form-placeholder input rejection only",
+      "phase3_started": false
+    },
+    {
+      "base_commit": "3ff2b0fc12f02e90d4b25cee84615abebb8093d1",
+      "progress": "verification/phase2_canonical_binding_20261217/progress.json",
+      "report": "PHASE2_CANONICAL_BINDING_20261217_BN.md",
+      "model_free_acceptance": "17/18 preserved; changed-boot16 security checks PASS",
+      "tts_research_authorization": "0/1; consent preserved, sealed private snapshot migration rehearsal PASS, remote transfer blocked by Chrome file upload permission",
+      "security_changes": "No isolation policy/backend changes; cached official bwrap restored on replacement boot",
       "phase3_started": false
     }
   ]

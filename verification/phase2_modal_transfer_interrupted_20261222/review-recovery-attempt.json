@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-22",
+  "normal_browser_review_availability_recovery": "Succeeded for approved DOM reads after prior usage-limit interruption",
+  "same_denied_read_completed_normally": "Upload accessibility detail read through original documented browser API; result Error: Failed",
+  "alternate_browser_or_origin_policy_bypass": false,
+  "receiver_connection_observed": "Terminal readonly and provider alert The connection to your Google Cloud Shell was lost.",
+  "normal_receiver_reconnect_attempts": 1,
+  "cloud_api_delegation_prompt": "Reject selected; no broader credentials granted",
+  "receiver_filesystem_check_executed": false,
+  "reason": "Terminal fill failed; subsequent status inspection returned MCP request timed out",
+  "partial_receiver_files_still_unknown": true,
+  "new_private_upload_submissions": 0,
+  "provider_failed_upload_retries": 0,
+  "modal_fresh_today": "Authenticated account page shell/header observed; live billing values did not finish loading; old1USD observation is not a new measurement",
+  "browser_troubleshooting_documentation_retrieved": true,
+  "selected_browser_explicit_disconnect_reported": false,
+  "owner_connection_resume_requested": true,
+  "new_model_calls": 0,
+  "new_security_probes": 0,
+  "new_downloads": 0
+}
