@@ -142,12 +142,12 @@
     "remaining_owner_answer": "Explicit exact IndicF5 trained payload download and isolated CPU tensor-only validation authorization"
   },
   "latest_verified_continuation": {
-    "base_commit": "4f774a118f631db6d526e6de1a79b5a8b9a3caa4",
-    "progress": "verification/phase2_modal_transfer_interrupted_20261222/progress.json",
-    "report": "PHASE2_MODAL_TRANSFER_INTERRUPTION_20261222_BN.md",
-    "model_free_acceptance": "17/18 preserved; replacement-boot16 checks were verified before browser interruption",
-    "tts_research_authorization": "0/1; existing consent preserved; private ZIP submitted once then provider Failed; inspect receiver before retry",
-    "security_changes": "No backend replacement or policy weakening; actual Modal1USD credit and1USD usage cap recorded, no resource launched",
+    "base_commit": "31f4b18944e85614eff4a452e01a289a582e9a23",
+    "progress": "verification/phase2_receiver_resume_20261222/progress.json",
+    "report": "PHASE2_RECEIVER_RESUME_20261222_BN.md",
+    "model_free_acceptance": "17/18 preserved; replacement boot16 security checks PASS",
+    "tts_research_authorization": "0/1 preserved; actual receiver checked empty before and after one ordinary upload attempt; provider Failed",
+    "security_changes": "None; cached official bwrap restored only on materially changed boot. Modal current1USD credit/cap verified, no resources launched.",
     "phase3_started": false
   },
   "verified_continuation_history": [
@@ -229,6 +229,17 @@
       "model_free_acceptance": "17/18 preserved; changed-boot16 security checks PASS",
       "tts_research_authorization": "0/1; consent preserved, sealed private snapshot migration rehearsal PASS, remote transfer blocked by Chrome file upload permission",
       "security_changes": "No isolation policy/backend changes; cached official bwrap restored on replacement boot",
+      "phase3_started": false
+    }
+  ],
+  "continuation_history": [
+    {
+      "base_commit": "4f774a118f631db6d526e6de1a79b5a8b9a3caa4",
+      "progress": "verification/phase2_modal_transfer_interrupted_20261222/progress.json",
+      "report": "PHASE2_MODAL_TRANSFER_INTERRUPTION_20261222_BN.md",
+      "model_free_acceptance": "17/18 preserved; replacement-boot16 checks were verified before browser interruption",
+      "tts_research_authorization": "0/1; existing consent preserved; private ZIP submitted once then provider Failed; inspect receiver before retry",
+      "security_changes": "No backend replacement or policy weakening; actual Modal1USD credit and1USD usage cap recorded, no resource launched",
       "phase3_started": false
     }
   ]
