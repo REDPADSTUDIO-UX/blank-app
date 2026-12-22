@@ -1,0 +1,22 @@
+{
+  "base": "8d6284e54e01586e1a946ebaea342f1b6915e6f2",
+  "date": "2026-12-22",
+  "phase": 2,
+  "model_free": "17/18",
+  "status": "BLOCKED",
+  "supersedes": "Prior missing upload only. Reuse existing private reference-v2-20261217. No re-upload or new consent.",
+  "receipt": "phase2-canonical-20261222-9859de22/reference-integrity.json",
+  "receipt_sha256": "a4eb95c0144d77ef0dee87ece81064e3a00b517aa8a6b1af9f7e574b5fa0c3ff",
+  "bundle": "744468 bytes, exact checkpoint SHA256, CRC and 157 manifest entries verified. Original moved into private one-job directory.",
+  "checks": [
+    "Unchanged boot, bwrap present, no NVIDIA device",
+    "SQLite integrity, task revision, run association, reference pins, audio and consent document hashes, prepared transcript hash, consent receipt, no recorded revocation in snapshot",
+    "Prepared and consent payload hashes, native worker, preparer, voice source lock and three voice binding source hashes matched"
+  ],
+  "limits": "Static reference checks only. No runtime acceptance. Launch flag false. Require approved secure CUDA, runtime validation and remaining authorization gates before any reservation. Modal pilot unapproved.",
+  "tts": "0/1",
+  "decoder": "1/1",
+  "story": "9/11, no retry",
+  "inference": false,
+  "phase3": false
+}
